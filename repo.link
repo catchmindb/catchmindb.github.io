@@ -1,1 +1,1 @@
-https://catchmindb.github.io/repo/
+https://catchmindb.github.io/
