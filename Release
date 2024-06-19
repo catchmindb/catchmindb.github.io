@@ -1,8 +1,8 @@
-Origin: catchmindb repo
-Label: catchmindb repo
+Origin: catchmind repo
+Label: catchmind repo
 Suite: stable
 Version: 1.0
-Codename: catchmindb
-Architectures: iphoneos-arm iphoneos-arm64
+Codename: catchmind
+Architectures: iphoneos-arm
 Components: main
 Description: 
