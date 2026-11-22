@@ -5,7 +5,7 @@ Sileo / Zebra / Cydia 저장소 — **https://catchmindb.github.io/**
 | 패키지 관리자 | 추가 링크 |
 | --- | --- |
 | Sileo | `sileo://source/https://catchmindb.github.io` |
-| Zebra | `zbra://sources/https://catchmindb.github.io` |
+| Zebra | `zbra://sources/add/https://catchmindb.github.io` |
 | Cydia | 소스 추가에서 `https://catchmindb.github.io` 입력 |
 
 ## 폴더 구조
