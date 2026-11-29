@@ -15,6 +15,35 @@
             "views": [
                 {
                     "class": "DepictionLabelView",
+                    "text": "2.0.6",
+                    "alignment": 0,
+                    "textColor": "#D1B06B",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Nov 29, 2026",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- New startup badge with an expandable card",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
                     "text": "2.0.5",
                     "alignment": 0,
                     "textColor": "#D1B06B",
