@@ -61,38 +61,45 @@ body{
 
 /* ── Page ── */
 .ctn{
-    max-width:392px;          /* a 360 card + gutters */
+    max-width:440px;          /* full width on phones, a 408 card at most */
     margin:0 auto;
-    padding:clamp(20px,11vh,112px) max(16px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom));
+    padding:max(24px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom));
     display:flex;
     flex-direction:column;
-    gap:12px;
+    gap:14px;
+}
+/* the home page sits a little below the top on phones, centred on bigger screens */
+.ctn-home{padding-top:clamp(24px,9vh,96px)}
+@media (min-width:700px){
+    .ctn{max-width:520px;padding-top:64px}
+    .ctn-home{min-height:100vh;min-height:100dvh;justify-content:center;padding-top:48px;padding-bottom:64px}
 }
 
 /* ── Card: the expanded badge ── */
 .card{
     background:var(--surface);
     border:var(--hair) solid var(--edge);
-    border-radius:22px;
-    box-shadow:0 6px 14px rgba(0,0,0,.30);
-    padding:0 12px 12px;
+    border-radius:26px;
+    box-shadow:0 8px 24px rgba(0,0,0,.35);
+    padding:0 14px 14px;
 }
-.card-flush{padding:0 0 6px}
+.card-flush{padding:0 0 8px}
+@media (min-width:700px){ .card{padding:0 18px 18px;border-radius:28px} .card-flush{padding:0 0 10px} }
 
 /* status row: ● name · detail — the badge line, 36 tall in the app */
 .status{
     display:flex;
     align-items:center;
-    gap:7px;
-    height:44px;
+    gap:9px;
+    height:58px;
     padding:0 4px;
-    font-size:.875rem;
+    font-size:1.0625rem;
     white-space:nowrap;
     min-width:0;
 }
-.card-flush .status{padding:0 16px}
+.card-flush .status{padding:0 18px}
 .dot{
-    width:5px;height:5px;
+    width:7px;height:7px;
     border-radius:50%;
     background:var(--live);
     flex-shrink:0;
@@ -113,11 +120,11 @@ body{
 /* quiet mono line under the rule ("v1.11.0" in the app) */
 .mono{
     font-family:var(--mono);
-    font-size:.6875rem;
-    letter-spacing:.05em;
+    font-size:.8125rem;
+    letter-spacing:.04em;
     color:var(--t-mono);
     font-variant-numeric:tabular-nums;
-    padding:10px 2px 12px;
+    padding:13px 4px 16px;
 }
 .mono:empty{display:none}
 .card-head{padding-bottom:0}
@@ -125,7 +132,7 @@ body{
 /* ── Rows and tiles share the pressed look of CMPressControl ── */
 .press{
     position:relative;
-    border-radius:12px;
+    border-radius:16px;
     background:var(--tile);
     color:var(--t-label);
     text-decoration:none;
@@ -144,49 +151,49 @@ body{
 .row{
     display:flex;
     align-items:center;
-    gap:12px;
-    min-height:52px;
-    padding:10px 14px;
+    gap:14px;
+    min-height:66px;
+    padding:12px 18px;
 }
 .row:active{transform:scale(.985)}
 .row-glyph{
     display:block;
-    width:17px;height:17px;
+    width:22px;height:22px;
     flex-shrink:0;
     color:var(--glyph);
     transform:scale(var(--optical,1));
 }
 .row-body{flex:1;min-width:0;display:flex;flex-direction:column}
-.row-title{font-size:.9375rem;font-weight:500}
-.row-sub{font-size:.75rem;color:var(--t-detail);line-height:1.35}
+.row-title{font-size:1.0625rem;font-weight:500}
+.row-sub{font-size:.8125rem;color:var(--t-detail);line-height:1.35;margin-top:1px}
 .row-sub:empty{display:none}
 .row-tag{
     font-family:var(--mono);
-    font-size:.625rem;
+    font-size:.6875rem;
     letter-spacing:.1em;
     text-transform:uppercase;
     color:var(--sign);
 }
-.chev{width:13px;height:13px;flex-shrink:0;color:var(--t-sep)}
+.chev{width:16px;height:16px;flex-shrink:0;color:var(--t-sep)}
 
 /* tiles: glyph above, label below — three to a row, 56 tall in the app */
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .tile{
     display:flex;
     flex-direction:column;
     align-items:center;
     justify-content:center;
-    gap:5px;
-    height:62px;
-    padding:0 4px;
-    font-size:.75rem;
+    gap:8px;
+    height:86px;
+    padding:0 6px;
+    font-size:.875rem;
     font-weight:500;
     text-align:center;
 }
-.tile .row-glyph{width:18px;height:18px}
+.tile .row-glyph{width:24px;height:24px}
 
-.stack{display:flex;flex-direction:column;gap:8px}
-.gap{height:12px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.gap{height:16px}
 
 /* brand glyph that only exists as a bitmap: drawn in currentColor through its alpha */
 .glyph-mask{
@@ -200,9 +207,9 @@ body{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:11px 2px 0;
+    padding:16px 4px 2px;
     font-family:var(--mono);
-    font-size:.6875rem;
+    font-size:.75rem;
     letter-spacing:.04em;
     color:var(--t-quiet);
     font-variant-numeric:tabular-nums;
