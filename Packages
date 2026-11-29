@@ -485,16 +485,16 @@ Name: 말해보카++
 Sileodepiction: https://catchmindb.github.io/depictions/epop++.json
 
 Package: com.catchmind.facetune++
-Version: 1.1.2
+Version: 1.1.3
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 324
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.facetune++_1.1.2_iphoneos-arm.deb
-Size: 52506
-MD5sum: 7bede0c38024a82ca3b740fabf6dc990
-SHA1: 3d2de34fb61bc596caddcab908d98f471610474d
-SHA256: 294b13e107546d1b0d5b9749f00268e8af345906057feaac80e2a617712d0eff
+Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm.deb
+Size: 56092
+MD5sum: 98a77c34e28b8001ebc69ff1568c3ac1
+SHA1: 833a5393c41a7278c687002ce7323ed2ddca42ae
+SHA256: 8b3aeebb8f4aa38d78c9c082ae97b77f7296d02ceb886efe38acdfce8e7c1082
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -503,16 +503,16 @@ Name: Facetune++
 Sileodepiction: https://catchmindb.github.io/depictions/Facetune++.json
 
 Package: com.catchmind.facetune++
-Version: 1.1.2
+Version: 1.1.3
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 324
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.facetune++_1.1.2_iphoneos-arm64.deb
-Size: 52578
-MD5sum: 22bfb0e3536e494f237b5fb57590a5e7
-SHA1: af88d8c14b554409246ec72dd974b554e746f676
-SHA256: fadc1169ed49443f03f401e84ad3353c7062dd8bf1eb380784281ad576d750e7
+Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm64.deb
+Size: 55716
+MD5sum: 35695e7814faf0710bc9da6b5438b38e
+SHA1: 2bd3f120ced227d5e0abdda12a94b50d2fbb1d16
+SHA256: a35cac9571c487c7915d3948b458809279164e27cf4b232a46bbd6692816d3b5
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -521,16 +521,16 @@ Name: Facetune++
 Sileodepiction: https://catchmindb.github.io/depictions/Facetune++.json
 
 Package: com.catchmind.facetune++
-Version: 1.1.2
+Version: 1.1.3
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 324
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.facetune++_1.1.2_iphoneos-arm64e.deb
-Size: 52466
-MD5sum: 2e66ce0d28cf41768fbe491036fb80de
-SHA1: b4a562af139ffec2454adf802aa4e3a1596c8459
-SHA256: 862f5e77ca3fdca8fe48cb870dcb3009f16d334849282abcab3ca4d57dd2958d
+Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm64e.deb
+Size: 55728
+MD5sum: 7b21ac3347dd53117f6929f72b3253e4
+SHA1: b0ecf96d105abd044c00f663f9dbec5f6e1840f4
+SHA256: 152ea6ea85918c602efd9d5b2264664fc7bc895e974db7c124127c16166f9e80
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
