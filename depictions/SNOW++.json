@@ -51,7 +51,14 @@
                 {
                     "class": "DepictionTableButtonView",
                     "title": "Telegram",
-                    "action": "https://t.me/catchmind",
+                    "action": "https://t.me/catchmind24",
+                    "openExternal": true,
+                    "tintColor": "#D1B06B"
+                },
+                {
+                    "class": "DepictionTableButtonView",
+                    "title": "IPAs",
+                    "action": "https://t.me/+_Iw7W6AW0bo5ODhh",
                     "openExternal": true,
                     "tintColor": "#D1B06B"
                 },
