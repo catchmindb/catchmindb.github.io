@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks Duolingo Max premium features, including unlimited timer boosts.",
+                    "markdown": "Unlocks Duolingo Max — unlimited hearts, no ads, Legendary, Video Call, Roleplay and the other Max benefits.\n\n**Also in Duolingo++**\n- **Always-on XP Boost** — 1.5x, 2x or 3x XP from every lesson\n- **Timer boosts** — using one doesn't lower your count\n- **Streak freeze refill** — tops you up to 2 free streak freezes when you open the app, no gems spent\n- **Block tracking** — stops the analytics and crash reports the app still sends with data collection turned off\n- **Hide Explain My Answer** — explanations come from the server and only show an error, so the button is hidden\n- **Developer menu** — Duolingo's DEBUGGING TOOLS at the bottom of Settings\n- **Duolingo++ Settings** — turn each feature on or off at the top of the app's Settings",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },
