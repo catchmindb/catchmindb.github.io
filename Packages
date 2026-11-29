@@ -323,54 +323,54 @@ Name: CHZZK++
 Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 584
+Installed-Size: 600
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.0_iphoneos-arm.deb
-Size: 118462
-MD5sum: b48a5d275cee75b06dfa0a11ba57a1cd
-SHA1: 21ad877220d13c81f53197b9f91456cddb64b5db
-SHA256: 83c7cc793e74fdbe74d1ce847e23f164acbbf08a95e2234373a9bccc835373bb
+Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm.deb
+Size: 119888
+MD5sum: bb7fbefd22b33df1e8c8e21a9226b863
+SHA1: 9de757f537d4ed40cc4207cd6ef24fbaecf7bede
+SHA256: 9c6996164e947c86f195545623d1e89462f2d386123b7218c171e7addbb14a86
 Section: Tweaks
-Description: Unlock Duolingo Max premium features including unlimited timer boosts
+Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 584
+Installed-Size: 600
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.0_iphoneos-arm64.deb
-Size: 119176
-MD5sum: 7019a64f30e556cf88c588146f384805
-SHA1: 73fe2d04505e18da0c8d43cbcb53e63449c29348
-SHA256: 19074e49013c27ea21d0ac65df9c38d0bc5db206727f4da72b5e24087fde3181
+Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm64.deb
+Size: 120210
+MD5sum: 1fe6210f61ecc6552f8aec11da78c7ab
+SHA1: 478273e8dda96f391aff70aa1e3036e9d2a85737
+SHA256: 59c811ee2d939db75b1e001a40f496a858ee08f3c1970990ee946524dcd0f786
 Section: Tweaks
-Description: Unlock Duolingo Max premium features including unlimited timer boosts
+Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 584
+Installed-Size: 600
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.0_iphoneos-arm64e.deb
-Size: 119502
-MD5sum: 0ec809dcc1ef0a9b78431f78689722f2
-SHA1: 945ab2aeb7853788a5ee1a1e7c0a84cd4912d345
-SHA256: db29933b7f54cdd861ef46681d9d411f3d2359aea259f25945e7949485a1948b
+Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm64e.deb
+Size: 120204
+MD5sum: 1fda6ebfe13bb6bee7cb3b031631c331
+SHA1: a6536cfe24e124414bc4adabf8aee0f5bb3b080f
+SHA256: d06405d56c1a7b406a1d8e739e96c165bdf83ab46ebf70b815868a99ebcd530e
 Section: Tweaks
-Description: Unlock Duolingo Max premium features including unlimited timer boosts
+Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
