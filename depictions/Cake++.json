@@ -82,6 +82,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.0.3",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 29, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Removed the sale ad that pops up on launch\n- New startup badge with an expandable card",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.2",
                             "alignment": 0,
                             "textColor": "#D1B06B",
@@ -135,30 +164,10 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.0",
-                            "alignment": 0,
-                            "textColor": "#D1B06B",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 4, 2025",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Initial release",
-                    "useSpacing": true
+                    "class": "DepictionTableButtonView",
+                    "title": "All Versions (4)",
+                    "action": "depiction-https://catchmindb.github.io/depictions/history/Cake++.json",
+                    "tintColor": "#D1B06B"
                 }
             ]
         }
