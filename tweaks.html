@@ -16,77 +16,134 @@
     <link rel="icon" type="image/png" href="assets/profile-80.png">
     <link rel="apple-touch-icon" href="assets/profile-180.png">
     <script>document.documentElement.classList.add('js')</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/site.css">
     <style>
-        /* ── Catalog rows: on the page, bleeding a little past the column so text lines up with the label ── */
-        .tw{position:relative;margin:0 -12px;border-radius:16px;scroll-margin-top:16px;transition:background .22s ease-out}
+        .back{
+            display:inline-flex;
+            align-items:center;
+            gap:6px;
+            margin:-8px 0 28px -8px;
+            padding:8px;
+            border-radius:8px;
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.75rem;
+            color:var(--text-quiet);
+            text-decoration:none;
+            transition:color .2s ease;
+            -webkit-tap-highlight-color:transparent;
+        }
+        .back:hover,.back:active{color:var(--gold)}
+        .back svg{width:14px;height:14px}
+
+        /* what every tweak shares, said once instead of in every panel */
+        .facts{
+            margin-top:6px;
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.75rem;
+            color:var(--text-quiet);
+            letter-spacing:.01em;
+            text-wrap:balance;
+        }
+        .facts span{white-space:nowrap}
+
+        /* ── Catalog ── */
+        .tw{
+            --row-pad:14px;
+            position:relative;
+            margin:0 calc(-1 * var(--row-pad));
+            padding:0 var(--row-pad);
+            border-radius:12px;
+            scroll-margin-top:24px;
+            transition:background .25s ease;
+        }
+
         .tw+.tw::before{
             content:'';
             position:absolute;
-            top:0;left:74px;right:12px;
-            height:var(--hair);
+            top:0;left:calc(var(--row-pad) + 54px);right:var(--row-pad);
+            height:1px;
             background:var(--line);
-        }
-        .tw[open]{background:var(--tile)}
-        .tw[open]::before,.tw[open]+.tw::before{opacity:0}
-        @media (hover:hover){
-            .tw:not([open]):hover{background:var(--tile)}
-            .tw:hover::before,.tw:hover+.tw::before{opacity:0}
+            transition:opacity .2s ease;
         }
 
-        .tw-sum{display:block;list-style:none;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:14px}
+        /* an open tweak becomes one soft card, so its panel can't be mistaken for the next row */
+        .tw[open]{background:var(--fill);margin-top:6px;margin-bottom:6px}
+        .tw:not([open]):hover{background:var(--fill)}
+        .tw[open]::before,.tw[open]+.tw::before,
+        .tw:hover::before,.tw:hover+.tw::before{opacity:0}
+
+        .tw-sum{
+            display:block;
+            list-style:none;
+            cursor:pointer;
+            -webkit-tap-highlight-color:transparent;
+        }
         .tw-sum::-webkit-details-marker{display:none}
         .tw-sum::marker{content:''}
-        .tw-sum:active{background:var(--tile-hover)}
 
-        .tw-head{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 12px}
+        .tw-head{
+            display:flex;
+            align-items:center;
+            gap:14px;
+            padding:11px 0;
+        }
 
         .tw-ico{
-            width:48px;height:48px;
+            width:40px;height:40px;
             flex-shrink:0;
-            border-radius:12px;
-            background:var(--tile);
-            box-shadow:0 0 0 var(--hair) rgba(255,255,255,.12);
+            border-radius:9px;
+            background:var(--fill-2);
+            box-shadow:0 0 0 .5px rgba(255,255,255,.1);
             object-fit:cover;
         }
 
         .tw-text{flex:1;min-width:0}
-        .tw-line{display:flex;align-items:baseline;gap:8px}
+
+        .tw-line{
+            display:flex;
+            align-items:baseline;
+            gap:8px;
+        }
+
         .tw-title{
-            font-size:1.0625rem;
+            font-size:.9rem;
             font-weight:500;
-            color:var(--t-label);
-            white-space:nowrap;
-            overflow:hidden;
-            text-overflow:ellipsis;
-        }
-        .tw-ver{
-            font-family:var(--mono);
-            font-size:.75rem;
-            color:var(--t-mono);
-            font-variant-numeric:tabular-nums;
-            white-space:nowrap;
-        }
-        .tw-tag{
-            display:block;
-            margin-top:2px;
-            font-size:.875rem;
-            line-height:1.35;
-            color:var(--t-detail);
             white-space:nowrap;
             overflow:hidden;
             text-overflow:ellipsis;
         }
 
-        .tw .chev{transition:transform .3s var(--ease),color .22s ease}
-        .tw[open] .chev{transform:rotate(90deg);color:var(--glyph)}
+        .tw-ver{
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.6875rem;
+            color:var(--text-quiet);
+            font-variant-numeric:tabular-nums;
+        }
+
+        .tw-tag{
+            display:block;
+            margin-top:1px;
+            font-size:.78rem;
+            line-height:1.35;
+            color:var(--text-dim);
+            white-space:nowrap;
+            overflow:hidden;
+            text-overflow:ellipsis;
+        }
+
+        .tw .row-arr{transition:transform .3s var(--ease),color .25s ease,opacity .25s ease}
+        .tw-sum:hover .row-arr{color:var(--gold);opacity:.8}
+        .tw[open] .row-arr{transform:rotate(90deg);color:var(--gold);opacity:.8}
 
         /* expanded panel, aligned with the name column */
         .tw-panel{
-            padding:0 16px 18px 74px;
-            font-size:.9375rem;
+            padding:0 0 18px 54px;
+            font-size:.84rem;
             line-height:1.6;
-            color:var(--t-body);
+            color:var(--text-soft);
         }
         .tw[open] .tw-panel{animation:unfold .3s var(--ease)}
         @keyframes unfold{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
@@ -94,87 +151,108 @@
         .tw-panel p+p,.tw-panel p+ul,.tw-panel ul+p{margin-top:8px}
         .tw-panel ul{padding-left:1.1em}
         .tw-panel li+li{margin-top:3px}
-        .tw-panel li::marker{color:var(--glyph)}
-        .tw-panel strong{color:var(--t-label);font-weight:600}
-        .tw-panel code{font-family:var(--mono);font-size:.92em}
+        .tw-panel li::marker{color:var(--gold-quiet)}
+        .tw-panel strong{color:var(--text);font-weight:500}
 
         .tw-info{
             display:grid;
             grid-template-columns:auto 1fr;
             gap:4px 16px;
-            margin-top:12px;
-            padding-top:12px;
-            border-top:var(--hair) solid var(--rule);
-            font-size:.875rem;
+            margin-top:14px;
+            font-size:.78rem;
         }
-        .tw-info dt{font-family:var(--mono);font-size:.75rem;color:var(--t-quiet);padding-top:1px}
-        .tw-info dd{color:var(--t-body)}
+        .tw-info dt{
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.6875rem;
+            color:var(--text-quiet);
+            padding-top:1px;
+        }
+        .tw-info dd{color:var(--text-soft)}
 
-        .tw-new{margin-top:12px;padding-top:12px;border-top:var(--hair) solid var(--rule)}
+        .tw-new{margin-top:16px}
         .tw-new-h{
-            font-family:var(--mono);
-            font-size:.75rem;
-            letter-spacing:.06em;
-            color:var(--sign);
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.6875rem;
+            letter-spacing:.08em;
+            text-transform:uppercase;
+            color:var(--gold-quiet);
             margin-bottom:4px;
         }
 
         .tw-open{
             display:inline-flex;
             align-items:center;
-            margin-top:14px;
-            padding:9px 16px;
-            font-size:.9375rem;
-            font-weight:500;
-            border-radius:10px;
+            margin-top:16px;
+            padding:6px 12px;
+            border-radius:8px;
+            box-shadow:inset 0 0 0 1px rgba(209,176,107,.28);
+            color:var(--gold);
+            font-size:.8rem;
+            text-decoration:none;
+            -webkit-tap-highlight-color:transparent;
+        }
+        .tw-open:active{background:var(--gold-08)}
+
+        .note{
+            font-family:'IBM Plex Mono',monospace;
+            font-size:.75rem;
+            color:var(--text-quiet);
+        }
+
+        @media(max-width:520px){
+            .tw{--row-pad:10px}
         }
     </style>
 </head>
 <body>
 
-    <header class="bar">
-        <div class="col status">
-            <a class="back" href="./" aria-label="catchmind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg></a>
-            <span class="dot" aria-hidden="true"></span>
-            <h1 class="status-name">catchmind</h1>
-            <span class="status-sep" aria-hidden="true">·</span>
-            <span class="status-detail" id="count">Tweaks</span>
-        </div>
-    </header>
+    <div class="atm" aria-hidden="true"></div>
 
-    <main class="col" data-reveal>
+    <main class="ctn">
 
-        <p class="label" id="facts"></p>
+        <header class="header" data-reveal>
+            <a class="back" href="./"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>catchmind</a>
+            <h1 class="name">Tweaks</h1>
+            <p class="tagline"><span id="count">All tweaks</span>. Tap one for details.</p>
+            <p class="facts" id="facts" hidden></p>
+        </header>
+
         <noscript><p class="note">This list needs JavaScript. The repository itself works without it.</p></noscript>
-        <p class="note" id="failed" hidden>Couldn't load the package list. Try again in a moment.</p>
 
-        <section class="section" aria-labelledby="h-apps" id="secApps" hidden>
-            <h2 class="label" id="h-apps">App tweaks</h2>
+        <section class="section" data-reveal aria-labelledby="h-apps" id="secApps" hidden>
+            <div class="section-head">
+                <h2 class="section-label" id="h-apps">App tweaks</h2>
+            </div>
             <div id="listApps"></div>
         </section>
 
-        <section class="section" aria-labelledby="h-util" id="secUtil" hidden>
-            <h2 class="label" id="h-util">Utilities</h2>
+        <section class="section" data-reveal aria-labelledby="h-util" id="secUtil" hidden>
+            <div class="section-head">
+                <h2 class="section-label" id="h-util">Utilities</h2>
+            </div>
             <div id="listUtil"></div>
         </section>
 
         <!-- after the list, the way to get them -->
-        <section class="section" id="secInstall" hidden>
-            <a href="./" class="press row">
-                <svg class="row-glyph" viewBox="3.1 3.1 17.8 17.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                <span class="row-body"><span class="row-title">Add the repository</span></span>
-                <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>
-            </a>
+        <section class="section" data-reveal id="secInstall" hidden>
+            <div class="rows rows-more">
+                <a href="./" class="row">
+                    <span class="row-ico"><svg class="row-glyph" viewBox="3.1 3.1 17.8 17.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+                    <span class="row-body">
+                        <span class="row-title">Add the repository</span>
+                    </span>
+                    <svg class="row-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+                </a>
+            </div>
         </section>
 
-    </main>
+        <p class="note" id="failed" hidden>Couldn't load the package list. Try again in a moment.</p>
 
-    <footer class="foot">
-        <div class="col">
-            <span>© 2021–2026 catchmind</span>
-            <a href="https://t.me/catchmind24?direct" target="_blank" rel="noopener noreferrer">Contact</a>
-        </div>
-    </footer>
+        <footer class="footer" data-reveal>
+            <p>© 2021–2026 <span>catchmind</span></p>
+        </footer>
+
+    </main>
 
     <script>
     (()=>{
@@ -183,7 +261,7 @@
         const hasMotion = !matchMedia('(prefers-reduced-motion:reduce)').matches;
         const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent)
             || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        const ARROW = '<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5.5l6.5 6.5L9 18.5"/></svg>';
+        const ARROW = '<svg class="row-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>';
         const EAGER_ICONS = 8;   // roughly the first screen; the rest load as they scroll in
 
         const el = (tag, cls, text) => {
@@ -325,7 +403,7 @@
             }
 
             if(isIOS){
-                const a = el('a', 'press tw-open', 'Open in Sileo');
+                const a = el('a', 'tw-open', 'Open in Sileo');
                 a.href = 'sileo://package/' + encodeURIComponent(p.package);
                 panel.append(a);
             }
