@@ -1,0 +1,97 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionStackView",
+    "tintColor": "#D1B06B",
+    "title": "Duolingo++",
+    "views": [
+        {
+            "class": "DepictionHeaderView",
+            "title": "All Versions",
+            "useBottomMargin": true
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
+                    "text": "1.1.1",
+                    "alignment": 0,
+                    "textColor": "#D1B06B",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Nov 30, 2025",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Minor popup design update",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
+                    "text": "1.1.0",
+                    "alignment": 0,
+                    "textColor": "#D1B06B",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Nov 3, 2025",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Redesigned popup interface",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
+                    "text": "1.0.0",
+                    "alignment": 0,
+                    "textColor": "#D1B06B",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Nov 1, 2025",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Initial release",
+            "useSpacing": true
+        }
+    ]
+}

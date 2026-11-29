@@ -77,10 +77,25 @@
             "tintColor": "#D1B06B",
             "views": [
                 {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.5",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "2.0.5",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 25, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
                 },
                 {
                     "class": "DepictionMarkdownView",
@@ -91,10 +106,25 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.4",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "2.0.4",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 24, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
                 },
                 {
                     "class": "DepictionMarkdownView",
@@ -105,10 +135,25 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.3",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "2.0.3",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Jun 9, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
                 },
                 {
                     "class": "DepictionMarkdownView",
@@ -119,85 +164,10 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.2",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Minor popup design update",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.1",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Improved stability",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
-                    "class": "DepictionLabelView",
-                    "text": "2.0.0",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Restored premium features\n- Added support for iOS 26\n- Redesigned popup interface",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
-                    "class": "DepictionLabelView",
-                    "text": "1.0.2",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed bugs",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
-                    "class": "DepictionLabelView",
-                    "text": "1.0.1",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed bugs",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
-                    "class": "DepictionLabelView",
-                    "text": "1.0.0",
-                    "useBottomMargin": false,
-                    "textColor": "#D1B06B"
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Initial release",
-                    "useSpacing": true
+                    "class": "DepictionTableButtonView",
+                    "title": "All Versions (9)",
+                    "action": "depiction-https://catchmindb.github.io/depictions/history/epop++.json",
+                    "tintColor": "#D1B06B"
                 }
             ]
         }
