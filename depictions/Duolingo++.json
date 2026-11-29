@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks Duolingo Max — unlimited hearts, no ads, Legendary, Video Call, Roleplay and the other Max benefits.\n\n**Also in Duolingo++**\n- **Always-on XP Boost** — 1.5x, 2x or 3x XP from every lesson\n- **Timer boosts** — using one doesn't lower your count\n- **Streak freeze refill** — tops you up to 2 free streak freezes when you open the app, no gems spent\n- **Block tracking** — stops the analytics and crash reports the app still sends with data collection turned off\n- **Hide Explain My Answer** — explanations come from the server and only show an error, so the button is hidden\n- **Developer menu** — Duolingo's DEBUGGING TOOLS at the bottom of Settings\n- **Duolingo++ Settings** — turn each feature on or off at the top of the app's Settings",
+                    "markdown": "Unlocks Duolingo Max — unlimited hearts, no ads, Legendary, Video Call, Roleplay and the other Max benefits.\n\n**Also in Duolingo++**\n- **Always-on XP Boost** — 1.5x, 2x or 3x XP from every lesson\n- **Timer boosts** — using one doesn't lower your count\n- **Streak freeze refill** — tops you up to 2 free streak freezes when you open the app, no gems spent\n- **Block tracking** — stops the analytics and crash reports the app still sends with data collection turned off\n- **Developer menu** — Duolingo's DEBUGGING TOOLS at the bottom of Settings\n- **Duolingo++ Settings** — turn each feature on or off at the top of the app's Settings",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },
@@ -99,7 +99,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "- Rewritten for Duolingo 7.149.2\n- Added Duolingo++ settings at the top of Settings\n- Always-on XP Boost with 1.5x, 2x or 3x\n- Timer boosts are no longer used up and show your real count\n- Free streak freeze auto-refill\n- Optional developer menu\n- Option to hide Explain My Answer\n- Option to block analytics and crash reports, on by default\n- Fixed the shop showing free trial and upgrade offers\n- XP Boost no longer counts down in the shop\n- Fixed bottom tabs and menus getting stuck when switching courses\n- Video Call and Roleplay now only appear in language courses\n- Subscription details now look like a regular yearly plan\n- Fixed other users showing a Max badge\n- New startup badge with an expandable card",
+                    "markdown": "- Rewritten for Duolingo 7.149.2\n- Added Duolingo++ settings at the top of Settings\n- Always-on XP Boost with 1.5x, 2x or 3x\n- Timer boosts are no longer used up and show your real count\n- Free streak freeze auto-refill\n- Optional developer menu\n- Option to block analytics and crash reports, on by default\n- Fixed the shop showing free trial and upgrade offers\n- XP Boost no longer counts down in the shop\n- Fixed bottom tabs and menus getting stuck when switching courses\n- Video Call and Roleplay now only appear in language courses\n- Subscription details now look like a regular yearly plan\n- Fixed other users showing a Max badge\n- New startup badge with an expandable card",
                     "useSpacing": true
                 },
                 {
