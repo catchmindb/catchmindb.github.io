@@ -306,14 +306,18 @@
                 panel.append(dl);
             }
 
+            // newest changelog entry: a row [version | date] (or, in older depictions, a bare version label)
             const log = views(p.dep, 1);
-            const li = log.findIndex(v => v.class === 'DepictionLabelView');
+            const li = log.findIndex(v => v.class === 'DepictionLabelView' ||
+                (v.class === 'DepictionStackView' && v.orientation === 'landscape'));
+            const head = li >= 0 ? (log[li].views || [log[li]]).filter(v => v.class === 'DepictionLabelView') : [];
             const notes = li >= 0 && log.slice(li + 1).find(v => v.class === 'DepictionMarkdownView');
-            if(notes){
+            if(notes && head.length){
                 const box = el('div', 'tw-new');
-                // the newest changelog entry is the build on the repo, so it carries the release day
-                const day = p.released && log[li].text === p.version ? ' · ' + fullDate(p.released) : '';
-                box.append(el('p', 'tw-new-h', 'New in ' + log[li].text + day));
+                const ver = head[0].text;
+                const day = (head[1] && head[1].text) ? ' · ' + head[1].text
+                    : (p.released && ver === p.version ? ' · ' + fullDate(p.released) : '');
+                box.append(el('p', 'tw-new-h', 'New in ' + ver + day));
                 const body = el('div');
                 body.innerHTML = markdown(notes.markdown);
                 box.append(body);
