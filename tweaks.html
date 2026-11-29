@@ -22,8 +22,8 @@
             display:flex;
             align-items:center;
             justify-content:center;
-            width:28px;height:28px;
-            margin-left:-6px;
+            width:34px;height:34px;
+            margin-left:-8px;
             border-radius:9px;
             color:var(--t-sep);
             -webkit-tap-highlight-color:transparent;
@@ -31,25 +31,25 @@
         }
         .back:hover{color:var(--t-mono);background:var(--tile)}
         .back:active{background:var(--tile-press)}
-        .back svg{width:14px;height:14px}
+        .back svg{width:17px;height:17px}
 
         /* section label: the quiet mono of the card, on the card's top edge */
         .label{
             font-family:var(--mono);
-            font-size:.6875rem;
+            font-size:.75rem;
             font-weight:400;
             letter-spacing:.12em;
             text-transform:uppercase;
             color:var(--t-quiet);
-            padding:14px 16px 6px;
+            padding:18px 20px 8px;
         }
 
         /* ── Catalog rows ── */
-        .tw{position:relative;margin:0 6px;border-radius:14px;scroll-margin-top:16px;transition:background .22s ease-out}
+        .tw{position:relative;margin:0 8px;border-radius:16px;scroll-margin-top:16px;transition:background .22s ease-out}
         .tw+.tw::before{
             content:'';
             position:absolute;
-            top:0;left:62px;right:10px;
+            top:0;left:74px;right:12px;
             height:var(--hair);
             background:var(--line);
         }
@@ -65,12 +65,12 @@
         .tw-sum::marker{content:''}
         .tw-sum:active{background:var(--tile-hover)}
 
-        .tw-head{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 10px}
+        .tw-head{display:flex;align-items:center;gap:14px;padding:12px 14px 12px 12px}
 
         .tw-ico{
-            width:40px;height:40px;
+            width:48px;height:48px;
             flex-shrink:0;
-            border-radius:10px;
+            border-radius:12px;
             background:var(--tile);
             box-shadow:0 0 0 var(--hair) rgba(255,255,255,.12);
             object-fit:cover;
@@ -79,7 +79,7 @@
         .tw-text{flex:1;min-width:0}
         .tw-line{display:flex;align-items:baseline;gap:8px}
         .tw-title{
-            font-size:.9375rem;
+            font-size:1.0625rem;
             font-weight:500;
             color:var(--t-label);
             white-space:nowrap;
@@ -88,15 +88,15 @@
         }
         .tw-ver{
             font-family:var(--mono);
-            font-size:.6875rem;
+            font-size:.75rem;
             color:var(--t-mono);
             font-variant-numeric:tabular-nums;
             white-space:nowrap;
         }
         .tw-tag{
             display:block;
-            margin-top:1px;
-            font-size:.78rem;
+            margin-top:2px;
+            font-size:.875rem;
             line-height:1.35;
             color:var(--t-detail);
             white-space:nowrap;
@@ -109,8 +109,8 @@
 
         /* expanded panel, aligned with the name column */
         .tw-panel{
-            padding:0 14px 16px 62px;
-            font-size:.84rem;
+            padding:0 16px 18px 74px;
+            font-size:.9375rem;
             line-height:1.6;
             color:var(--t-body);
         }
@@ -131,15 +131,15 @@
             margin-top:12px;
             padding-top:12px;
             border-top:var(--hair) solid var(--rule);
-            font-size:.78rem;
+            font-size:.875rem;
         }
-        .tw-info dt{font-family:var(--mono);font-size:.6875rem;color:var(--t-quiet);padding-top:1px}
+        .tw-info dt{font-family:var(--mono);font-size:.75rem;color:var(--t-quiet);padding-top:1px}
         .tw-info dd{color:var(--t-body)}
 
         .tw-new{margin-top:12px;padding-top:12px;border-top:var(--hair) solid var(--rule)}
         .tw-new-h{
             font-family:var(--mono);
-            font-size:.6875rem;
+            font-size:.75rem;
             letter-spacing:.06em;
             color:var(--sign);
             margin-bottom:4px;
@@ -149,8 +149,8 @@
             display:inline-flex;
             align-items:center;
             margin-top:14px;
-            padding:7px 14px;
-            font-size:.8rem;
+            padding:9px 16px;
+            font-size:.9375rem;
             font-weight:500;
             border-radius:10px;
         }
