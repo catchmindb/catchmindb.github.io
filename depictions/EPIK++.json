@@ -82,6 +82,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "2.2.0",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Nov 30, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Free AI uses refill automatically\n- Saved photos no longer include the AI-generated mark",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "2.1.2",
                             "alignment": 0,
                             "textColor": "#D1B06B",
@@ -135,37 +164,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "2.1.0",
-                            "alignment": 0,
-                            "textColor": "#D1B06B",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 3, 2025",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Redesigned popup interface",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (6)",
+                    "title": "All Versions (7)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/EPIK++.json",
                     "tintColor": "#D1B06B"
                 }

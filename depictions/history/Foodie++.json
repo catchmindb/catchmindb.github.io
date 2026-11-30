@@ -15,6 +15,35 @@
             "views": [
                 {
                     "class": "DepictionLabelView",
+                    "text": "2.2.0",
+                    "alignment": 0,
+                    "textColor": "#D1B06B",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Nov 30, 2026",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Free AI uses never run out\n- Saved photos no longer include the AI-generated mark\n- Blocks the hidden upload of your photos and edit history",
+            "useSpacing": true
+        },
+        {
+            "class": "DepictionSeparatorView"
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
                     "text": "2.1.2",
                     "alignment": 0,
                     "textColor": "#D1B06B",

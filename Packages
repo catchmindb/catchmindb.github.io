@@ -377,16 +377,16 @@ Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.epik++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 372
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epik++_2.1.2_iphoneos-arm.deb
-Size: 51710
-MD5sum: ce88ca9e5f0ac6db22199c8e6bf7e606
-SHA1: 51d7da63f2a189b5830f50963eb4f71da4cf19e3
-SHA256: fb8adcaf6fe6ef99617687ed67d2ebf0751797e5719b4a85774733ccab3a786f
+Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm.deb
+Size: 57594
+MD5sum: f25d51f87fd0cc7d5af97471bbd03073
+SHA1: 722366b5551421a0ee6c1fb865e2119b2e390ec4
+SHA256: 9ee016f3ff3a7500d4fa756e7283a85ee8ab329dd2402fad57ac91a267fcd4aa
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -395,16 +395,16 @@ Name: EPIK++
 Sileodepiction: https://catchmindb.github.io/depictions/EPIK++.json
 
 Package: com.catchmind.epik++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 372
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epik++_2.1.2_iphoneos-arm64.deb
-Size: 51668
-MD5sum: 452f7501d150907fe1ebf86ebc258b92
-SHA1: 4b2781572e40a291df2c77b4071633f34f267e8b
-SHA256: 45bedfc239e914b77b00202b81d9f40d50e033911fda0ebd5a63bd33dd5bd578
+Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm64.deb
+Size: 57834
+MD5sum: 0414b720ab39fea3b1f658d45f0c8450
+SHA1: 4cc2bfada6270a3c6108fbdcb7fe43abe2bf0f8a
+SHA256: 8e17eed16a330d1b208a44dbd7a5123eaebd238e863a0dba9ad7e9ea5455ff3c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -413,16 +413,16 @@ Name: EPIK++
 Sileodepiction: https://catchmindb.github.io/depictions/EPIK++.json
 
 Package: com.catchmind.epik++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 372
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epik++_2.1.2_iphoneos-arm64e.deb
-Size: 51574
-MD5sum: 7d70feac79c59a35898a796beef47987
-SHA1: da8a45735c68f223a6db332a2f67e7072e5ff102
-SHA256: e9b27344c0e3459392e35a27486641d241e74deb0ed40d6e9efffe930a90d2a6
+Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm64e.deb
+Size: 57556
+MD5sum: 1e1b06440ab68598cfa5517707d4c781
+SHA1: 3ee102fc7a37804fcaf30756c64480f0239b7e7f
+SHA256: de5574113e1ad34fd33960e45b1330e209dd7c4e63c9235a460aa08444ddff23
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -539,16 +539,16 @@ Name: Facetune++
 Sileodepiction: https://catchmindb.github.io/depictions/Facetune++.json
 
 Package: com.catchmind.foodie++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.foodie++_2.1.2_iphoneos-arm.deb
-Size: 51780
-MD5sum: f3fc9ab020d28ec3d94b13d5c5e8db9d
-SHA1: 88c0cf6ca3d5cd76642e30cb141a2d12406132d9
-SHA256: 56702099da0e8159234b740083aa408513f02b81e82e6c0f78b9af13cd520578
+Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm.deb
+Size: 65572
+MD5sum: 5a07e1daf1522d2b93befbb02750f617
+SHA1: c3fa35581a980f74d22aba809e8d8298d6178a68
+SHA256: 613acfe3d8e2f6ce3ace802e3f1aad2afdf9e3b04c950652656da7a83af7189c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -557,16 +557,16 @@ Name: Foodie++
 Sileodepiction: https://catchmindb.github.io/depictions/Foodie++.json
 
 Package: com.catchmind.foodie++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.foodie++_2.1.2_iphoneos-arm64.deb
-Size: 51642
-MD5sum: 431ce4b32d37b2d46e1b7ef9318b6c80
-SHA1: 71d02ff14874193c85fc838c25cb8e962316239d
-SHA256: b4c773c40f95f335f647a21e2a0b0908f5e304264d172cb211250fce4b0c4c0f
+Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm64.deb
+Size: 65492
+MD5sum: 2e4bc24da23d1a116e991e1dc35e9ad0
+SHA1: 7269188d8628cc57b1ea37c2af31f6bc35b1fe4e
+SHA256: b8df127d2f89df0e08a7fa59376da7a9544f84b03f1a0f64fb651b336d781e40
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -575,16 +575,16 @@ Name: Foodie++
 Sileodepiction: https://catchmindb.github.io/depictions/Foodie++.json
 
 Package: com.catchmind.foodie++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.foodie++_2.1.2_iphoneos-arm64e.deb
-Size: 51222
-MD5sum: 557ea6c7100618014fad1734e1c3cc35
-SHA1: cfa6e8cfc8c0575de88b5f82dd9db90a3c3700d2
-SHA256: e8241eb26913fd034bafce379363543bd82b25fa79eda8461379689c0ad1f1b5
+Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm64e.deb
+Size: 65540
+MD5sum: 761ee67196d4462f8e1642d16fcfda52
+SHA1: aa8c10050adc7a505a2fa71be6d697db805206fc
+SHA256: a4f38eebfaf95eba98b4984728e757e49fe4f44e7faed85de064acaf8d7674be
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -809,16 +809,16 @@ Name: SNOW++
 Sileodepiction: https://catchmindb.github.io/depictions/SNOW++.json
 
 Package: com.catchmind.soda++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.soda++_2.1.2_iphoneos-arm.deb
-Size: 51710
-MD5sum: ae942ca72e93b63c4f42820f947a98bd
-SHA1: 60af0a726c3342657b86671ba39052bbff566a1c
-SHA256: 93ff290544994d0cf5722521565e78cf5f7b527e4414807a762565541bce4ae3
+Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm.deb
+Size: 65514
+MD5sum: 41e40ce99ca8951a3e6567bbb117fb94
+SHA1: 9591995ac990d00c9a28af21bfd309b23461e358
+SHA256: d9840058faf496f7b8477b2fadc144a793e2d377f1e4b6e0fd46209c3e911c36
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -827,16 +827,16 @@ Name: SODA++
 Sileodepiction: https://catchmindb.github.io/depictions/SODA++.json
 
 Package: com.catchmind.soda++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.soda++_2.1.2_iphoneos-arm64.deb
-Size: 51820
-MD5sum: e84fb8ccb01bf69ef38845f8e76f4ce0
-SHA1: 302336b5303190db5414ec6b3dbf0e522da5ee93
-SHA256: 063ffed7b44090dcd1f388d9805c3acfd10c1947b5bf6a1e3087cc8ab03aa57d
+Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm64.deb
+Size: 65524
+MD5sum: ea888dfcd83c5e7401a62a9e73cabb39
+SHA1: 4aa1e3f17584bb7c4e55a7e6fb9dfef3768db104
+SHA256: 27cd854c04dd841e7291dd2e33b7f96a021a767824539d086cebbc4bc77ae9cd
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -845,16 +845,16 @@ Name: SODA++
 Sileodepiction: https://catchmindb.github.io/depictions/SODA++.json
 
 Package: com.catchmind.soda++
-Version: 2.1.2
+Version: 2.2.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.soda++_2.1.2_iphoneos-arm64e.deb
-Size: 51666
-MD5sum: a7fa2d0837649e8bca4cd4771bcead88
-SHA1: 7e3cee65159889deda091b05abe14d038aee375f
-SHA256: c32609a8a0cc6e234a16ef3007a746cc39dbf0a771bcb31e66f40a490fc610c6
+Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm64e.deb
+Size: 65250
+MD5sum: 2756daf3e1e4e5b96fb2c4448ce8c008
+SHA1: 4ab6a39bc5c8c12eedf8d5fcad5a7051739bd0ed
+SHA256: a5c75a8a268f90365acd3e0131b5a8c98c6fa03e099275edbb389144613ad093
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
