@@ -755,16 +755,16 @@ Name: ShipInfo++
 Sileodepiction: https://catchmindb.github.io/depictions/ShipInfo++.json
 
 Package: com.catchmind.snow++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.snow++_1.1.2_iphoneos-arm.deb
-Size: 49942
-MD5sum: 69264dcf89292c0637ee911a74563a2d
-SHA1: 18dbe115a75e7fd1a033ee824b5dd50a624d3517
-SHA256: 377bb4e085706f72a095ed3d3ed3ceb367660eea70416e279a06ea12194264be
+Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm.deb
+Size: 63696
+MD5sum: 37bb0be27f902cb006c89e82614479d2
+SHA1: 3972871f8ec8cc3e28569ac2190ed404744ced66
+SHA256: bb551c62e0318e3d3bb4eb117b90f80a4a0e526edf99e32a33e331809b9130be
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -773,16 +773,16 @@ Name: SNOW++
 Sileodepiction: https://catchmindb.github.io/depictions/SNOW++.json
 
 Package: com.catchmind.snow++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.snow++_1.1.2_iphoneos-arm64.deb
-Size: 50294
-MD5sum: 7245fdf2cf28b716538a0d18c35247c3
-SHA1: cf6f731214e461c9ceee858284ee525092470e93
-SHA256: 2ff12d1da034d57f64292e4d78d3e5330409964ef61ad079c11f944b05b2039e
+Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm64.deb
+Size: 63732
+MD5sum: 0d652c1984879430422475fee6682f79
+SHA1: dd01cddf53341e50db3b08c77e0c780d81f285dd
+SHA256: d8dab63ddc491f1dd616db301cf8fce76ba652df4bfdc1bb5f0a0f8c24c422fe
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -791,16 +791,16 @@ Name: SNOW++
 Sileodepiction: https://catchmindb.github.io/depictions/SNOW++.json
 
 Package: com.catchmind.snow++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.snow++_1.1.2_iphoneos-arm64e.deb
-Size: 50102
-MD5sum: 4dcbf26dd945eb04239e22640b27a07e
-SHA1: 23a51e2d9565e3af98dd89084f118dae26e8361c
-SHA256: 56794dd174a0a63d0e23cb50332b4d222253e5d5dea691e6aba61bd95525dfe4
+Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm64e.deb
+Size: 64088
+MD5sum: 280aa89fcf38bbbd231a13d1f7dfd13b
+SHA1: 66dd8a2505ad1eef7b5032ad59d9185bf2438744
+SHA256: e858a441f30685e35dba348c9bdc1bc22626e21aa63196e5ecba9ff5b604aa1f
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
