@@ -53,16 +53,16 @@ Name: SOOP++
 Sileodepiction: https://catchmindb.github.io/depictions/SOOP++.json
 
 Package: com.catchmind.b612++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.b612++_1.1.2_iphoneos-arm.deb
-Size: 50140
-MD5sum: 86f86cdfe311584ec7ca5943101ad242
-SHA1: 47916fd2407a35a82c22d63815c1d35c024f2473
-SHA256: 160816fc0ec459efc07f667d79bfd8005a7bc9406c06b5f90c1a7693be0e9370
+Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm.deb
+Size: 63704
+MD5sum: 0b50c12609b59286b8c364f6ac6e04cb
+SHA1: c62029bb9f417368bed56e1c3d079f58af677a03
+SHA256: 8692d6cdb3979e77464f53622d50dc12b880dcd31dc4aeb0005543df928fb60d
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -71,16 +71,16 @@ Name: B612++
 Sileodepiction: https://catchmindb.github.io/depictions/B612++.json
 
 Package: com.catchmind.b612++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.b612++_1.1.2_iphoneos-arm64.deb
-Size: 50330
-MD5sum: 9a857132f55fce149dd15456347806da
-SHA1: 62f7383ab7514614a19f775adeb5749e125ec749
-SHA256: c1cb9dc187bb9b7784a03bc4d069000c84f3cc4967e268d70984453fe977bbe9
+Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm64.deb
+Size: 64644
+MD5sum: 91d0cecc9324caab91d3cb1ec9b1e8a2
+SHA1: 2903ebd4e44a8add7aea83441143ef2c5e9a34a6
+SHA256: 5bd4ab74d5d64714fda01e5ff0bf161b46692f8e3926b2c12a52e76758c9e82b
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -89,16 +89,16 @@ Name: B612++
 Sileodepiction: https://catchmindb.github.io/depictions/B612++.json
 
 Package: com.catchmind.b612++
-Version: 1.1.2
+Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 388
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.b612++_1.1.2_iphoneos-arm64e.deb
-Size: 50076
-MD5sum: f3275a919d72e8fb4d74b4e550afeab7
-SHA1: ba558e86865d25c2bc46244228157210e071d4b3
-SHA256: 42b05ba208a9e57e76802c02d0187be9aba9a4d9abb71ae7252f4a476a3df1a5
+Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm64e.deb
+Size: 63994
+MD5sum: 64d9a7cdbcd35b8b23dca73a5afcf2bc
+SHA1: 2291675e0d138b137bcd511c3ab4b271f52be950
+SHA256: 514de402496f649716b78a2d682ed4a7a55c7186b330db34966ab145061b134e
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
