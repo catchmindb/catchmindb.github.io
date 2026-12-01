@@ -215,58 +215,58 @@ Name: Cake++
 Sileodepiction: https://catchmindb.github.io/depictions/Cake++.json
 
 Package: com.catchmind.camscanner++
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 1224
+Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.camscanner++_1.0.0_iphoneos-arm.deb
-Size: 375526
-MD5sum: 105f00a61f98940abbbe0549371d38c2
-SHA1: 8ceea28d5199ed77fa0cc0f9bbd9647cf318e351
-SHA256: bbf19d9ccc20a244417a591ee25aa76e01aa72adb3313eec9980c22a3568db04
+Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm.deb
+Size: 53016
+MD5sum: 70298a254f3a6a7a7e553cf482ba8a87
+SHA1: dd2478f9f39c1e5e87052408ab2bf4cb56041409
+SHA256: edd74b9c9063387766a186bce55a84fb1905365b0cd925b0f2a155d6b536e9d9
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/d8/1d/1bd81d4c-0fea-32fd-7f75-0f803340a3b6/AppIconLite-0-1x_U007ephone-0-6-0-0-P3-85-220-0.png/512x512bb.jpg
 Name: CamScanner++
-Sileodepiction: https://github.com/catchmindb/catchmindb.github.io/raw/main/depictions/CamScanner++.json
+Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
 Package: com.catchmind.camscanner++
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 1224
+Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.camscanner++_1.0.0_iphoneos-arm64.deb
-Size: 375560
-MD5sum: ae26ab19f0a436090a6117f6a18be631
-SHA1: a82438f55c3616e9bc6da41829772e6c19010cc0
-SHA256: 46d5e802e44be4c2ab04d4ee699ba583327e9c542a1ca240da2c6c883ecd6c80
+Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm64.deb
+Size: 53150
+MD5sum: b4f4690c8ae05dcb67bc7543eaf7e6e1
+SHA1: 0f95e49858a2e474fcf6815307b2a5103054ba24
+SHA256: 9d71d9e9c94c8945e5f6b8135f2af6a2a44ec027c3936ee280cb23095bceed9e
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/d8/1d/1bd81d4c-0fea-32fd-7f75-0f803340a3b6/AppIconLite-0-1x_U007ephone-0-6-0-0-P3-85-220-0.png/512x512bb.jpg
 Name: CamScanner++
-Sileodepiction: https://github.com/catchmindb/catchmindb.github.io/raw/main/depictions/CamScanner++.json
+Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
 Package: com.catchmind.camscanner++
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 1224
+Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.camscanner++_1.0.0_iphoneos-arm64e.deb
-Size: 375780
-MD5sum: c40dec8a3f475101aee4ee4d4a2ad489
-SHA1: 03d67921fe07a7ff19040a95330a149bf0a8efad
-SHA256: b7a238a095d7848bbbe22af24118fb6616fc80b426f3b6dbdb6b0b46ac9e7b6d
+Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm64e.deb
+Size: 53312
+MD5sum: e6bfef78f39f1cc0e7fffeae71657b77
+SHA1: 4dd1416ea94a8d89aa3a29226addbc0e2b35dff2
+SHA256: 8a2d16a441aa85df76081375e9c09604a6ac0cc0e2c134e62bbb1c925432c671
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/d8/1d/1bd81d4c-0fea-32fd-7f75-0f803340a3b6/AppIconLite-0-1x_U007ephone-0-6-0-0-P3-85-220-0.png/512x512bb.jpg
 Name: CamScanner++
-Sileodepiction: https://github.com/catchmindb/catchmindb.github.io/raw/main/depictions/CamScanner++.json
+Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
 Package: com.catchmind.chzzk++
 Version: 1.0.5
