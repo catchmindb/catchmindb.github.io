@@ -6,6 +6,19 @@
 # Enable once per clone:  git config core.hooksPath .githooks
 # Runs scripts/index.sh natively when dpkg-scanpackages exists, else through WSL.
 # If neither is available it only warns; CI still rebuilds the index after push.
+#
+# Also guards identity on every commit (public repo): author and committer must be a GitHub
+# noreply address, and no Maintainer/Author line in Packages may carry an email.
+
+for who in GIT_AUTHOR_IDENT GIT_COMMITTER_IDENT; do
+  case "$(git var "$who" 2>/dev/null)" in
+    *"@users.noreply.github.com>"*) ;;
+    *)
+      echo "pre-commit: $who is not a GitHub noreply address (set: git config --local user.email <id>+<name>@users.noreply.github.com)" >&2
+      exit 1
+      ;;
+  esac
+done
 
 git diff --cached --name-only -- debs/ | grep -q . || exit 0
 
@@ -24,6 +37,11 @@ else
   echo "pre-commit: dpkg-scanpackages not found, leaving the index to CI" >&2
 fi
 git add Packages Packages.gz Release 2>/dev/null || true
+
+if grep -Eq '^(Maintainer|Author):.*@' Packages 2>/dev/null; then
+  echo "pre-commit: Packages has an email in Maintainer/Author; use just the name in the deb's control" >&2
+  exit 1
+fi
 
 # release days for the site ("last update today"); plain bash + git, runs anywhere
 bash scripts/released.sh && git add released.json
