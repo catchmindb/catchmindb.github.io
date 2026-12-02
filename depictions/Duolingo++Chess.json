@@ -87,7 +87,7 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
-                            "text": "0.1.0",
+                            "text": "1.0.0",
                             "alignment": 0,
                             "textColor": "#D1B06B",
                             "fontWeight": "semibold",
