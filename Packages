@@ -431,16 +431,16 @@ Name: EPIK++
 Sileodepiction: https://catchmindb.github.io/depictions/EPIK++.json
 
 Package: com.catchmind.epop++
-Version: 2.0.6
+Version: 2.0.7
 Architecture: iphoneos-arm
 Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epop++_2.0.6_iphoneos-arm.deb
-Size: 53276
-MD5sum: 209ae8e8708b659ee5fc0a3ec4ba28a0
-SHA1: 1e587074e3a1a80f2403c4e7d0c29de0e2b6d178
-SHA256: b385b0231465bd0d0cff3c32cf2bb63d68fd0af44dfbe22dadadf8398f67c894
+Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm.deb
+Size: 52998
+MD5sum: 1799d686ef0af81d115c6ada6fc4b456
+SHA1: 50ff47df773afebb564af325807e84ace23fdc6d
+SHA256: efcdd19f392325bd60652ce9ce586557631fb38d002eb051a3f624c562cf1b3c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -449,16 +449,16 @@ Name: 말해보카++
 Sileodepiction: https://catchmindb.github.io/depictions/epop++.json
 
 Package: com.catchmind.epop++
-Version: 2.0.6
+Version: 2.0.7
 Architecture: iphoneos-arm64
 Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epop++_2.0.6_iphoneos-arm64.deb
-Size: 53422
-MD5sum: ee05dd5be4313cc296c1d3da796962ff
-SHA1: 2eb581fc5adf3926af186cdbfaea9bc0239acfc6
-SHA256: 78dcff1f2c5100453793f1357eac442e06f9b12ce7f5537885c6effa216d7b67
+Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm64.deb
+Size: 53346
+MD5sum: aca7b1e32945d076125ffdd6b23d4e60
+SHA1: 05fd596373a58c62832d9af780e1afc84e637046
+SHA256: cd451af833b9eb421a89662facc0f3d6ab85b1cfd8bba1d4af17f20a5110728f
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -467,16 +467,16 @@ Name: 말해보카++
 Sileodepiction: https://catchmindb.github.io/depictions/epop++.json
 
 Package: com.catchmind.epop++
-Version: 2.0.6
+Version: 2.0.7
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.epop++_2.0.6_iphoneos-arm64e.deb
-Size: 53290
-MD5sum: a65ce2821136d6b5beafa9bbe474cc37
-SHA1: 95a2360d3ab12ed69ce5208010ffabffa325d6d2
-SHA256: 399b7b04e6181490e5bb91f29ff8c46192dd19953397c3d9614d01223b4ccf2a
+Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm64e.deb
+Size: 53194
+MD5sum: 3723981d1af334819681eab72f0d30c1
+SHA1: 4f8aa78fc34cc9797c731342d9f32e73087fd790
+SHA256: 7d86f1b28f77ca1a860f8677cc2afc9261c0b4b26ee1778e61b08e4cac4692a7
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind

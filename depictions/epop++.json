@@ -75,6 +75,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "2.0.7",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 2, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Removed league participation to prevent account suspensions",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "2.0.6",
                             "alignment": 0,
                             "textColor": "#D1B06B",
@@ -128,37 +157,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "2.0.4",
-                            "alignment": 0,
-                            "textColor": "#D1B06B",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 24, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Fixed league participation",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (10)",
+                    "title": "All Versions (11)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/epop++.json",
                     "tintColor": "#D1B06B"
                 }
