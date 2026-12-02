@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **BeautyPlus**.",
+                    "markdown": "Unlocks the premium subscription features in **BeautyPlus**.\n\n**Also in BeautyPlus++**\n- **Unlimited credits** — for the paid AI features\n- **No BeautyPlus logo** — on AI Filter results\n- **No AI mark** — saved photos don't include the AI-generated mark\n- **Block tracking** — stops usage analytics and performance reports\n- **No forced consent** — skips the consent screen on first launch",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },

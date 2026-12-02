@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **EPIK**.",
+                    "markdown": "Unlocks the premium subscription features in **EPIK**.\n\n**Also in EPIK++**\n- **Premium AI refills** — the 20 monthly Premium AI uses refill automatically\n- **No AI mark** — saved photos don't include the AI-generated mark",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },

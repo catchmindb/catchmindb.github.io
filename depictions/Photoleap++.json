@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **Photoleap**.\n\nAlso blocks the hidden upload of your photos for AI training and in-app session recording.",
+                    "markdown": "Unlocks the premium subscription features in **Photoleap**.\n\n**Also in Photoleap++**\n- **Block photo collection** — stops the hidden upload of your photos for AI training\n- **Block tracking** — usage analytics, including face details read from your photos, stay on your phone\n- **Block session recording** — stops the app from recording how you use it",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },
