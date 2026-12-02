@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **B612**.",
+                    "markdown": "Unlocks the premium subscription features in **B612**.\n\n**Also in B612++**\n- **No AI mark** — saved photos don't include the AI-generated mark\n- **Block photo collection** — stops the hidden upload of your photos and edit history",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },

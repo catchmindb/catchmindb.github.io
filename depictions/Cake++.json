@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **Cake**.",
+                    "markdown": "Unlocks the premium subscription features in **Cake**.\n\n**Also in Cake++**\n- **No launch ad** — removes the sale ad that pops up on launch",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },
