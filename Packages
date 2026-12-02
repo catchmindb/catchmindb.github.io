@@ -592,6 +592,168 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/50/84/58508498-cf
 Name: Foodie++
 Sileodepiction: https://catchmindb.github.io/depictions/Foodie++.json
 
+Package: com.catchmind.lightleap++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm.deb
+Size: 59464
+MD5sum: a31171b4116ae1c1ceebb210afadbce4
+SHA1: 86e2dfa9ed5f3b7cb16e64be8e007c9c0d036714
+SHA256: 4519bb30da5018ff5ac8b343479f106011d142e742bddc0e0d690eebeb33bf87
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/e2/95/47e295dd-7e80-6b5f-727a-de1788ed74e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Lightleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Lightleap++.json
+
+Package: com.catchmind.lightleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm64.deb
+Size: 59448
+MD5sum: 9f3dce55fa8efa0eba34973921f833f3
+SHA1: a722e9aacfc753f176bd25d6854f59f89ff0653c
+SHA256: b4b92356b56bf500566681688b738da9b6daa38c2d2a4f44f38a32f6af4408d2
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/e2/95/47e295dd-7e80-6b5f-727a-de1788ed74e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Lightleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Lightleap++.json
+
+Package: com.catchmind.lightleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm64e.deb
+Size: 59248
+MD5sum: 1f186691d52d7de26d8c0a05ae1f8dd3
+SHA1: 7009a4a7efd7efe8f1798b4e35444180e7ba2d99
+SHA256: 1c805c688512090ecef9e3b1a087f3afa5a8aca8aeb44316468aa46bd1f6010a
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/e2/95/47e295dd-7e80-6b5f-727a-de1788ed74e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Lightleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Lightleap++.json
+
+Package: com.catchmind.motionleap++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm.deb
+Size: 58974
+MD5sum: eabfb4fd25356a1a2ade74d8d775c58d
+SHA1: 8e52ca9ae1503749611c675ae19507d8de7b6b47
+SHA256: b5d4288c0207ffbb71640a52fa482d0ec9b8873d93332dee1f18f4f9d9776e41
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4e/45/ce4e45ec-4c28-b49b-4480-bf334e5c84c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Motionleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Motionleap++.json
+
+Package: com.catchmind.motionleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm64.deb
+Size: 58756
+MD5sum: 7677d0d66fc7dc6aa623fcf2fefab7c3
+SHA1: da2301bdd48f92c0f51ef4aefa8bf1a0e86c76f1
+SHA256: e86955c63aafce593d487befd26bd4c640330511f6af9535289e2a19c64aa9cb
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4e/45/ce4e45ec-4c28-b49b-4480-bf334e5c84c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Motionleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Motionleap++.json
+
+Package: com.catchmind.motionleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm64e.deb
+Size: 58946
+MD5sum: 7ed370b89d1c85db29a933ed615df1b0
+SHA1: ce93e3f705f72d34402167ab7ee480ab4ef39679
+SHA256: 3a2284fc2f90804da3c6055b20829a81c81e1a8691516f99b63999f08f15adad
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/4e/45/ce4e45ec-4c28-b49b-4480-bf334e5c84c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Motionleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Motionleap++.json
+
+Package: com.catchmind.photoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm.deb
+Size: 58612
+MD5sum: 4690b875f5302b0804a4ac365316223a
+SHA1: 175b3204b762f3ca9bf324d76469ae54d6a65d1b
+SHA256: fc6b4d23fd91db42850448aadea2e6385b716bdd62aab6b4a2f2036f02734ccd
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/c1/af/17c1af74-f40a-26d8-991c-36a047b13d17/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+Name: Photoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Photoleap++.json
+
+Package: com.catchmind.photoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm64.deb
+Size: 58634
+MD5sum: d56f169da1608696d1cf887d63087b44
+SHA1: 87fdcea726abeb0058ccdc8d5995eaf767d004da
+SHA256: 3bcbfbf134ae36ab3bf7e7f08feb5b65ec370ee97e9ee09d0bab335dbde040f1
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/c1/af/17c1af74-f40a-26d8-991c-36a047b13d17/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+Name: Photoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Photoleap++.json
+
+Package: com.catchmind.photoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm64e.deb
+Size: 58612
+MD5sum: 33b1fd2253fe046f327112d16dc983f0
+SHA1: 03c9658bf6ef6dd4061394ee1102a8857ba23da9
+SHA256: fd1521457888f04705ea3bbdb6f4f925d8e521b2b7211d6316fb5131e1e3e4c8
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/c1/af/17c1af74-f40a-26d8-991c-36a047b13d17/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+Name: Photoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Photoleap++.json
+
 Package: com.catchmind.picsart++
 Version: 1.1.2
 Architecture: iphoneos-arm
@@ -921,4 +1083,58 @@ Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/ae/aa/00aeaa87-665c-7a29-278f-de021522e45b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
 Name: Speak++
 Sileodepiction: https://catchmindb.github.io/depictions/Speak++.json
+
+Package: com.catchmind.videoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm.deb
+Size: 58516
+MD5sum: ceedeb0011da9eadfe0dcd03678f35d1
+SHA1: 8a39aa659bc3ef73408919137e6531109f798ee4
+SHA256: c8d0b1b1a5c470b0a09d92e2951acff4e6f099fb22781c25bfc3c3a2276899cb
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/ed/30/74ed30fc-f0a7-9d62-4b9d-c363cec04199/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Videoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Videoleap++.json
+
+Package: com.catchmind.videoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm64.deb
+Size: 58490
+MD5sum: f726c64bb1413ec4b1873f210ee41818
+SHA1: 3ed2b4d7bcab5cd3c5601b11bf843d4d91577fdd
+SHA256: 40294eb85614eb45b053d3ab0f99cb0f8a5db0f68cbb58f66bf8e7cafa9406b5
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/ed/30/74ed30fc-f0a7-9d62-4b9d-c363cec04199/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Videoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Videoleap++.json
+
+Package: com.catchmind.videoleap++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 356
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm64e.deb
+Size: 58438
+MD5sum: 2e725fc93ea7485bc089c4cdc28be4bb
+SHA1: c94a65a9848adc28b2ee96c9ad7a92239dc20456
+SHA256: 0779d5c007f14bcad8728aea800b9cd4d77244d06e8ed8d0c56dd1c8eed3ca93
+Section: Tweaks
+Description: Premium subscription
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/ed/30/74ed30fc-f0a7-9d62-4b9d-c363cec04199/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: Videoleap++
+Sileodepiction: https://catchmindb.github.io/depictions/Videoleap++.json
 
