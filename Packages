@@ -322,6 +322,60 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-47
 Name: CHZZK++
 Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
 
+Package: com.catchmind.duolingo++.chess
+Version: 0.1.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 816
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.duolingo++.chess_0.1.0_iphoneos-arm.deb
+Size: 244980
+MD5sum: 0df304e18c298bfcc91b4dd486a685f3
+SHA1: ce57e06c7cded04af4281397d0cc2548ce2f893c
+SHA256: f037fa4242ed676a329fe9afb7a47b68ecdaac0d17c9c190fc32529fc88c5cd4
+Section: Tweaks
+Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Author: catchmind
+Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
+Name: Duolingo++ Chess
+Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
+
+Package: com.catchmind.duolingo++.chess
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 816
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.duolingo++.chess_0.1.0_iphoneos-arm64.deb
+Size: 245426
+MD5sum: 9dcd4b6e677cbec867a824a424083888
+SHA1: 84110ac486df7ac321fdb46166fb5060cfb69be5
+SHA256: a8a7852a7e5cc7cb2efc6c9e4687cb3688afc0ec85857d83db50df602d1b89db
+Section: Tweaks
+Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Author: catchmind
+Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
+Name: Duolingo++ Chess
+Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
+
+Package: com.catchmind.duolingo++.chess
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 816
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.duolingo++.chess_0.1.0_iphoneos-arm64e.deb
+Size: 245102
+MD5sum: 2d6b75efa1c0e4d44458808bb9effb42
+SHA1: 7ba18621bb2a75741d5e51aef374dfeaf841be85
+SHA256: 0866c545f519a860ab18f97f669e356cd89583298bfb70716f26b2e32e386624
+Section: Tweaks
+Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Author: catchmind
+Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
+Name: Duolingo++ Chess
+Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
+
 Package: com.catchmind.duolingo++
 Version: 1.2.1
 Architecture: iphoneos-arm
