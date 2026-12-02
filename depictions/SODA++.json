@@ -17,7 +17,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Unlocks the premium subscription features in **SODA**.\n\n**Also in SODA++**\n- **Unlimited Premium AI** — the 20 monthly Premium AI uses never run out\n- **No AI mark** — saved photos don't include the AI-generated mark\n- **Block photo collection** — stops the hidden upload of your photos and edit history",
+                    "markdown": "Unlocks the premium subscription features in **SODA**.\n\n**Also in SODA++**\n- **Unlimited AI Style** — the 20 monthly AI Style uses never run out\n- **No AI mark** — saved photos don't include the AI-generated mark\n- **Block photo collection** — stops the hidden upload of your photos and edit history",
                     "useSpacing": true,
                     "tintColor": "#D1B06B"
                 },
