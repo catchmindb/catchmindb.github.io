@@ -323,16 +323,16 @@ Name: CHZZK++
 Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm
 Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.0_iphoneos-arm.deb
-Size: 246904
-MD5sum: 6ec00656dc58fc19e661ca1f6b8a40e6
-SHA1: 0ffca03329859a27b78a1314857d445948893fa2
-SHA256: 33aa28826ed365bb98eedc14ce95c723790b3606a349600121fb2f7e737dbf18
+Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm.deb
+Size: 246874
+MD5sum: 1ab5feb59b458cc47f23a19472064b53
+SHA1: ed0d744e1d00ec1c78cbe2aa8f6cd8596ce64dc5
+SHA256: 7f907ef78115b1fc2246548b4b9882f784da875e8627197b05eb800a6568431a
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
@@ -341,16 +341,16 @@ Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64
 Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.0_iphoneos-arm64.deb
-Size: 246796
-MD5sum: 5e0451b96c5b819916942dd9e2ecf37b
-SHA1: 011d796590fe80ba096a51b4506a41fc247bd1e2
-SHA256: 5be5a9738574166978f073feacdad15829baf362530ef1037ed137023de0dedd
+Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm64.deb
+Size: 246972
+MD5sum: 1d2b8295af5e1a58199b103c4d0a94de
+SHA1: 1fc2099bda78a6cfa6e242dcc88f60bd310a6c25
+SHA256: efb2b359da6b04aebc58e927ae53ae93fe5f771256883f34b572502dcc2eedfc
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
@@ -359,16 +359,16 @@ Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.0
+Version: 1.2.1
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.0_iphoneos-arm64e.deb
-Size: 246704
-MD5sum: 0d38ec141319d888d27588e13eb533ff
-SHA1: 07ded5c7068c5ea2decc662c4b5eb403621847c3
-SHA256: 829be7e83d3c3db1bb57d481e52d3616bf9ab7d2b00cd09e4778e63c49b8e0fd
+Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm64e.deb
+Size: 246918
+MD5sum: 0fa2f589cd0af62bada61a36a651ebad
+SHA1: 5eb7bb004f47f3f2e5d5e26525a282b6d09981b5
+SHA256: 06553349ec7864f68af1feeeedf812401ef119afc0bad7a0e3e0cbaa9e5c54d3
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
