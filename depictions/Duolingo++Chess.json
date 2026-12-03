@@ -87,6 +87,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.1.0",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 3, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Blunder guard and move notes now use lichess thresholds\n- Game accuracy now calculated the same way as lichess\n- Reopening the engine view no longer recalculates",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.0.0",
                             "alignment": 0,
                             "textColor": "#D1B06B",
