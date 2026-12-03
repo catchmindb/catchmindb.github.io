@@ -87,6 +87,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.2.1",
+                            "alignment": 0,
+                            "textColor": "#D1B06B",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 3, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Stays off in mini matches, so they no longer lag",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.2.0",
                             "alignment": 0,
                             "textColor": "#D1B06B",
@@ -140,30 +169,10 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.0.0",
-                            "alignment": 0,
-                            "textColor": "#D1B06B",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Dec 2, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Initial release",
-                    "useSpacing": true
+                    "class": "DepictionTableButtonView",
+                    "title": "All Versions (4)",
+                    "action": "depiction-https://catchmindb.github.io/depictions/history/Duolingo++Chess.json",
+                    "tintColor": "#D1B06B"
                 }
             ]
         }
