@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0E0D0C">
+    <meta name="theme-color" content="#0F0F0E">
     <meta name="color-scheme" content="dark">
     <title>Tweaks · catchmind</title>
     <meta name="description" content="Every tweak in the catchmind repository, with what it does, compatibility and the latest changes.">
@@ -25,7 +25,7 @@
             display:inline-flex;
             align-items:center;
             gap:6px;
-            margin:-8px 0 28px -8px;
+            margin:-8px 0 20px -8px;
             padding:8px;
             border-radius:8px;
             font-family:'IBM Plex Mono',monospace;
@@ -71,9 +71,9 @@
 
         /* an open tweak becomes one soft card, so its panel can't be mistaken for the next row */
         .tw[open]{background:var(--fill);margin-top:6px;margin-bottom:6px}
-        .tw:not([open]):hover{background:var(--fill)}
-        .tw[open]::before,.tw[open]+.tw::before,
-        .tw:hover::before,.tw:hover+.tw::before{opacity:0}
+        .tw-title{transition:color .2s ease}
+        .tw-sum:hover .tw-title{color:var(--accent)}
+        .tw[open]::before,.tw[open]+.tw::before{opacity:0}
 
         .tw-sum{
             display:block;
@@ -109,8 +109,8 @@
         }
 
         .tw-title{
-            font-size:.9rem;
-            font-weight:500;
+            font-size:.95rem;
+            font-weight:400;
             white-space:nowrap;
             overflow:hidden;
             text-overflow:ellipsis;
@@ -233,13 +233,10 @@
 
         <!-- after the list, the way to get them -->
         <section class="section" data-reveal id="secInstall" hidden>
-            <div class="rows rows-more">
-                <a href="./" class="row">
-                    <span class="row-ico"><svg class="row-glyph" viewBox="3.1 3.1 17.8 17.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-                    <span class="row-body">
-                        <span class="row-title">Add the repository</span>
-                    </span>
-                    <svg class="row-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            <div class="list">
+                <a href="./" class="item">
+                    <span class="item-title">Add the repository</span>
+                    <span class="item-meta">→</span>
                 </a>
             </div>
         </section>
@@ -247,7 +244,11 @@
         <p class="note" id="failed" hidden>Couldn't load the package list. Try again in a moment.</p>
 
         <footer class="footer" data-reveal>
-            <p>© 2021–2026 <span>catchmind</span></p>
+            <p>© 2021–2026</p>
+            <nav aria-label="Elsewhere">
+                <a href="https://t.me/catchmind24" target="_blank" rel="noopener noreferrer">Telegram</a>
+                <a href="https://t.me/+_Iw7W6AW0bo5ODhh" target="_blank" rel="noopener noreferrer">IPAs</a>
+            </nav>
         </footer>
 
     </main>
