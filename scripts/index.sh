@@ -18,13 +18,13 @@ PACKAGES_FILE="Packages"
 PACKAGES_GZ="Packages.gz"
 RELEASE_FILE="Release"
 
-REPO_ORIGIN="catchmind"
-REPO_LABEL="catchmind repo"
+REPO_ORIGIN="catchmindb"
+REPO_LABEL="catchmindb"
 REPO_SUITE="stable"
 REPO_VERSION="1.0"
 REPO_CODENAME="ios"
 REPO_COMPONENTS="main"
-REPO_DESCRIPTION="catchmind Cydia/Sileo Repository"
+REPO_DESCRIPTION="catchmindb Cydia/Sileo Repository"
 # Fallback used only when no .deb declares an architecture.
 DEFAULT_ARCHS="iphoneos-arm iphoneos-arm64"
 

@@ -1,3 +1,3 @@
-# catchmind
+# catchmindb
 
 **https://catchmindb.github.io**

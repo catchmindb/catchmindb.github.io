@@ -5,10 +5,10 @@ Maintainer: catchmind
 Installed-Size: 832
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm.deb
-Size: 184668
-MD5sum: 25de194c6308cb3a8ed0380ef442f367
-SHA1: a86ff02edda276b0e3565ed6d8d9e60c2cc8a1fa
-SHA256: 0b587060183f56c86b9f2d2b703dee45244d6db4d90df1d0caa70d72a4ea9f52
+Size: 184682
+MD5sum: 2007edff6a3c3c5069adb8b382819278
+SHA1: d024627452eb17a75c82cee337058759704d7459
+SHA256: 808d60196d1a6feda048e36d2b7326a795341ed6570a07c8bf85afa1e4974043
 Section: Tweaks
 Description: Removes all ads and unlocks extra features.
 Author: catchmind
@@ -23,10 +23,10 @@ Maintainer: catchmind
 Installed-Size: 832
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64.deb
-Size: 185188
-MD5sum: e580bc0b5461795b5b30ee60dcc02059
-SHA1: 7caa14ceff38ef78a8868c3b3f4e13b54acf8b30
-SHA256: dd5159aee30a0f67df7c73dce686931b5c1841c42a7ca10133243f0fb80fbeef
+Size: 185204
+MD5sum: c801388b7465060d5fa082926e976dd8
+SHA1: 301a250802d2520a5e387e4962cf11a6dbda9c89
+SHA256: 3ca7dd7d668cf3dd391aca88e32132a03fb02717a26ff9126be6ecb3e446f261
 Section: Tweaks
 Description: Removes all ads and unlocks extra features.
 Author: catchmind
@@ -41,10 +41,10 @@ Maintainer: catchmind
 Installed-Size: 832
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.afreecatv++_1.11.1_iphoneos-arm64e.deb
-Size: 184736
-MD5sum: 4316d4ab50acf5574d5892c4b26d32b4
-SHA1: a0f51d236d8758855f6c51cf0179554e45c965f1
-SHA256: 5c84c18b4ce6447553b6d15906502e83e1c7584f22c65c694e914bc309fa5194
+Size: 184750
+MD5sum: 73030197625dcb8e1bb04d3d824a571c
+SHA1: 882f2ccfb8562662e4cd6a32e9c2450d0cfa733f
+SHA256: 1a22765c13df5adfe05be22a891288d013160bc86c39a0e2dcffff804830f1da
 Section: Tweaks
 Description: Removes all ads and unlocks extra features.
 Author: catchmind
@@ -59,10 +59,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm.deb
-Size: 63704
-MD5sum: 0b50c12609b59286b8c364f6ac6e04cb
-SHA1: c62029bb9f417368bed56e1c3d079f58af677a03
-SHA256: 8692d6cdb3979e77464f53622d50dc12b880dcd31dc4aeb0005543df928fb60d
+Size: 63718
+MD5sum: eaff43d8deb9a48dff8608f1e2bb52e7
+SHA1: c8b0b3ccabe66f0d5e8dbe5d411ae37adfc215ec
+SHA256: 568d654b0bdd6232225b302ab19b87bff2f8cb205e9a9e96802ecd299045c9a1
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -77,10 +77,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm64.deb
-Size: 64644
-MD5sum: 91d0cecc9324caab91d3cb1ec9b1e8a2
-SHA1: 2903ebd4e44a8add7aea83441143ef2c5e9a34a6
-SHA256: 5bd4ab74d5d64714fda01e5ff0bf161b46692f8e3926b2c12a52e76758c9e82b
+Size: 64656
+MD5sum: 013ccda37afaf70cb08620429a228705
+SHA1: 272a520bb6b8e4283f3480abb18d26d4323bcb51
+SHA256: 84fcb69c314d67c8db5cc8b124ae6c4a632d5aacaf9b51806d31707fa3279aa0
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -95,10 +95,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.b612++_1.2.0_iphoneos-arm64e.deb
-Size: 63994
-MD5sum: 64d9a7cdbcd35b8b23dca73a5afcf2bc
-SHA1: 2291675e0d138b137bcd511c3ab4b271f52be950
-SHA256: 514de402496f649716b78a2d682ed4a7a55c7186b330db34966ab145061b134e
+Size: 64008
+MD5sum: f0e48fd5415fb14aed4acf6541f4160e
+SHA1: 9b8ec129af5de842ac613455d0e77c858be163c4
+SHA256: 471b0d293b6c6a29b35145621297e832580c2c46f026f8cd9173a1d2ab03796e
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -113,10 +113,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.beautyplus++_1.3.0_iphoneos-arm.deb
-Size: 61816
-MD5sum: 64556d90a033d6f3750af2817e17fa72
-SHA1: b508326fb110797c41f91c0dc872348545fd3c76
-SHA256: d91cbb4e3457752e11fdd9512f7d8fb5a102ee3daf3ffdfe76ff5b817b7defc4
+Size: 61832
+MD5sum: 92cc01e4e3eee6f0a42adf7bd83264ca
+SHA1: 31ca8a0e0d9766e440c6f136c0e07eafb72fd88e
+SHA256: e75cf3e32c485f7d2a0e626829eb48a15207124032af04c400d75a0835bd53ab
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -131,10 +131,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.beautyplus++_1.3.0_iphoneos-arm64.deb
-Size: 61878
-MD5sum: a8ea34935c821a2d21af2ce2dcdb764d
-SHA1: f8cbdf62b94a2fb5f0323d474e389629700cc793
-SHA256: 80a8ce5e16117beb8a2fe91a58c0e1dacb020d421e6478adfb38566e6c8d9472
+Size: 61892
+MD5sum: d690b4cf8ca5dce8c2c6a214a70c0e45
+SHA1: e861a62bf736c8ef4430110d1883103edaa3d6bb
+SHA256: 478d89ecf6282321b2c2235e8862ffcec5eaf78f298288c9f4c4092042eeb998
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -149,10 +149,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.beautyplus++_1.3.0_iphoneos-arm64e.deb
-Size: 61910
-MD5sum: 7f82efa27715feced6bf17b5f585ce65
-SHA1: 42ca21b762aa96f0b5f880b3cc721b4654b1d4a8
-SHA256: f0fd927e094212dfea8daa618b2caf29a0f507f669b73f8a2c9448797839e8da
+Size: 61924
+MD5sum: 780a752ba98fe1d3f60d344064cd00e6
+SHA1: 620218daf31c4dc2add7fcdac5b3f7f62f14efa3
+SHA256: d5252d92f866aec690413b8d3af2530cf0d22577c003a360968266e8923fcc3c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -167,10 +167,10 @@ Maintainer: catchmind
 Installed-Size: 352
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.cake++_1.0.3_iphoneos-arm.deb
-Size: 57176
-MD5sum: 04226599724515926fcf5db948935348
-SHA1: d5364235484119d80d9881a4a48bb3d7946ee7a8
-SHA256: b484b8bb6c4e98a4f203956c867820b169920197db223d98e528a2eb14ae7b81
+Size: 57190
+MD5sum: 729f57d844064b38f82e99891fbbb129
+SHA1: e3e752a82a03ebea807ccab0969b4dfd415f0cd5
+SHA256: 078019c45549701bf66a5f265050058fe87c24ff6bd8fa6fc7fee5687d792877
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -185,10 +185,10 @@ Maintainer: catchmind
 Installed-Size: 352
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.cake++_1.0.3_iphoneos-arm64.deb
-Size: 57250
-MD5sum: 0021eb9f19eb75703c9de810defcdc68
-SHA1: 5773548309c744cce9282e474e95e07a45a7c47c
-SHA256: ca27f96be6158ecf0140afad75c96a91d25a4ad99eee4b7cafe57c9b47dce0ab
+Size: 57264
+MD5sum: 077a171b30a04816791acc0a33dc7fdf
+SHA1: 24c16ffb05dc2d7e12bf03d4fa3cf8e0b155d204
+SHA256: a979de4d32da36597c59b8a4526ee65a4520f8aedb9034ec858ea407d4fc4729
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -203,10 +203,10 @@ Maintainer: catchmind
 Installed-Size: 352
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.cake++_1.0.3_iphoneos-arm64e.deb
-Size: 57446
-MD5sum: ebe58faf4ab8886297af099bab8edbe5
-SHA1: 279d3e3d949729e4e396dd1d0af01d3d1ec25c38
-SHA256: 8beebdfa667767d8ca07ebe2c98cb63d881ca64ebac1e133a37ff1fbafc02ce8
+Size: 57458
+MD5sum: 2b17ad7c4eb73a1b3a9734cad3ff77f5
+SHA1: 136e95db91c8cb51ab02ec4578163816ae44df86
+SHA256: 4b25332b86d5e11a73c1922d6fbab9c11396aba49bda52c6d85809903e613699
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -221,10 +221,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm.deb
-Size: 53016
-MD5sum: 70298a254f3a6a7a7e553cf482ba8a87
-SHA1: dd2478f9f39c1e5e87052408ab2bf4cb56041409
-SHA256: edd74b9c9063387766a186bce55a84fb1905365b0cd925b0f2a155d6b536e9d9
+Size: 53028
+MD5sum: 4b867a8583f93dbd5790fa75a358bc75
+SHA1: 27a52a135f4c23d9f03ec42e8d6f7ca474446cbd
+SHA256: 261e4d5d88dcf06f94502b31944d2d4258bec7def06efbdb0f0a3116d7b82b8b
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -239,10 +239,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm64.deb
-Size: 53150
-MD5sum: b4f4690c8ae05dcb67bc7543eaf7e6e1
-SHA1: 0f95e49858a2e474fcf6815307b2a5103054ba24
-SHA256: 9d71d9e9c94c8945e5f6b8135f2af6a2a44ec027c3936ee280cb23095bceed9e
+Size: 53162
+MD5sum: 350ff089dc46579ca7d1cf00d8ebb504
+SHA1: 65ed9b210ec5f5247b4db9d1a516550f8976004b
+SHA256: 337188c4b90373e9117e945e47977192fdf8399b67319840ffbf67f69ae126f3
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -257,10 +257,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.camscanner++_1.1.0_iphoneos-arm64e.deb
-Size: 53312
-MD5sum: e6bfef78f39f1cc0e7fffeae71657b77
-SHA1: 4dd1416ea94a8d89aa3a29226addbc0e2b35dff2
-SHA256: 8a2d16a441aa85df76081375e9c09604a6ac0cc0e2c134e62bbb1c925432c671
+Size: 53324
+MD5sum: 20e8982aed118e92061884b0e47aa4aa
+SHA1: 2d8dc5e5fc7a0dda13eff8e1d795ba7e9b5e75fd
+SHA256: b2a9ede6dbb4b01a3304a097bbebfed149bdc8e44cf05ffe3515900372cce919
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -275,10 +275,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm.deb
-Size: 52202
-MD5sum: b42471b832e3d21c2a079ed21fffedbc
-SHA1: f0575eb126369ddc1002ea4cc64300ce8da792c6
-SHA256: 338ed0d677743bdfdd6b8280dffbd8707b35649101b7449fc8d0591b3653b865
+Size: 52214
+MD5sum: c2518c5f86f5b5bb3934b98c36043a48
+SHA1: 38751b383e3d1dcaa37cb40458bc07700876d768
+SHA256: f0c387a84d2efc724b2155e2bfdd073e08375d4b9baf646bb2d5a953bbd358ff
 Section: Tweaks
 Description: Remove ads from CHZZK
 Author: catchmind
@@ -293,10 +293,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64.deb
-Size: 52406
-MD5sum: 7e59965e79bb7d2b749e4454bf2dfd86
-SHA1: 137eb84471532c8526e52d27f3b7f8a217c0b23f
-SHA256: 8319709839cf8994a3f098a37781b08aa8c300b615bbc43a69c00926f1876106
+Size: 52418
+MD5sum: 2745f669a57fee52cc8c8625b543d408
+SHA1: 3d52230dacea0b10c40a4b265b9531085ff7544e
+SHA256: e0953db393fd4e6b7905456ead017409b4c50a127cf14fd58fbca9b1425b9716
 Section: Tweaks
 Description: Remove ads from CHZZK
 Author: catchmind
@@ -311,10 +311,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64e.deb
-Size: 52380
-MD5sum: 9855f43f317f1eaeda95a827ae83528b
-SHA1: 21919bac5edc1e393caca7b41172aaf75a6d2183
-SHA256: a3add10fe8fc4f75fbab8d8face5d48718ddb0c717ba31ad0e98a48a464ef204
+Size: 52394
+MD5sum: 15b02c1705f770d8de39150e20001f67
+SHA1: 5f70a5dc932bea8e462c464aac65dc8994ace320
+SHA256: 5f967c10494897ed4158de3c8cf2ba1daff699d846fd1f62336e33f2547a14b1
 Section: Tweaks
 Description: Remove ads from CHZZK
 Author: catchmind
@@ -329,10 +329,10 @@ Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm.deb
-Size: 246874
-MD5sum: 1ab5feb59b458cc47f23a19472064b53
-SHA1: ed0d744e1d00ec1c78cbe2aa8f6cd8596ce64dc5
-SHA256: 7f907ef78115b1fc2246548b4b9882f784da875e8627197b05eb800a6568431a
+Size: 246886
+MD5sum: 7932fb1f100c08b4e2db61d140fb0366
+SHA1: 9d15fb2d48eca6182f1541875e70f0494f1c55f6
+SHA256: 0507520757d2226338f89fc42dbea25a50c8a60561ee84ccd80618e33fc9e78a
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
@@ -347,10 +347,10 @@ Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm64.deb
-Size: 246972
-MD5sum: 1d2b8295af5e1a58199b103c4d0a94de
-SHA1: 1fc2099bda78a6cfa6e242dcc88f60bd310a6c25
-SHA256: efb2b359da6b04aebc58e927ae53ae93fe5f771256883f34b572502dcc2eedfc
+Size: 246988
+MD5sum: 658d2899d30f6b2b3ece123152a408b3
+SHA1: 215eaa283fe4dff811e8a447561d9ad593bbbea1
+SHA256: 1c8dcd112f82ed81efead6c946461acabbb6ca29753ac1c389f4c789b0fb77b9
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
@@ -365,10 +365,10 @@ Maintainer: catchmind
 Installed-Size: 816
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++.chess_1.2.1_iphoneos-arm64e.deb
-Size: 246918
-MD5sum: 0fa2f589cd0af62bada61a36a651ebad
-SHA1: 5eb7bb004f47f3f2e5d5e26525a282b6d09981b5
-SHA256: 06553349ec7864f68af1feeeedf812401ef119afc0bad7a0e3e0cbaa9e5c54d3
+Size: 246936
+MD5sum: 82012536b25a11dbea935aea679b2965
+SHA1: 7d7ad605b85d9b5f55cdea1ba0bda33c621053be
+SHA256: bb9864f204b237f478427705a032f65075f5533b719885aca0289c77137e2e50
 Section: Tweaks
 Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
 Author: catchmind
@@ -383,10 +383,10 @@ Maintainer: catchmind
 Installed-Size: 600
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm.deb
-Size: 119888
-MD5sum: bb7fbefd22b33df1e8c8e21a9226b863
-SHA1: 9de757f537d4ed40cc4207cd6ef24fbaecf7bede
-SHA256: 9c6996164e947c86f195545623d1e89462f2d386123b7218c171e7addbb14a86
+Size: 119900
+MD5sum: e406e9245007c0f8521db25787d2ef28
+SHA1: 4e5be3bc15fb20e1270fa0c1aedea84b1be039f5
+SHA256: 937a415dfc826181978ad8da7c580a3f8a307ad5f3046ae9629a4f050018049d
 Section: Tweaks
 Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
@@ -401,10 +401,10 @@ Maintainer: catchmind
 Installed-Size: 600
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm64.deb
-Size: 120210
-MD5sum: 1fe6210f61ecc6552f8aec11da78c7ab
-SHA1: 478273e8dda96f391aff70aa1e3036e9d2a85737
-SHA256: 59c811ee2d939db75b1e001a40f496a858ee08f3c1970990ee946524dcd0f786
+Size: 120224
+MD5sum: 4b089c13f3fa30e76ae41bb5d253bee4
+SHA1: 973a8a3ad79f318d7fbde1953ead0f91d6c888db
+SHA256: 9fb171681b65e9061622131333e67eeb267a73f43b2d91cf0f4c9dc4a4212610
 Section: Tweaks
 Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
@@ -419,10 +419,10 @@ Maintainer: catchmind
 Installed-Size: 600
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.duolingo++_1.2.1_iphoneos-arm64e.deb
-Size: 120204
-MD5sum: 1fda6ebfe13bb6bee7cb3b031631c331
-SHA1: a6536cfe24e124414bc4adabf8aee0f5bb3b080f
-SHA256: d06405d56c1a7b406a1d8e739e96c165bdf83ab46ebf70b815868a99ebcd530e
+Size: 120218
+MD5sum: fb893af733b2828b44a417b12e35e863
+SHA1: a2a0560e3f98d1cd676a40665a42080bb097ecfe
+SHA256: 45b611ed7fb39c5035a51960f6d9925d64ec72b068bb2c4d4008c36e1306dcae
 Section: Tweaks
 Description: Unlocks Duolingo Max and adds extra features.
 Author: catchmind
@@ -437,10 +437,10 @@ Maintainer: catchmind
 Installed-Size: 372
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm.deb
-Size: 57594
-MD5sum: f25d51f87fd0cc7d5af97471bbd03073
-SHA1: 722366b5551421a0ee6c1fb865e2119b2e390ec4
-SHA256: 9ee016f3ff3a7500d4fa756e7283a85ee8ab329dd2402fad57ac91a267fcd4aa
+Size: 57608
+MD5sum: c2e045dd3629bcf0b97f21c8c56d4d9d
+SHA1: 90c3e51acd3fcaf7567e522ea003103cab894311
+SHA256: ede470d74219f1a0735b5f17001415e22eede7e56501609944e6ae41cb7ac337
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -455,10 +455,10 @@ Maintainer: catchmind
 Installed-Size: 372
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm64.deb
-Size: 57834
-MD5sum: 0414b720ab39fea3b1f658d45f0c8450
-SHA1: 4cc2bfada6270a3c6108fbdcb7fe43abe2bf0f8a
-SHA256: 8e17eed16a330d1b208a44dbd7a5123eaebd238e863a0dba9ad7e9ea5455ff3c
+Size: 57846
+MD5sum: b7103833e8cdbb6e41aff642e25bacba
+SHA1: 41ac2d616802ab4f86d3dfc8b403b35445adf62c
+SHA256: b1694b335c9a8efcc7a1b16a508aac6faf51bd73cba9ba31268744e58efdcbf3
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -473,10 +473,10 @@ Maintainer: catchmind
 Installed-Size: 372
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epik++_2.2.0_iphoneos-arm64e.deb
-Size: 57556
-MD5sum: 1e1b06440ab68598cfa5517707d4c781
-SHA1: 3ee102fc7a37804fcaf30756c64480f0239b7e7f
-SHA256: de5574113e1ad34fd33960e45b1330e209dd7c4e63c9235a460aa08444ddff23
+Size: 57568
+MD5sum: 7be336f0adedfc7890817e8552af1afa
+SHA1: 7930f0f5b51dba47a1fd02290247989099d139cf
+SHA256: ab013df85d9f585526c0bfd4c3239af63c14b5db34dd0c5269868dea3b03ffda
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -491,10 +491,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm.deb
-Size: 52998
-MD5sum: 1799d686ef0af81d115c6ada6fc4b456
-SHA1: 50ff47df773afebb564af325807e84ace23fdc6d
-SHA256: efcdd19f392325bd60652ce9ce586557631fb38d002eb051a3f624c562cf1b3c
+Size: 53010
+MD5sum: 57c3b313696e68cac70457b3bbefcb75
+SHA1: 99efb6850d9fc1c6642aaa3bb12dc8921a5ae349
+SHA256: 0c8d1481ecbc00ac154663305348a740d16ba8cdabef5fbb2e48802cd116afb1
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -509,10 +509,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm64.deb
-Size: 53346
-MD5sum: aca7b1e32945d076125ffdd6b23d4e60
-SHA1: 05fd596373a58c62832d9af780e1afc84e637046
-SHA256: cd451af833b9eb421a89662facc0f3d6ab85b1cfd8bba1d4af17f20a5110728f
+Size: 53360
+MD5sum: bed0ae5a1dc81119fe41e71df1f166ac
+SHA1: 0513bd7d62c4800cc9fee302421cb6e27fd6c875
+SHA256: 3b6d117261f9c3cfcaf12484f959a55513921f22fb033da243eee3f01d0cb8c5
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -527,10 +527,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.epop++_2.0.7_iphoneos-arm64e.deb
-Size: 53194
-MD5sum: 3723981d1af334819681eab72f0d30c1
-SHA1: 4f8aa78fc34cc9797c731342d9f32e73087fd790
-SHA256: 7d86f1b28f77ca1a860f8677cc2afc9261c0b4b26ee1778e61b08e4cac4692a7
+Size: 53206
+MD5sum: 5003ecf15b947fda7e99c48077ed63cc
+SHA1: c64129357ddfa6293c2aea39f72428776c8a6799
+SHA256: 0289f5b9f0f4319dc84f346421cb8a04debe3d7abad2b976d7f9a24746bc863f
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -545,10 +545,10 @@ Maintainer: catchmind
 Installed-Size: 324
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm.deb
-Size: 56092
-MD5sum: 98a77c34e28b8001ebc69ff1568c3ac1
-SHA1: 833a5393c41a7278c687002ce7323ed2ddca42ae
-SHA256: 8b3aeebb8f4aa38d78c9c082ae97b77f7296d02ceb886efe38acdfce8e7c1082
+Size: 56106
+MD5sum: e519e23faeaad03cf5cde3b9a8694a85
+SHA1: 6b33bb1d6058d2681d36cc0ac098d2b89b36a9f7
+SHA256: a7bc64e96c3dea51b7d89cea4564cfe97447abfde3e2d2bc5735dd62a62a390e
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -563,10 +563,10 @@ Maintainer: catchmind
 Installed-Size: 324
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm64.deb
-Size: 55716
-MD5sum: 35695e7814faf0710bc9da6b5438b38e
-SHA1: 2bd3f120ced227d5e0abdda12a94b50d2fbb1d16
-SHA256: a35cac9571c487c7915d3948b458809279164e27cf4b232a46bbd6692816d3b5
+Size: 55734
+MD5sum: f2f7fa586ac3d011995df61efd6f1ffe
+SHA1: 368a6607162fb8dc21345744d0c9ad41a5268f2c
+SHA256: ae4228309496faedc5071c2a7291a665413750333a0001cc2e244a87d71a2a35
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -581,10 +581,10 @@ Maintainer: catchmind
 Installed-Size: 324
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.facetune++_1.1.3_iphoneos-arm64e.deb
-Size: 55728
-MD5sum: 7b21ac3347dd53117f6929f72b3253e4
-SHA1: b0ecf96d105abd044c00f663f9dbec5f6e1840f4
-SHA256: 152ea6ea85918c602efd9d5b2264664fc7bc895e974db7c124127c16166f9e80
+Size: 55742
+MD5sum: 5ca4d08e42f257b0873b295e15e599f0
+SHA1: ad1a3b05ac396f84cb3ab0bb2ec6d63b9de2ab9a
+SHA256: a1f64d0383f0a5c2b2b69d82628415897cd06fabf33a28cf81446f03c7b614f8
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -599,10 +599,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm.deb
-Size: 65572
-MD5sum: 5a07e1daf1522d2b93befbb02750f617
-SHA1: c3fa35581a980f74d22aba809e8d8298d6178a68
-SHA256: 613acfe3d8e2f6ce3ace802e3f1aad2afdf9e3b04c950652656da7a83af7189c
+Size: 65584
+MD5sum: 9ae1d5cc1e29a8237f27665c3fbf8723
+SHA1: 730f89d1a6fba7cff2e21981243eaa484a35db48
+SHA256: 3cee949e070a7c342a566b3365eb6af1c83cc0380e08e9d51d1ce16b0b1c3131
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -617,10 +617,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm64.deb
-Size: 65492
-MD5sum: 2e4bc24da23d1a116e991e1dc35e9ad0
-SHA1: 7269188d8628cc57b1ea37c2af31f6bc35b1fe4e
-SHA256: b8df127d2f89df0e08a7fa59376da7a9544f84b03f1a0f64fb651b336d781e40
+Size: 65506
+MD5sum: b1b9da6635fb20622d89e72d1e14666d
+SHA1: 0f2d562fbaba0fc427329631ce9778e1a8d86755
+SHA256: e0340155c3e6c61ee0f46b6fc1415bbc492cba76adeb03c088c8193e0a2164d6
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -635,10 +635,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.foodie++_2.2.0_iphoneos-arm64e.deb
-Size: 65540
-MD5sum: 761ee67196d4462f8e1642d16fcfda52
-SHA1: aa8c10050adc7a505a2fa71be6d697db805206fc
-SHA256: a4f38eebfaf95eba98b4984728e757e49fe4f44e7faed85de064acaf8d7674be
+Size: 65554
+MD5sum: ddc6c4891fad20612aeec2e2f1b0b670
+SHA1: f5e654a338631d463935349ed8216af067faf65f
+SHA256: c1bcb27e01cc2ae7a256be2ba639b7879abe172314c1af6cd0ae4527a2184e6b
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -653,10 +653,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm.deb
-Size: 59464
-MD5sum: a31171b4116ae1c1ceebb210afadbce4
-SHA1: 86e2dfa9ed5f3b7cb16e64be8e007c9c0d036714
-SHA256: 4519bb30da5018ff5ac8b343479f106011d142e742bddc0e0d690eebeb33bf87
+Size: 59478
+MD5sum: 21d5a1ceef8f5b79aff301f6df10a75f
+SHA1: 1b09d8442d4f60da191db95d51aeb19dbf5a6042
+SHA256: 60c833c81d2b4f1a512a38d952f189f0d0759420146c038d6cfc1a1fab04be4c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -671,10 +671,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm64.deb
-Size: 59448
-MD5sum: 9f3dce55fa8efa0eba34973921f833f3
-SHA1: a722e9aacfc753f176bd25d6854f59f89ff0653c
-SHA256: b4b92356b56bf500566681688b738da9b6daa38c2d2a4f44f38a32f6af4408d2
+Size: 59460
+MD5sum: 4d741e05eef074a5b9e9690dadb60c93
+SHA1: cb2f25f9d32c4c7d13df89d598565d151b045b67
+SHA256: 242893ddaa0ad800491d8075122a2b2978aec7967daf207b4db8185bb1caab96
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -689,10 +689,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.lightleap++_1.0.0_iphoneos-arm64e.deb
-Size: 59248
-MD5sum: 1f186691d52d7de26d8c0a05ae1f8dd3
-SHA1: 7009a4a7efd7efe8f1798b4e35444180e7ba2d99
-SHA256: 1c805c688512090ecef9e3b1a087f3afa5a8aca8aeb44316468aa46bd1f6010a
+Size: 59262
+MD5sum: e07b22d4adad877c7f93497ee0cff8ab
+SHA1: b735d5d1fb94aaa0d49b260c31a35edb091adc84
+SHA256: ec2cfc1174965fc822474ef9875ed67cbbd549dce009f5f6cdf1ac468933733c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -707,10 +707,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm.deb
-Size: 58974
-MD5sum: eabfb4fd25356a1a2ade74d8d775c58d
-SHA1: 8e52ca9ae1503749611c675ae19507d8de7b6b47
-SHA256: b5d4288c0207ffbb71640a52fa482d0ec9b8873d93332dee1f18f4f9d9776e41
+Size: 58990
+MD5sum: e6aa30b0d88770ccea87d592cbb6250b
+SHA1: e460378ba300e2d3920013a098fa9b9fedc099af
+SHA256: 3e362212f0c0b30f04eaa5579c2f9735d242cf825905b992d69886c6712929da
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -725,10 +725,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm64.deb
-Size: 58756
-MD5sum: 7677d0d66fc7dc6aa623fcf2fefab7c3
-SHA1: da2301bdd48f92c0f51ef4aefa8bf1a0e86c76f1
-SHA256: e86955c63aafce593d487befd26bd4c640330511f6af9535289e2a19c64aa9cb
+Size: 58770
+MD5sum: 3ec6b5ab5d9002c19a82ab23bcd1cefe
+SHA1: 1880598f7e1037bfc2dc0bea7311f5cc52ff4d2d
+SHA256: 7ebcdf372d31c7f1633718b30527c311b9f5d93c08834591d8b455607f775832
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -743,10 +743,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.motionleap++_1.0.0_iphoneos-arm64e.deb
-Size: 58946
-MD5sum: 7ed370b89d1c85db29a933ed615df1b0
-SHA1: ce93e3f705f72d34402167ab7ee480ab4ef39679
-SHA256: 3a2284fc2f90804da3c6055b20829a81c81e1a8691516f99b63999f08f15adad
+Size: 58960
+MD5sum: f5c719239b6033e47e11a5230939e6bb
+SHA1: cf8ea6875ed9cbefc716f46b920b37b88e90a950
+SHA256: c86eea7bf7849161a0211e2040d0cdf81d139999d8513072d1a53c0c3a911f38
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -761,10 +761,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm.deb
-Size: 58612
-MD5sum: 4690b875f5302b0804a4ac365316223a
-SHA1: 175b3204b762f3ca9bf324d76469ae54d6a65d1b
-SHA256: fc6b4d23fd91db42850448aadea2e6385b716bdd62aab6b4a2f2036f02734ccd
+Size: 58624
+MD5sum: 596fb1405da0bfaaacdb5052aa5aea28
+SHA1: 355668ab232b16778ef32bf77534cc671e8b1ab9
+SHA256: 92dce8699d1368dfbbfa2b1d5898011c2052e036902874c30fdb15b6c0a4e023
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -779,10 +779,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm64.deb
-Size: 58634
-MD5sum: d56f169da1608696d1cf887d63087b44
-SHA1: 87fdcea726abeb0058ccdc8d5995eaf767d004da
-SHA256: 3bcbfbf134ae36ab3bf7e7f08feb5b65ec370ee97e9ee09d0bab335dbde040f1
+Size: 58648
+MD5sum: 24d0682e40722d347b3e18fd9d46e84a
+SHA1: 90a4e0f00cc45b71eaadad37a06f2c57b3d29b44
+SHA256: db4045f17e055d2e2daad025df9b7f49c123405259e68f9c7321c06d2061738c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -797,10 +797,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.photoleap++_1.0.0_iphoneos-arm64e.deb
-Size: 58612
-MD5sum: 33b1fd2253fe046f327112d16dc983f0
-SHA1: 03c9658bf6ef6dd4061394ee1102a8857ba23da9
-SHA256: fd1521457888f04705ea3bbdb6f4f925d8e521b2b7211d6316fb5131e1e3e4c8
+Size: 58626
+MD5sum: 02cd459b8ff5817698cbf62897ac8236
+SHA1: b6602d3fd1e4833b123b5140f829c2d97c8fb16d
+SHA256: eceead2a4f60c8cbb9b1010337cc1632baa4736cec2e0b09ba1504d277551957
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -815,10 +815,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.picsart++_1.1.2_iphoneos-arm.deb
-Size: 52544
-MD5sum: 4d9fbd77c9c6d6047c5dc1a50e8698af
-SHA1: 22ae76fb0c67d8831af232ebe853659fc51e02fe
-SHA256: 0ebd6154c0d45a2f86c8ceae0ab6867ce435703676fee9fee6abe1b8ec02411e
+Size: 52558
+MD5sum: 602738b589834016ee114946138919c7
+SHA1: 6103b7b7a8ab3bcbe1e5129542359f316535411f
+SHA256: 43ea32db419edccc4fb9014d3619deae14f1ca882f9e9e4aa135b671763e8003
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -833,10 +833,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.picsart++_1.1.2_iphoneos-arm64.deb
-Size: 52690
-MD5sum: 7586386b0a425e984f69c1b252294bce
-SHA1: 9aac409caa0521b9d22018574732e6e618c1f1cc
-SHA256: 173e13dcc19b56119c7eda23f4d46853c08958e9f5b9718258eddf33da873f03
+Size: 52704
+MD5sum: 319ada7078a0ef579053001df36ff871
+SHA1: fa20fc4066c3fa285fb1892044a2d4b772a124e2
+SHA256: c9e54fa4ac87b2b0be3d4bf6c10d5ac35ed98d193865307f2a8335665d716137
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -851,10 +851,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.picsart++_1.1.2_iphoneos-arm64e.deb
-Size: 52714
-MD5sum: a5e9cb4e118742346895c1bc93f20985
-SHA1: ea6836a2d361637a6c89e54d06de2d1059095d99
-SHA256: 05e2e909beb9638b2053aa9fa4478154ec8dceba593999e8ba9a459f0cdccb08
+Size: 52730
+MD5sum: a78b8f2177d6492533879ab4ae09cbe6
+SHA1: ac9861620c53c490da595e4c3704987f9ad3c01a
+SHA256: f5c093f4a7ffc5dab5290a95204f0e7688362b536d2462976524d0151b16b07c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -869,10 +869,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.revenuecat++_1.2.1_iphoneos-arm.deb
-Size: 55394
-MD5sum: 0f0eadb47921fba8ebf736eb5e4fad92
-SHA1: a0b73a13fc880b4dea4e8f7aed3c4a71560023a9
-SHA256: 8dab8b9cf873e679f51c103d728bfcfbe55fe64463f13d0d4cfd52de7712717f
+Size: 55408
+MD5sum: b2f89fd553320b2969ea56499cc5786e
+SHA1: aac0525536db2dc11d07570241744dfa07425566
+SHA256: 788426ca6cbdebda27ad2c1e87b57a1c343435f1bd954d562453de6dd619e4f4
 Section: Utilities
 Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
 Author: catchmind
@@ -887,10 +887,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.revenuecat++_1.2.1_iphoneos-arm64.deb
-Size: 55514
-MD5sum: fa9f38fc8cca403981ca14bc464ed148
-SHA1: 20b9de38bca33d6aa8d87e65e4b4177478e91849
-SHA256: 23754d384b8d0198b564ba664c4a524fc99d9a6e95287d16d3e718b603b84a5f
+Size: 55526
+MD5sum: 21fca4e8b4b47a995800f747ee4a5c5f
+SHA1: cd788f88669a0d822882dd04afec5530833cc30c
+SHA256: d402daa9319bddd7239b44d50c7cd767df05b3000d328d1e518cf07a74fb1d79
 Section: Utilities
 Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
 Author: catchmind
@@ -905,10 +905,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.revenuecat++_1.2.1_iphoneos-arm64e.deb
-Size: 55302
-MD5sum: a748a845b7cae4aa0fd7241ca61f2f2d
-SHA1: 39556cc83dd6f99c24b982f5cfa24d9bc8745a8d
-SHA256: 412b364c0eb4b155ca67c5a4aca757ba58fdf7679f9650bec61203348f7f12fc
+Size: 55316
+MD5sum: c22dfdb9df6e43d0705052690b1efd77
+SHA1: 61db86301513b04d4521f18eadff50a65a7025b1
+SHA256: 5895e7dfab8a76a152c6f29a92514b9938a6f860e504d718de8f335828770943
 Section: Utilities
 Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
 Author: catchmind
@@ -923,10 +923,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.shipinfo++_1.1.1_iphoneos-arm.deb
-Size: 51872
-MD5sum: 89acf3ad09ed13fe2de7f9080061b6a9
-SHA1: 10a9f74b878526980cfaec6486755f900a7ffe2e
-SHA256: d494d8e58e1b60fffb327fb04eb7fd35d507d175c423010eb98e745b91892945
+Size: 51886
+MD5sum: 67277d51e5e2e819174e658f1b9a0193
+SHA1: 085b05bbaa68a52bfa197f6666ef9bc0066a3776
+SHA256: f52ef3c903fc8663cd392f5bbec97976b8cf53ebe842618a23529f1dc57bbd78
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -941,10 +941,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.shipinfo++_1.1.1_iphoneos-arm64.deb
-Size: 52076
-MD5sum: 5bbc84a063c698394a2590429f7c2734
-SHA1: 8fb42cce212d947141f9b5e45fe3026f56d38394
-SHA256: caf25eabd3bf338e9540414146cb708cacb0b04755e0861ceff7bcb9c65717f6
+Size: 52090
+MD5sum: 256b5222492ad6235cf2a5cd8ac4be71
+SHA1: dd47d30913c1a036c6c83574f8698c2ae6897b6e
+SHA256: bdd49eebeac0b630f9e7bf9277ca5206eceaad81be5325b6c87abd4deecc95a5
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -959,10 +959,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.shipinfo++_1.1.1_iphoneos-arm64e.deb
-Size: 51980
-MD5sum: a0e3f033084370ab54ff170f37e90824
-SHA1: 08337f40375537f180ee5927c87a3b3ec7431111
-SHA256: 9d573b3acb58a3230593719820b2fc45a12c7dc6d9626141b0f1015189c66b52
+Size: 51996
+MD5sum: f2a95dfed5f5d95ee5339ae135ba797b
+SHA1: 289379e972303d7597c1c756286541f869d38232
+SHA256: 5aa0d1405f8ac2af5c98fc9b2a1fb49e7fcbcdd3d0b7cd7f84b8d783d408cdba
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -977,10 +977,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm.deb
-Size: 63696
-MD5sum: 37bb0be27f902cb006c89e82614479d2
-SHA1: 3972871f8ec8cc3e28569ac2190ed404744ced66
-SHA256: bb551c62e0318e3d3bb4eb117b90f80a4a0e526edf99e32a33e331809b9130be
+Size: 63712
+MD5sum: 26b432f84d8e11705f73327096f35741
+SHA1: 409b6fb0ebf8e7c49ea431c5f128ed32820b733e
+SHA256: bed75716967cc535e5cd2df205564f2b7deb1873f491d499369a6f4ba69c72f1
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -995,10 +995,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm64.deb
-Size: 63732
-MD5sum: 0d652c1984879430422475fee6682f79
-SHA1: dd01cddf53341e50db3b08c77e0c780d81f285dd
-SHA256: d8dab63ddc491f1dd616db301cf8fce76ba652df4bfdc1bb5f0a0f8c24c422fe
+Size: 63746
+MD5sum: b30fcf3430ccb93796242b784cafff34
+SHA1: 0f93523a52622c95c96ffd0f33125f9f1d634a4c
+SHA256: abad6df72e2788404b4d7f7acbf5107378ad30e723946844e16ae63193316b03
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1013,10 +1013,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.snow++_1.2.0_iphoneos-arm64e.deb
-Size: 64088
-MD5sum: 280aa89fcf38bbbd231a13d1f7dfd13b
-SHA1: 66dd8a2505ad1eef7b5032ad59d9185bf2438744
-SHA256: e858a441f30685e35dba348c9bdc1bc22626e21aa63196e5ecba9ff5b604aa1f
+Size: 64104
+MD5sum: 96ce71474e607f7a12d61680885d3e99
+SHA1: 3a900e94962949552df5f936be91f57fb886449c
+SHA256: 871384febb8ef0aa6cc95eb913c492bd56eabeb16adf186f682308563161984c
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1031,10 +1031,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm.deb
-Size: 65514
-MD5sum: 41e40ce99ca8951a3e6567bbb117fb94
-SHA1: 9591995ac990d00c9a28af21bfd309b23461e358
-SHA256: d9840058faf496f7b8477b2fadc144a793e2d377f1e4b6e0fd46209c3e911c36
+Size: 65526
+MD5sum: 08d38ccbfcb52f74d251bfadd4af0303
+SHA1: 0f6354c1136ae64ffe888f5a049bb5549ab62f22
+SHA256: 6a51499f0480fda01f3612f4e1728d4d50a0950ac61e012c21d10beb66d5144b
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1049,10 +1049,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm64.deb
-Size: 65524
-MD5sum: ea888dfcd83c5e7401a62a9e73cabb39
-SHA1: 4aa1e3f17584bb7c4e55a7e6fb9dfef3768db104
-SHA256: 27cd854c04dd841e7291dd2e33b7f96a021a767824539d086cebbc4bc77ae9cd
+Size: 65536
+MD5sum: 93379dde246b0f21ba2e576b7051cf7d
+SHA1: eec74196160deb8e0c6bb69a9ba931f02c65d44f
+SHA256: 9b2931a24fc7973d65db18ae2354f767498a40f2385ad1392b071e4129fb6e70
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1067,10 +1067,10 @@ Maintainer: catchmind
 Installed-Size: 388
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.soda++_2.2.0_iphoneos-arm64e.deb
-Size: 65250
-MD5sum: 2756daf3e1e4e5b96fb2c4448ce8c008
-SHA1: 4ab6a39bc5c8c12eedf8d5fcad5a7051739bd0ed
-SHA256: a5c75a8a268f90365acd3e0131b5a8c98c6fa03e099275edbb389144613ad093
+Size: 65264
+MD5sum: 3a8e05020e5da7f890efb6e0d16cdd17
+SHA1: 9cf103ad30428365be41bd59c99f8796f36e886f
+SHA256: 293f163e85a5fee8d93a6cd63c754792990ebbd3f2f03e9dda2e6777d3f52f26
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1085,10 +1085,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.speak++_1.3.2_iphoneos-arm.deb
-Size: 50308
-MD5sum: f5b6f0cc0062add5a86babba231029b7
-SHA1: d6736c7b3ed3078fec80451b3664776c2faf599b
-SHA256: beece137da1e993dbc381cbf0b2f48bb6a53a858f6b96332db95d546c2e502a8
+Size: 50322
+MD5sum: 387bcfd376a6a475a769626d31922edc
+SHA1: f0be85a51cd9c5fe10aac1ff1c05b55baec4680c
+SHA256: 4a1d647a01bf52827dd7cc77880f27f37c4343afb065fe09b1f249eb4cb3e9c5
 Section: Tweaks
 Description: Enables Developer Options.
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
@@ -1105,10 +1105,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.speak++_1.3.2_iphoneos-arm64.deb
-Size: 50294
-MD5sum: 7bca89b8031187c33214a1990e444955
-SHA1: 3db80b9054f54db79da5e324fb450d0e5474ab0d
-SHA256: f232000c5cc93c1591332aac2a2f6aacf109ff8b048a0416231f3b7c7b5c8540
+Size: 50312
+MD5sum: d9ac10480f1177cd5cab93a487574309
+SHA1: a491db3880cfd202354af39830b6a4167323ab6a
+SHA256: c73dc13b9cc8a2bd7534f00218e992a13be3b626593e8a7b9d5896790e49e810
 Section: Tweaks
 Description: Enables Developer Options.
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
@@ -1125,10 +1125,10 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.speak++_1.3.2_iphoneos-arm64e.deb
-Size: 50240
-MD5sum: 70d634e24bb3dff49303de4fd65afd21
-SHA1: 02f029031fef66fcf04a97c14db2c1aa91bf3200
-SHA256: 751a501e908bcd422dd04a1b35bc7442e471b598ad5990b74e32fcc2bc51339d
+Size: 50256
+MD5sum: 9d5113e1afea2083b86095d37e55055b
+SHA1: 00dc4c8ebf61b61ecb72323dab32ead65551867a
+SHA256: 84dac606de774aa9d221e67e3a3dd709e5bb216e3e9856223359f0624213c9de
 Section: Tweaks
 Description: Enables Developer Options.
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
@@ -1145,10 +1145,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm.deb
-Size: 58516
-MD5sum: ceedeb0011da9eadfe0dcd03678f35d1
-SHA1: 8a39aa659bc3ef73408919137e6531109f798ee4
-SHA256: c8d0b1b1a5c470b0a09d92e2951acff4e6f099fb22781c25bfc3c3a2276899cb
+Size: 58528
+MD5sum: 4e016c4d1a19308b28dd89d86b048024
+SHA1: ca97acaceef078a687cba4c29c03fe6132a0bd01
+SHA256: a0aa4a5e8707e4e0c5b3112886166ed8473c0379b940199d9339de4fdbf8ff05
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1163,10 +1163,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm64.deb
-Size: 58490
-MD5sum: f726c64bb1413ec4b1873f210ee41818
-SHA1: 3ed2b4d7bcab5cd3c5601b11bf843d4d91577fdd
-SHA256: 40294eb85614eb45b053d3ab0f99cb0f8a5db0f68cbb58f66bf8e7cafa9406b5
+Size: 58504
+MD5sum: 3fe850f6772915b8a47bb9edcb4d9cb3
+SHA1: e8efb79dd4c5df68649ca325c5155c68d3c4e4f5
+SHA256: 26d85323c44b4a3156681ce7b6ec3bf97fc96973beeb1da529321868b68ec8e9
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -1181,10 +1181,10 @@ Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.videoleap++_1.0.0_iphoneos-arm64e.deb
-Size: 58438
-MD5sum: 2e725fc93ea7485bc089c4cdc28be4bb
-SHA1: c94a65a9848adc28b2ee96c9ad7a92239dc20456
-SHA256: 0779d5c007f14bcad8728aea800b9cd4d77244d06e8ed8d0c56dd1c8eed3ca93
+Size: 58452
+MD5sum: 022f94b7571581fa9f3af9623d0fcb44
+SHA1: 1ebb5d62b99f49b35c8b17358db2b33cce826494
+SHA256: 7b9ce3c6d041e8d64fb66d6ecee94c4bacb74f87b83c33f0971410043b6803dd
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
