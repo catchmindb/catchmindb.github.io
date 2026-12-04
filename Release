@@ -1,21 +1,21 @@
-Origin: catchmind
-Label: catchmind repo
+Origin: catchmindb
+Label: catchmindb
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: catchmind Cydia/Sileo Repository
+Description: catchmindb Cydia/Sileo Repository
 MD5Sum:
- 45883441ab732caadfeeb4968eb2f5ce 47107 Packages
- b97f7a8d53e57729b0780e3e2e8e8942 8964 Packages.gz
+ 4b37e377dc3523d8c5cbd71ac23503f1 47038 Packages
+ 4fde1864c9f96fb9f5d44dfe9b70ab72 8954 Packages.gz
 SHA1:
- 9feb57d656d9285401192bdd7ab7944ff47d336f 47107 Packages
- e248f67c17016b7302d8c26e1572d2e058737243 8964 Packages.gz
+ 2f6720d8d0c97feda81851e991aab8f648cce692 47038 Packages
+ d15bd3527735a0228c978398936bcf865c3e4381 8954 Packages.gz
 SHA256:
- e818a66b03df35256e18c321bcc61707ce2d4e434f949c0048fd372cfc239d76 47107 Packages
- 7c398cc0573277ad9603b28d7c4d9797e8402129295e321c22078130523668e0 8964 Packages.gz
+ 9aea42f6db21b5d1cb8cb726926220428e48ec1fb3231e117a821a757965e0ad 47038 Packages
+ 0ef1dec7103e205756aa23b65ff50f52530901b34c1955de499804a76591aa33 8954 Packages.gz
 SHA512:
- 54bcf01b9a0ceabfed1ae0f84eadda44fd05d6f5daed6abbf47754e304fbdf301ea317f390bc57730caeb641173fc5584ad4004f13d0c187c4ddcdc0c3c4243a 47107 Packages
- a1333feb6d0c6db52608dfd1990fb4c8a260d4cefe9ae67d02f42644a6e6bee75bb5afb94dc1080cec531a55d7b086dd4ab0374c750e810ccff317fbc3da541e 8964 Packages.gz
-Date: Thu, 03 Dec 2026 20:08:47 UTC
+ 87b4081df851b2c2e1291c17fe9bab31e4640a64711ea247361d72170323300f420b44f7ed48763eb671ceb1895de5c695de83980b4377d2263cbbd40556ec77 47038 Packages
+ 758b097f9ad6571a741872e3597804c1fc53ccf512c61f640383c8cda3ffa3d39db5c16005db63ea309092611b2c4c28581000f991475ee72c745f67d7f1f2d7 8954 Packages.gz
+Date: Fri, 04 Dec 2026 22:16:35 UTC
