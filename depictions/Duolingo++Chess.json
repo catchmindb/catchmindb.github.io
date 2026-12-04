@@ -2,6 +2,7 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Stockfish coach for Duolingo Chess",
+    "category": "Added features",
     "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [

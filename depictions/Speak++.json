@@ -2,6 +2,7 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Developer options",
+    "category": "Added features",
     "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [

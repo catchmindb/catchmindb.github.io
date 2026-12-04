@@ -2,6 +2,7 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Ads removed",
+    "category": "Ad removal",
     "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
