@@ -1,25 +1,26 @@
 /* Shared by index.html and tweaks.html */
 
 :root {
-    --bg:        #0E0D0C;
-    --text:      #EFEAE3;
-    /* Warm ink on warm black, no hue. Contrast on --bg in brackets:
-       --text   what you act on: name, row titles              (16:1)
-       --text-soft  body copy inside the catalog panels        (9:1)
-       --text-dim   text you read: tagline, links, versions    (7.3:1)
-       --text-quiet structure: labels' meta, badge, footer     (3.2:1)
-       Emphasis is brightness: --accent is --text, used for hover and focus. */
-    --text-soft:  rgba(239,234,227,.74);
-    --text-dim:   #A49E96;
-    --text-quiet: rgba(239,234,227,.38);
-    --accent:     #EFEAE3;
-    --accent-45:  rgba(239,234,227,.45);
-    --accent-12:  rgba(239,234,227,.12);
-    --accent-08:  rgba(239,234,227,.06);
-    --accent-quiet: #A49E96;
-    --line:      rgba(239,234,227,.09);
-    --fill:      rgba(239,234,227,.03);
-    --fill-2:    rgba(239,234,227,.05);
+    --bg:        #0F0F0E;
+    --text:      #ECE9E4;
+    /* Ink (A): warm ink on warm black, no hue, no chips, no frames.
+       Contrast on --bg in brackets:
+       --text   what you act on: names, row titles            (15:1)
+       --text-soft  body copy inside the catalog panels      (9:1)
+       --text-dim   text you read: second line, meta, links  (5.6:1)
+       --text-quiet structure only: versions, footer marks   (3.3:1)
+       Emphasis is brightness: hover turns a title white. */
+    --text-soft:  rgba(236,233,228,.74);
+    --text-dim:   #8F8B85;
+    --text-quiet: #6C6964;
+    --accent:     #FFFFFF;
+    --accent-45:  rgba(236,233,228,.45);
+    --accent-12:  rgba(236,233,228,.12);
+    --accent-08:  rgba(236,233,228,.06);
+    --accent-quiet: #8F8B85;
+    --line:      #1E1D1C;
+    --fill:      rgba(236,233,228,.03);
+    --fill-2:    rgba(236,233,228,.05);
     --ease:      cubic-bezier(.33,1,.68,1);
 }
 
@@ -49,175 +50,116 @@ body{
 .ctn{
     position:relative;
     z-index:2;
-    max-width:460px;
+    max-width:440px;
     margin:0 auto;
     padding:120px max(24px,env(safe-area-inset-left)) calc(72px + env(safe-area-inset-bottom));
 }
 
-/* ── Header ── */
-.header{margin-bottom:56px}
+/* ── Header: the mark signs the name; the line under it is the only large type ── */
+.header{margin-bottom:52px}
 
-.av{
-    width:40px;height:40px;
-    margin-bottom:20px;
+.brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
 }
 
-.av img{
+.brand img{
     display:block;
-    width:100%;height:100%;
-    object-fit:contain;
+    width:20px;height:20px;
     border-radius:50%;
 }
 
-.name{
-    font-size:clamp(1.5rem,4vw,1.75rem);
+.brand-name{
+    font-size:.9375rem;
+    font-weight:400;
+    letter-spacing:-.01em;
+    line-height:1.4;
+}
+
+.lede{
+    margin-top:18px;
+    font-size:1.375rem;
     font-weight:300;
-    letter-spacing:-.04em;
-    line-height:1.2;
-    margin-bottom:10px;
+    line-height:1.35;
+    letter-spacing:-.02em;
+}
+.lede span{color:var(--text-dim)}
+
+/* tweaks.html: page name and its line */
+.name{
+    font-size:1.375rem;
+    font-weight:300;
+    letter-spacing:-.02em;
+    line-height:1.35;
 }
 
 .tagline{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:.8125rem;
+    margin-top:4px;
+    font-size:.875rem;
     color:var(--text-dim);
-    letter-spacing:.01em;
-    line-height:1.7;
+    line-height:1.6;
 }
 
 /* ── Section ── */
-.section{margin-bottom:52px}
+.section{margin-bottom:36px}
 
 .section-head{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:4px 12px;
+    margin-bottom:10px;
+}
+
+.section-label,
+.section-meta{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:.6875rem;
+    font-weight:400;
+    color:var(--text-dim);
+    letter-spacing:0;
+    white-space:nowrap;
+}
+.section-label{user-select:none}
+
+/* ── Items: a line of text between hairlines ── */
+.list{border-bottom:1px solid var(--line)}
+
+.item{
     display:flex;
     align-items:baseline;
     justify-content:space-between;
     gap:12px;
-    padding-top:20px;
-    border-top:1px solid var(--line);
-    margin-bottom:12px;
-}
-
-.section-label{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:.6875rem;
-    font-weight:500;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    color:var(--accent-quiet);
-    user-select:none;
-}
-
-.section-meta{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:.6875rem;
-    color:var(--text-quiet);
-    letter-spacing:.02em;
-    white-space:nowrap;
-}
-
-/* ── Rows (repository actions) ── */
-.rows{display:flex;flex-direction:column}
-
-.row{
-    position:relative;
-    display:flex;
-    align-items:center;
-    gap:14px;
-    width:100%;
-    --row-pad:14px;
     min-height:52px;
-    padding:12px var(--row-pad);
-    margin:0 calc(-1 * var(--row-pad));
-    width:calc(100% + 2 * var(--row-pad));
-    border:0;
-    border-radius:10px;
-    background:none;
-    font:inherit;
-    text-align:left;
+    padding:14px 0;
+    border-top:1px solid var(--line);
     color:var(--text);
     text-decoration:none;
-    cursor:pointer;
-    transition:background .25s ease,transform .25s var(--ease);
     -webkit-tap-highlight-color:transparent;
 }
 
-.row+.row::before{
-    content:'';
-    position:absolute;
-    top:0;left:calc(var(--row-pad) + 32px);right:var(--row-pad);
-    height:1px;
-    background:var(--line);
+.item-solo{border-top:0;padding-top:0;min-height:0}
+
+.item-title{
+    font-size:1rem;
+    font-weight:400;
+    transition:color .2s ease;
 }
 
-.row:hover .row-title{color:#fff}
-
-.row:active{
-    background:var(--fill-2);
-    transform:scale(.99);
-    transition-duration:.06s;
-}
-
-.row-ico{
-    width:18px;height:28px;
-    color:var(--text-dim);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    flex-shrink:0;
-    transition:color .25s ease;
-}
-
-.row:hover .row-ico,
-.row:active .row-ico{color:var(--text)}
-
-/* Every glyph's viewBox (or mask image) is cropped to its own ink, so this size
-   is the size of the drawing itself. --optical nudges a glyph whose ink is much
-   sparser than the rest (Cydia covers 41% of its box, the others 65–71%). */
-.row-glyph{
-    display:block;
-    /* 13px, the size it had in the old 28px chip (46%): a touch above the cap height of the 14.4px
-       row title, the ratio iOS uses for its Settings icons */
-    width:13px;height:13px;
-    transform:scale(var(--optical,1));
-}
-
-/* brand glyph that only exists as a bitmap: drawn in currentColor through its alpha */
-.glyph-mask{
-    background:currentColor;
-    -webkit-mask:var(--glyph) center/contain no-repeat;
-    mask:var(--glyph) center/contain no-repeat;
-}
-
-.row-body{
-    flex:1;
-    min-width:0;
-    display:flex;
-    align-items:center;
-    gap:8px;
-}
-
-.row-title{font-size:.9rem;font-weight:400}
-
-.row-body-stack{flex-direction:column;align-items:flex-start;gap:0}
-.row-sub{
-    font-size:.75rem;
-    line-height:1.35;
-    color:var(--text-dim);
-}
-.row-sub:empty{display:none}
-
-.badge{
+.item-meta{
     font-family:'IBM Plex Mono',monospace;
-    font-size:.625rem;
-    font-weight:500;
-    text-transform:uppercase;
-    letter-spacing:.1em;
-    color:var(--text-quiet);
-    line-height:1.5;
+    font-size:.6875rem;
+    color:var(--text-dim);
     white-space:nowrap;
+    transition:color .2s ease;
 }
 
+.item:hover .item-title,.item:active .item-title,
+.item:hover .item-meta,.item:active .item-meta{color:var(--accent)}
+
+/* the disclosure arrow tweaks.html draws in its list */
 .row-arr{
     flex-shrink:0;
     width:14px;height:14px;
@@ -226,65 +168,32 @@ body{
     transition:transform .3s var(--ease),color .25s ease,opacity .25s ease;
 }
 
-.row:hover .row-arr{
-    transform:translateX(2px);
-    color:var(--accent);
-    opacity:.8;
-}
+.more{margin-top:36px}
 
-/* ── Row extras ── */
-.row-aside{
+/* ── Footer: year on the left, elsewhere on the right ── */
+.footer{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:8px 16px;
+    margin-top:96px;
     font-family:'IBM Plex Mono',monospace;
     font-size:.6875rem;
-    color:var(--text-quiet);
     font-variant-numeric:tabular-nums;
-    white-space:nowrap;
-}
-
-.rows-more{
-    margin-top:10px;
-    padding-top:10px;
-    border-top:1px solid var(--line);
-}
-
-/* ── Elsewhere ── */
-.links{
-    display:flex;
-    align-items:center;
-    font-size:.875rem;
-}
-
-.links a{
     color:var(--text-dim);
+}
+
+.footer nav{display:flex;gap:18px}
+
+.footer a{
+    color:#A6A29C;
     text-decoration:none;
-    padding:8px 0;
+    padding:6px 0;
     transition:color .2s ease;
     -webkit-tap-highlight-color:transparent;
 }
-
-.links a:hover,.links a:active{color:var(--accent)}
-
-.links-dot{
-    width:3px;height:3px;
-    border-radius:50%;
-    background:var(--text-quiet);
-    margin:0 16px;
-    flex-shrink:0;
-}
-
-/* ── Footer ── */
-.footer{
-    margin-top:72px;
-    padding-top:20px;
-    border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono',monospace;
-    font-size:.6875rem;
-    font-variant-numeric:tabular-nums;
-    color:var(--text-quiet);
-    letter-spacing:.02em;
-}
-
-.footer span{color:var(--text-dim)}
+.footer a:hover,.footer a:active{color:var(--accent)}
 
 /* ── Reveal — JS-gated so no-JS still renders ── */
 .js [data-reveal]{opacity:0;transform:translateY(8px)}
@@ -305,11 +214,9 @@ body{
 ::-webkit-scrollbar-thumb{background:var(--fill-2);border-radius:2px}
 
 @media(max-width:520px){
-    .ctn{padding:58px max(20px,env(safe-area-inset-left)) calc(32px + env(safe-area-inset-bottom))}
-    .header{margin-bottom:36px}
-    .section{margin-bottom:32px}
-    .footer{margin-top:40px}
-    .row{--row-pad:10px}
+    .ctn{padding:64px max(24px,env(safe-area-inset-left)) calc(32px + env(safe-area-inset-bottom))}
+    .header{margin-bottom:48px}
+    .footer{margin-top:72px}
 }
 
 @media(prefers-reduced-motion:reduce){
