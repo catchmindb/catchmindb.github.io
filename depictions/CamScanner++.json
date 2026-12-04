@@ -2,13 +2,13 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Premium unlocked",
-    "tintColor": "#E2BF83",
+    "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
         {
             "tabname": "Details",
             "class": "DepictionStackView",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionHeaderView",
@@ -19,7 +19,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Unlocks the premium subscription features in **CamScanner**.",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -43,7 +43,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Works on rootful, rootless and roothide jailbreaks.",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -53,21 +53,21 @@
                     "title": "Telegram",
                     "action": "https://t.me/catchmind24",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionTableButtonView",
                     "title": "IPAs",
                     "action": "https://t.me/+_Iw7W6AW0bo5ODhh",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 }
             ]
         },
         {
             "class": "DepictionStackView",
             "tabname": "Changelog",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionStackView",
@@ -77,7 +77,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.1.0",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -106,7 +106,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.0.0",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },

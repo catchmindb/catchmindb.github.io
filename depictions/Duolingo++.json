@@ -2,13 +2,13 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Duolingo Max unlocked",
-    "tintColor": "#E2BF83",
+    "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
         {
             "tabname": "Details",
             "class": "DepictionStackView",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionHeaderView",
@@ -19,7 +19,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Unlocks Duolingo Max — unlimited hearts, no ads, Legendary, Video Call, Roleplay and the other Max benefits.\n\n**Also in Duolingo++**\n- **Always-on XP Boost** — 1.5x, 2x or 3x XP from every lesson\n- **Timer boosts** — using one doesn't lower your count\n- **Streak freeze refill** — tops you up to 2 free streak freezes when you open the app, no gems spent\n- **Block tracking** — stops the analytics and crash reports the app still sends with data collection turned off\n- **Developer menu** — Duolingo's DEBUGGING TOOLS at the bottom of Settings\n- **Duolingo++ Settings** — turn each feature on or off at the top of the app's Settings",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -43,7 +43,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Works on rootful, rootless and roothide jailbreaks.",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -53,21 +53,21 @@
                     "title": "Telegram",
                     "action": "https://t.me/catchmind24",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionTableButtonView",
                     "title": "IPAs",
                     "action": "https://t.me/+_Iw7W6AW0bo5ODhh",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 }
             ]
         },
         {
             "class": "DepictionStackView",
             "tabname": "Changelog",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionStackView",
@@ -77,7 +77,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.2.1",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -106,7 +106,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.2.0",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -135,7 +135,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.1.1",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -160,7 +160,7 @@
                     "class": "DepictionTableButtonView",
                     "title": "All Versions (5)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/Duolingo++.json",
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 }
             ]
         }
