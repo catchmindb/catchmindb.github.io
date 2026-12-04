@@ -2,13 +2,13 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Stockfish coach for Duolingo Chess",
-    "tintColor": "#E2BF83",
+    "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
         {
             "tabname": "Details",
             "class": "DepictionStackView",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionHeaderView",
@@ -19,7 +19,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "A Stockfish chess coach for Duolingo Chess matches. Everything runs on your phone.\n\n**Also in Duolingo++ Chess**\n- **Blunder guard** — stops or warns before a move that badly hurts your position\n- **Move feedback** — notes like ?, ?? and ★ on your moves, with the better move after a mistake\n- **Opponent mistakes** — shows when the opponent slips, from a hint to the full move\n- **Hint button** — the piece first, then where it goes\n- **Engine view** — evaluation, win chance and the best line on the board\n- **Duolingo++ Chess settings** — at the top right of the chess tab, before a match or during one\n\nStockfish's neural network (about 100 MB) downloads on first use, automatically on Wi-Fi. Works with or without Duolingo++.",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -48,7 +48,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Works on rootful, rootless and roothide jailbreaks.",
                     "useSpacing": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -58,28 +58,28 @@
                     "title": "Telegram",
                     "action": "https://t.me/catchmind24",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionTableButtonView",
                     "title": "IPAs",
                     "action": "https://t.me/+_Iw7W6AW0bo5ODhh",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 },
                 {
                     "class": "DepictionTableButtonView",
                     "title": "Source (GPLv3)",
                     "action": "https://catchmindb.github.io/src/duolingo-chess.tar.gz",
                     "openExternal": true,
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 }
             ]
         },
         {
             "class": "DepictionStackView",
             "tabname": "Changelog",
-            "tintColor": "#E2BF83",
+            "tintColor": "#96918C",
             "views": [
                 {
                     "class": "DepictionStackView",
@@ -89,7 +89,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.2.1",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -118,7 +118,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.2.0",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -147,7 +147,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.1.0",
                             "alignment": 0,
-                            "textColor": "#E2BF83",
+                            "textColor": "#96918C",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },
@@ -172,7 +172,7 @@
                     "class": "DepictionTableButtonView",
                     "title": "All Versions (4)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/Duolingo++Chess.json",
-                    "tintColor": "#E2BF83"
+                    "tintColor": "#96918C"
                 }
             ]
         }
