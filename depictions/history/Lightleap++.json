@@ -1,7 +1,7 @@
 {
     "minVersion": "0.4",
     "class": "DepictionStackView",
-    "tintColor": "#C4B496",
+    "tintColor": "#E2BF83",
     "title": "Lightleap++",
     "views": [
         {
@@ -17,7 +17,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.0.0",
                     "alignment": 0,
-                    "textColor": "#C4B496",
+                    "textColor": "#E2BF83",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },

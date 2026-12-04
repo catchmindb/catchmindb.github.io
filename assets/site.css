@@ -1,10 +1,10 @@
 /* Shared by index.html and tweaks.html */
 
 :root {
-    --gold:      #C4B496;
-    --gold-45:   rgba(196,180,150,.45);
-    --gold-12:   rgba(196,180,150,.12);
-    --gold-08:   rgba(196,180,150,.08);
+    --gold:      #E2BF83;
+    --gold-45:   rgba(226,191,131,.45);
+    --gold-12:   rgba(226,191,131,.12);
+    --gold-08:   rgba(226,191,131,.08);
     --bg:        #09090B;
     --text:      #E4E2DF;
     /* Three tiers, contrast on --bg in brackets:
@@ -16,7 +16,7 @@
     --text-soft:  rgba(228,226,223,.70);
     --text-dim:   rgba(228,226,223,.52);
     --text-quiet: rgba(228,226,223,.40);
-    --gold-quiet: rgba(196,180,150,.55);
+    --gold-quiet: rgba(226,191,131,.66);
     --line:      rgba(255,255,255,.06);
     --fill:      rgba(255,255,255,.035);
     --fill-2:    rgba(255,255,255,.06);
@@ -51,7 +51,7 @@ body{
     pointer-events:none;
     z-index:0;
     background:
-        radial-gradient(ellipse 55% 38% at 50% 0%,rgba(196,180,150,.03) 0%,transparent 60%),
+        radial-gradient(ellipse 55% 38% at 50% 0%,rgba(226,191,131,.03) 0%,transparent 60%),
         radial-gradient(ellipse at 50% 50%,transparent 40%,var(--bg) 100%);
 }
 
@@ -243,7 +243,7 @@ body::before{
     opacity:.85;
     padding:1px 6px;
     border-radius:4px;
-    box-shadow:inset 0 0 0 1px rgba(196,180,150,.28);
+    box-shadow:inset 0 0 0 1px rgba(226,191,131,.28);
     line-height:1.5;
     white-space:nowrap;
 }
