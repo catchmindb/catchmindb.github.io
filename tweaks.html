@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0F0F0E">
+    <meta name="theme-color" content="#0D0D0F">
     <meta name="color-scheme" content="dark">
     <title>Tweaks · catchmindb</title>
     <meta name="description" content="Every tweak in the catchmindb repository, with what it does, compatibility and the latest changes.">
@@ -217,19 +217,8 @@
 
         <noscript><p class="note">This list needs JavaScript. The repository itself works without it.</p></noscript>
 
-        <section class="section" data-reveal aria-labelledby="h-apps" id="secApps" hidden>
-            <div class="section-head">
-                <h2 class="section-label" id="h-apps">App tweaks</h2>
-            </div>
-            <div id="listApps"></div>
-        </section>
-
-        <section class="section" data-reveal aria-labelledby="h-util" id="secUtil" hidden>
-            <div class="section-head">
-                <h2 class="section-label" id="h-util">Utilities</h2>
-            </div>
-            <div id="listUtil"></div>
-        </section>
+        <!-- one section per category, built from the list (depiction "category", else App tweaks / Utilities) -->
+        <div id="groups"></div>
 
         <!-- after the list, the way to get them -->
         <section class="section" data-reveal id="secInstall" hidden>
@@ -475,16 +464,27 @@
                     facts.hidden = false;
                 }
 
-                const groups = [
-                    ['secApps', 'listApps', all.filter(p => (p.section || 'Tweaks') === 'Tweaks')],
-                    ['secUtil', 'listUtil', all.filter(p => (p.section || 'Tweaks') !== 'Tweaks')],
-                ];
+                // Sections: what the tweak does — the depiction's "category" (web only, like "tagline"), in CATEGORIES order;
+                // a tweak without one falls back to its Section: App tweaks, or Utilities for the rest.
+                const CATEGORIES = ['Premium unlocks', 'Unlocks across apps', 'Added features', 'Ad removal', 'App tweaks', 'Utilities'];
+                const cat = p => (p.dep && p.dep.category) || ((p.section || 'Tweaks') === 'Tweaks' ? 'App tweaks' : 'Utilities');
+                const names = [...new Set(all.map(cat))].sort((a, b) =>
+                    ((CATEGORIES.indexOf(a) + 1) || 90) - ((CATEGORIES.indexOf(b) + 1) || 90) || a.localeCompare(b));
+                const groups = document.getElementById('groups');
                 let index = 0;
-                groups.forEach(([sec, list, ps]) => {
-                    if(!ps.length) return;
-                    const box = document.getElementById(list);
+                names.forEach((name, i) => {
+                    const ps = all.filter(p => cat(p) === name);
+                    const sec = el('section', 'section');
+                    sec.dataset.reveal = '';
+                    sec.setAttribute('aria-labelledby', 'h-cat' + i);
+                    const head = el('div', 'section-head');
+                    const h = el('h2', 'section-label', name);
+                    h.id = 'h-cat' + i;
+                    head.append(h, el('span', 'section-meta', String(ps.length)));
+                    const box = el('div');
                     ps.forEach(p => box.append(item(p, index++, shared)));
-                    document.getElementById(sec).hidden = false;
+                    sec.append(head, box);
+                    groups.append(sec);
                 });
                 document.getElementById('secInstall').hidden = false;
                 reveal();

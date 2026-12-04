@@ -2,6 +2,7 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Premium unlocked",
+    "category": "Premium unlocks",
     "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
