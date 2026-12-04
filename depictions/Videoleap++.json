@@ -2,13 +2,13 @@
     "minVersion": "0.4",
     "class": "DepictionTabView",
     "tagline": "Premium unlocked",
-    "tintColor": "#D1B06B",
+    "tintColor": "#C4B496",
     "headerImage": "",
     "tabs": [
         {
             "tabname": "Details",
             "class": "DepictionStackView",
-            "tintColor": "#D1B06B",
+            "tintColor": "#C4B496",
             "views": [
                 {
                     "class": "DepictionHeaderView",
@@ -19,7 +19,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Unlocks the premium subscription features in **Videoleap**.\n\n**Also in Videoleap++**\n- **Block photo collection** — stops the hidden upload of your photos for AI training\n- **Block tracking** — usage analytics, including face details read from your photos, stay on your phone\n- **Block session recording** — stops the app from recording how you use it",
                     "useSpacing": true,
-                    "tintColor": "#D1B06B"
+                    "tintColor": "#C4B496"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -43,7 +43,7 @@
                     "class": "DepictionMarkdownView",
                     "markdown": "Works on rootful, rootless and roothide jailbreaks.",
                     "useSpacing": true,
-                    "tintColor": "#D1B06B"
+                    "tintColor": "#C4B496"
                 },
                 {
                     "class": "DepictionSeparatorView"
@@ -53,21 +53,21 @@
                     "title": "Telegram",
                     "action": "https://t.me/catchmind24",
                     "openExternal": true,
-                    "tintColor": "#D1B06B"
+                    "tintColor": "#C4B496"
                 },
                 {
                     "class": "DepictionTableButtonView",
                     "title": "IPAs",
                     "action": "https://t.me/+_Iw7W6AW0bo5ODhh",
                     "openExternal": true,
-                    "tintColor": "#D1B06B"
+                    "tintColor": "#C4B496"
                 }
             ]
         },
         {
             "class": "DepictionStackView",
             "tabname": "Changelog",
-            "tintColor": "#D1B06B",
+            "tintColor": "#C4B496",
             "views": [
                 {
                     "class": "DepictionStackView",
@@ -77,7 +77,7 @@
                             "class": "DepictionLabelView",
                             "text": "1.0.0",
                             "alignment": 0,
-                            "textColor": "#D1B06B",
+                            "textColor": "#C4B496",
                             "fontWeight": "semibold",
                             "useBottomMargin": false
                         },

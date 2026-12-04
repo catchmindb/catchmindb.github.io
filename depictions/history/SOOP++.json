@@ -1,7 +1,7 @@
 {
     "minVersion": "0.4",
     "class": "DepictionStackView",
-    "tintColor": "#D1B06B",
+    "tintColor": "#C4B496",
     "title": "SOOP++",
     "views": [
         {
@@ -17,7 +17,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.11.1",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -46,7 +46,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.11.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -75,7 +75,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.10.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -104,7 +104,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.9.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -133,7 +133,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.8.2",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -162,7 +162,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.8.1",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -191,7 +191,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.8.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -220,7 +220,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.7.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -249,7 +249,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.6.3",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -278,7 +278,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.6.2",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -307,7 +307,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.6.1",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -336,7 +336,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.6.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -365,7 +365,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.5.4",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -394,7 +394,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.5.3",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -423,7 +423,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.5.2",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -452,7 +452,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.5.1",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -481,7 +481,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.5.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -510,7 +510,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.4.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -539,7 +539,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.3.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -568,7 +568,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.2.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -597,7 +597,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.1.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -626,7 +626,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.0.0",
                     "alignment": 0,
-                    "textColor": "#D1B06B",
+                    "textColor": "#C4B496",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
