@@ -1,26 +1,25 @@
 /* Shared by index.html and tweaks.html */
 
 :root {
-    --accent:    #F2F0ED;
-    --accent-45: rgba(242,240,237,.45);
-    --accent-12: rgba(242,240,237,.12);
-    --accent-08: rgba(242,240,237,.08);
-    --bg:        #09090B;
-    --text:      #E4E2DF;
-    /* Three tiers, contrast on --bg in brackets:
-       --text   what you act on: name, button titles          (15:1)
-       --text-soft  body copy inside the catalog panels        (7.6:1)
-       --text-dim   text you read: tagline, links, versions    (4.6:1, just over AA)
-       --text-quiet structure: labels, counts, footer, glyphs  (3.2:1)
-       No hue: emphasis is brightness. --accent is the brightest tone, kept for
-       the badge, hover and focus; it matches the warm grey icon. */
-    --text-soft:  rgba(228,226,223,.70);
-    --text-dim:   rgba(228,226,223,.52);
-    --text-quiet: rgba(228,226,223,.40);
-    --accent-quiet: rgba(228,226,223,.55);
-    --line:      rgba(255,255,255,.06);
-    --fill:      rgba(255,255,255,.035);
-    --fill-2:    rgba(255,255,255,.06);
+    --bg:        #0E0D0C;
+    --text:      #EFEAE3;
+    /* Warm ink on warm black, no hue. Contrast on --bg in brackets:
+       --text   what you act on: name, row titles              (16:1)
+       --text-soft  body copy inside the catalog panels        (9:1)
+       --text-dim   text you read: tagline, links, versions    (7.3:1)
+       --text-quiet structure: labels' meta, badge, footer     (3.2:1)
+       Emphasis is brightness: --accent is --text, used for hover and focus. */
+    --text-soft:  rgba(239,234,227,.74);
+    --text-dim:   #A49E96;
+    --text-quiet: rgba(239,234,227,.38);
+    --accent:     #EFEAE3;
+    --accent-45:  rgba(239,234,227,.45);
+    --accent-12:  rgba(239,234,227,.12);
+    --accent-08:  rgba(239,234,227,.06);
+    --accent-quiet: #A49E96;
+    --line:      rgba(239,234,227,.09);
+    --fill:      rgba(239,234,227,.03);
+    --fill-2:    rgba(239,234,227,.05);
     --ease:      cubic-bezier(.33,1,.68,1);
 }
 
@@ -44,25 +43,6 @@ body{
     min-height:100dvh;
     overflow-x:hidden;
     line-height:1.6;
-}
-
-/* ── Atmosphere (static) ── */
-.atm{
-    position:fixed;inset:0;
-    pointer-events:none;
-    z-index:0;
-    background:
-        radial-gradient(ellipse at 50% 50%,transparent 40%,var(--bg) 100%);
-}
-
-body::before{
-    content:'';
-    position:fixed;
-    top:0;left:0;right:0;
-    height:1px;
-    background:linear-gradient(90deg,transparent 20%,var(--accent) 50%,transparent 80%);
-    opacity:.08;
-    z-index:100;
 }
 
 /* ── Container ── */
@@ -165,13 +145,12 @@ body::before{
 .row+.row::before{
     content:'';
     position:absolute;
-    top:0;left:calc(var(--row-pad) + 42px);right:var(--row-pad);
+    top:0;left:calc(var(--row-pad) + 32px);right:var(--row-pad);
     height:1px;
     background:var(--line);
 }
 
-.row:hover{background:var(--fill)}
-.row:hover::before,.row:hover+.row::before{opacity:0}
+.row:hover .row-title{color:#fff}
 
 .row:active{
     background:var(--fill-2);
@@ -180,29 +159,24 @@ body::before{
 }
 
 .row-ico{
-    width:28px;height:28px;
-    border-radius:7px;
-    background:var(--fill-2);
-    color:var(--text-quiet);
+    width:18px;height:28px;
+    color:var(--text-dim);
     display:flex;
     align-items:center;
     justify-content:center;
     flex-shrink:0;
-    transition:background .25s ease,color .25s ease;
+    transition:color .25s ease;
 }
 
 .row:hover .row-ico,
-.row:active .row-ico{
-    background:var(--accent-08);
-    color:var(--accent);
-}
+.row:active .row-ico{color:var(--text)}
 
 /* Every glyph's viewBox (or mask image) is cropped to its own ink, so this size
    is the size of the drawing itself. --optical nudges a glyph whose ink is much
    sparser than the rest (Cydia covers 41% of its box, the others 65–71%). */
 .row-glyph{
     display:block;
-    /* 13px in the 28px chip (46%): a touch above the cap height of the 14.4px
+    /* 13px, the size it had in the old 28px chip (46%): a touch above the cap height of the 14.4px
        row title, the ratio iOS uses for its Settings icons */
     width:13px;height:13px;
     transform:scale(var(--optical,1));
@@ -237,13 +211,9 @@ body::before{
     font-family:'IBM Plex Mono',monospace;
     font-size:.625rem;
     font-weight:500;
-    letter-spacing:.06em;
     text-transform:uppercase;
-    color:var(--accent);
-    padding:1px 6px;
-    border-radius:4px;
-    background:rgba(255,255,255,.05);
-    box-shadow:inset 0 0 0 1px rgba(242,240,237,.22);
+    letter-spacing:.1em;
+    color:var(--text-quiet);
     line-height:1.5;
     white-space:nowrap;
 }
@@ -314,7 +284,7 @@ body::before{
     letter-spacing:.02em;
 }
 
-.footer span{color:var(--accent-quiet)}
+.footer span{color:var(--text-dim)}
 
 /* ── Reveal — JS-gated so no-JS still renders ── */
 .js [data-reveal]{opacity:0;transform:translateY(8px)}
