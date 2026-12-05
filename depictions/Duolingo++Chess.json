@@ -88,6 +88,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.2.2",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 5, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Refreshed the startup badge",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.2.1",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -141,37 +170,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.1.0",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Dec 3, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Blunder guard and move notes now use lichess thresholds\n- Game accuracy now calculated the same way as lichess\n- Reopening the engine view no longer recalculates",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (4)",
+                    "title": "All Versions (5)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/Duolingo++Chess.json",
                     "tintColor": "#96918C"
                 }
