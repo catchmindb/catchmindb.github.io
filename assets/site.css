@@ -3,7 +3,7 @@
 :root {
     --bg:        #0D0D0F;
     --text:      #E6E5E2;
-    /* catchmindb: the same page as catchmind, in cool graphite instead of warm ink.
+    /* Cool graphite, no hue.
        The tones are the Rift mark's own (surface #0E0E11, lines #7D7C7C).
        Contrast on --bg in brackets:
        --text   what you act on: names, row titles            (15:1)
@@ -230,8 +230,7 @@ body{
 
 
 /* ── Headline symbol: what this repository does, beside the large line.
-      catchmind = sliders (tweaks), catchmindb = an open lock (unlocks).
-      Same size and stroke as each other; the line next to it is unchanged. ── */
+      An open lock: tweaks that unlock apps. The line next to it is unchanged. ── */
 .hero{display:flex;align-items:flex-end;gap:16px;margin-top:22px}
 .hero .lede{margin-top:0}
 .sym{display:block;flex:none;color:var(--text)}
@@ -241,7 +240,7 @@ body{
 
 /* ── Entrance (index and tweaks.html): once, under a second, whatever the device's
       reduce-motion setting. Top settles first, then the rest as one block.
-      catchmindb: the lock clicks open (index: and its scrambled line resolves).
+      The lock clicks open (index: and its scrambled line resolves).
       tweaks.html: the list is [data-later] — it rises as one block when it has loaded (.go2). ── */
 .m [data-in]{opacity:0;transform:translateY(6px)}
 .m.go [data-in],.m.go .knob{will-change:transform,opacity}
