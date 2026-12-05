@@ -2,5 +2,11 @@
   "class": "FeaturedBannersView",
   "itemSize": "{263, 148}",
   "itemCornerRadius": 10,
-  "banners": []
+  "banners": [
+    {
+      "url": "https://catchmindb.github.io/assets/featured/catchmindb-2dd6b656.png",
+      "title": "",
+      "hideShadow": true
+    }
+  ]
 }
