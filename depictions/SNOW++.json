@@ -51,7 +51,7 @@
                 },
                 {
                     "class": "DepictionTableButtonView",
-                    "title": "Telegram",
+                    "title": "Updates",
                     "action": "https://t.me/catchmind24",
                     "openExternal": true,
                     "tintColor": "#96918C"
