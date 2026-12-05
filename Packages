@@ -214,60 +214,6 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/d8/1d/1bd81d4c-0f
 Name: CamScanner++
 Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
-Package: com.catchmind.chzzk++
-Version: 1.0.5
-Architecture: iphoneos-arm
-Maintainer: catchmind
-Installed-Size: 320
-Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm.deb
-Size: 52214
-MD5sum: c2518c5f86f5b5bb3934b98c36043a48
-SHA1: 38751b383e3d1dcaa37cb40458bc07700876d768
-SHA256: f0c387a84d2efc724b2155e2bfdd073e08375d4b9baf646bb2d5a953bbd358ff
-Section: Tweaks
-Description: Remove ads from CHZZK
-Author: catchmind
-Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
-Name: CHZZK++
-Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
-
-Package: com.catchmind.chzzk++
-Version: 1.0.5
-Architecture: iphoneos-arm64
-Maintainer: catchmind
-Installed-Size: 320
-Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64.deb
-Size: 52418
-MD5sum: 2745f669a57fee52cc8c8625b543d408
-SHA1: 3d52230dacea0b10c40a4b265b9531085ff7544e
-SHA256: e0953db393fd4e6b7905456ead017409b4c50a127cf14fd58fbca9b1425b9716
-Section: Tweaks
-Description: Remove ads from CHZZK
-Author: catchmind
-Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
-Name: CHZZK++
-Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
-
-Package: com.catchmind.chzzk++
-Version: 1.0.5
-Architecture: iphoneos-arm64e
-Maintainer: catchmind
-Installed-Size: 320
-Depends: mobilesubstrate
-Filename: debs/com.catchmind.chzzk++_1.0.5_iphoneos-arm64e.deb
-Size: 52394
-MD5sum: 15b02c1705f770d8de39150e20001f67
-SHA1: 5f70a5dc932bea8e462c464aac65dc8994ace320
-SHA256: 5f967c10494897ed4158de3c8cf2ba1daff699d846fd1f62336e33f2547a14b1
-Section: Tweaks
-Description: Remove ads from CHZZK
-Author: catchmind
-Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b9/89/85b98911-4708-82d8-3dcf-5464a420239b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
-Name: CHZZK++
-Sileodepiction: https://catchmindb.github.io/depictions/CHZZK++.json
-
 Package: com.catchmind.duolingo++.chess
 Version: 1.2.1
 Architecture: iphoneos-arm
