@@ -647,16 +647,16 @@ Name: Motionleap++
 Sileodepiction: https://catchmindb.github.io/depictions/Motionleap++.json
 
 Package: com.catchmind.photoleap++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.photoleap++_1.0.1_iphoneos-arm.deb
-Size: 62952
-MD5sum: 3cd820ef59d1a1f23b04b429ae625853
-SHA1: d6a890a25bdd7aaafaeb1cadaa3a80098078c556
-SHA256: ec5b6398bc06b08b3a6f13ea3eb9a6f645ffa87fc67264ad4ff7bc441fab50d1
+Filename: debs/com.catchmind.photoleap++_1.0.2_iphoneos-arm.deb
+Size: 62250
+MD5sum: 6587bd094b3b5ad7d5c2cd885686a8da
+SHA1: dc21b0aac202852fdbb3294a0e17ddc5db82dcb2
+SHA256: f39fda0bc155a4c5d8c87d26275587725e0788f5e9d1bd61347e3d82613aeb38
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -665,16 +665,16 @@ Name: Photoleap++
 Sileodepiction: https://catchmindb.github.io/depictions/Photoleap++.json
 
 Package: com.catchmind.photoleap++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.photoleap++_1.0.1_iphoneos-arm64.deb
-Size: 62928
-MD5sum: 7e4e0a275b7afcaf009531db8726ddf3
-SHA1: 8db4c390293686c40f45caf87aa4c17c0b487a01
-SHA256: d58e30834cc1cd6f69922c8c34ef7f219347d3c178053b0a15c247d582b60d25
+Filename: debs/com.catchmind.photoleap++_1.0.2_iphoneos-arm64.deb
+Size: 62528
+MD5sum: e31d3f11b752e3494e8997d5e628b50f
+SHA1: 9fdb27bdab6db0e5b14b61003eebf22a4f0ad9a3
+SHA256: a931a585ca5e33deb5ad158aad4d60abb3abde9e9594a88f0655464f50e8b5f7
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -683,16 +683,16 @@ Name: Photoleap++
 Sileodepiction: https://catchmindb.github.io/depictions/Photoleap++.json
 
 Package: com.catchmind.photoleap++
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.photoleap++_1.0.1_iphoneos-arm64e.deb
-Size: 62688
-MD5sum: 0c5190022543b237310ec748d0525334
-SHA1: e33fc697ffdf54351f5dd3aef214094f18da06f4
-SHA256: acdad71935a4555ca943288bd967189e30fd8e730f3b508f86f8f9eb90d7cb4f
+Filename: debs/com.catchmind.photoleap++_1.0.2_iphoneos-arm64e.deb
+Size: 62154
+MD5sum: 918ae1320a2791985c85f74c913f93be
+SHA1: de343ddfe7a005c78fe4f3565bfa06f705c8c6d6
+SHA256: b19a5a6d253d0ba1d7f4ae9b433e49ad770c30ee4a6adb31c3fa879e8674319f
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
