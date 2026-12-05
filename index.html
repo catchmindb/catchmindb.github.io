@@ -15,7 +15,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="icon" type="image/png" href="assets/profile-80.png">
     <link rel="apple-touch-icon" href="assets/profile-180.png">
-    <script>document.documentElement.classList.add('js')</script>
+    <script>document.documentElement.classList.add('js','m');setTimeout(()=>document.documentElement.classList.add('go'),1500)</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
@@ -26,17 +26,20 @@
 
     <main class="ctn">
 
-        <header class="header" data-reveal>
-            <div class="brand">
+        <header class="header">
+            <div class="brand" data-in style="--d:0s">
                 <img src="assets/profile_nobg.png" alt="" width="26" height="26">
                 <h1 class="brand-name">catchmindb</h1>
             </div>
             <!-- what b is, said plainly (catchmind says "Jailbreak tweaks and modifications for iOS.") -->
-            <p class="lede">Jailbreak tweaks<br><span>that unlock iOS apps.</span></p>
+            <div class="hero">
+                <span class="sym" data-in style="--d:.04s"><svg width="44" height="52" viewBox="0 0 44 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path class="shackle" pathLength="100" d="M8 24V14.5a12 12 0 0 1 24 0V24" style="--open:75.49;--d:.28s"></path><g class="lockbody" style="--d:.28s"><path d="M3.5 24h33v24.5h-33z" fill="var(--bg)"></path><path d="M20 33v6"></path></g></svg></span>
+                <p class="lede" data-in style="--d:.08s">Jailbreak tweaks<br><span data-decode>that unlock iOS apps.</span></p>
+            </div>
         </header>
 
         <!-- Repository -->
-        <section class="section" data-reveal aria-labelledby="h-repo">
+        <section class="section" aria-labelledby="h-repo" data-in style="--d:.5s">
             <div class="section-head">
                 <h2 class="section-label" id="h-repo">Add the repository</h2>
                 <span class="section-meta">Rootful · Rootless · RootHide</span>
@@ -64,7 +67,7 @@
             </a>
         </section>
 
-        <footer class="footer" data-reveal>
+        <footer class="footer" data-in style="--d:.5s">
             <p>© 2021–2026</p>
             <nav aria-label="Elsewhere">
                 <a href="https://t.me/catchmind24" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -78,7 +81,6 @@
     (()=>{
         'use strict';
 
-        const hasMotion = !matchMedia('(prefers-reduced-motion:reduce)').matches;
         /* ── Saily: version 5 is named Irisin and only knows irisin://; older Saily
               only knows apt-repo://. Try the new one, and if nothing took the page
               away, fall back to the old link (the href, which also covers no-JS). ── */
@@ -118,22 +120,32 @@
             document.getElementById('twSub').textContent = (newest ? 'updated ' + ago(newest) + ' ' : '') + '→';
         }).catch(() => {});
 
-        /* ── Reveal — staggered rise ── */
-        const reveals = document.querySelectorAll('[data-reveal]');
-        if(hasMotion && 'IntersectionObserver' in window){
-            const order = new Map();
-            reveals.forEach((n, i) => order.set(n, i));
-            const obs = new IntersectionObserver(entries => {
-                entries.forEach(e => {
-                    if(!e.isIntersecting) return;
-                    setTimeout(() => e.target.classList.add('shown'), 80 + (order.get(e.target) || 0) * 100);
-                    obs.unobserve(e.target);
-                });
-            }, {threshold:.05});
-            reveals.forEach(n => obs.observe(n));
-        } else {
-            reveals.forEach(n => n.classList.add('shown'));
+        /* ── Entrance: once, under a second, after the web fonts are in (at most 0.5s wait)
+              so nothing re-flows mid-motion. Plays whatever the reduce-motion setting. ── */
+        const root = document.documentElement;
+        const line = document.querySelector('[data-decode]');
+        function decode(){
+            if(!line) return;
+            const final = line.textContent, AZ = 'abcdefghijklmnopqrstuvwxyz';
+            const tail = final.replace(/[A-Za-z]/g, () => AZ[Math.random() * 26 | 0]);
+            line.textContent = tail;
+            line.classList.add('scr');
+            const t0 = performance.now(), start = 400, dur = 260;
+            let shown = -1;
+            const step = now => {
+                const t = now - t0 - start;
+                const n = t <= 0 ? 0 : Math.min(final.length, Math.ceil(final.length * t / dur));
+                if(n !== shown){ shown = n; line.textContent = final.slice(0, n) + tail.slice(n) }
+                if(n < final.length) requestAnimationFrame(step);
+                else line.classList.remove('scr');
+            };
+            requestAnimationFrame(step);
         }
+        const fontsIn = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+        Promise.race([fontsIn, new Promise(r => setTimeout(r, 500))]).then(() => {
+            decode();
+            setTimeout(() => root.classList.add('go'), 20);
+        });
     })();
     </script>
 </body>
