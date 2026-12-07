@@ -76,6 +76,35 @@
                     "views": [
                         {
                             "class": "DepictionLabelView",
+                            "text": "1.2.3",
+                            "alignment": 0,
+                            "textColor": "#96918C",
+                            "fontWeight": "semibold",
+                            "useBottomMargin": false
+                        },
+                        {
+                            "class": "DepictionLabelView",
+                            "text": "Dec 7, 2026",
+                            "alignment": 2,
+                            "textColor": "#8E8E93",
+                            "useBottomMargin": false
+                        }
+                    ]
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "- Cleaner settings",
+                    "useSpacing": true
+                },
+                {
+                    "class": "DepictionSeparatorView"
+                },
+                {
+                    "class": "DepictionStackView",
+                    "orientation": "landscape",
+                    "views": [
+                        {
+                            "class": "DepictionLabelView",
                             "text": "1.2.2",
                             "alignment": 0,
                             "textColor": "#96918C",
@@ -129,37 +158,8 @@
                     "class": "DepictionSeparatorView"
                 },
                 {
-                    "class": "DepictionStackView",
-                    "orientation": "landscape",
-                    "views": [
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "1.2.0",
-                            "alignment": 0,
-                            "textColor": "#96918C",
-                            "fontWeight": "semibold",
-                            "useBottomMargin": false
-                        },
-                        {
-                            "class": "DepictionLabelView",
-                            "text": "Nov 29, 2026",
-                            "alignment": 2,
-                            "textColor": "#8E8E93",
-                            "useBottomMargin": false
-                        }
-                    ]
-                },
-                {
-                    "class": "DepictionMarkdownView",
-                    "markdown": "- Rewritten for Duolingo 7.149.2\n- Added Duolingo++ settings at the top of Settings\n- Always-on XP Boost with 1.5x, 2x or 3x\n- Timer boosts are no longer used up\n- Free streak freeze auto-refill\n- Optional developer menu\n- Blocks analytics and crash reports",
-                    "useSpacing": true
-                },
-                {
-                    "class": "DepictionSeparatorView"
-                },
-                {
                     "class": "DepictionTableButtonView",
-                    "title": "All Versions (6)",
+                    "title": "All Versions (7)",
                     "action": "depiction-https://catchmindb.github.io/depictions/history/Duolingo++.json",
                     "tintColor": "#96918C"
                 }
