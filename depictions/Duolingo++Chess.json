@@ -18,7 +18,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "A Stockfish chess coach for Duolingo Chess matches. Everything runs on your phone.\n\n**Also in Duolingo++ Chess**\n- **Blunder guard** — stops or warns before a move that badly hurts your position\n- **Move feedback** — notes like ?, ?? and ★ on your moves, with the better move after a mistake\n- **Opponent mistakes** — shows when the opponent slips, from a hint to the full move\n- **Hint button** — the piece first, then where it goes\n- **Engine view** — evaluation, win chance and the best line on the board\n- **Duolingo++ Chess settings** — at the top right of the chess tab, before a match or during one\n\nStockfish's neural network (about 100 MB) downloads on first use, automatically on Wi-Fi. Works with or without Duolingo++.",
+                    "markdown": "A Stockfish chess coach for Duolingo Chess matches. Everything runs on your phone.\n\n**Also in Duolingo++ Chess**\n- **Blunder guard** — stops or warns before a move that badly hurts your position\n- **Move feedback** — notes like ?, ?? and ★ on your moves, with the better move after a mistake\n- **Opponent mistakes** — shows when the opponent slips, from a hint to the full move\n- **Hint button** — the piece first, then where it goes\n- **Engine view** — evaluation, win chance and the best line on the board\n- **Duolingo++ Chess settings** — the gear at the top right of the chess tab\n\nStockfish's neural network (about 100 MB) downloads on first use, automatically on Wi-Fi. Works with or without Duolingo++.",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },

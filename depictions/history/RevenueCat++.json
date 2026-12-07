@@ -90,7 +90,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Keeps existing purchases intact\n- Fixed paywalls not loading in some apps\n- Improved reliability",
+            "markdown": "- Keeps existing purchases intact\n- Fixed paywalls not loading in some apps",
             "useSpacing": true
         },
         {

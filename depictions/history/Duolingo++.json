@@ -61,7 +61,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Works with Duolingo 7.101.1, the last version for iOS 16\n- The settings tip no longer disappears behind other popups",
+            "markdown": "- Works with Duolingo 7.101.1, the last version for iOS 16",
             "useSpacing": true
         },
         {
@@ -90,7 +90,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Rewritten for Duolingo 7.149.2\n- Added Duolingo++ settings at the top of Settings\n- Always-on XP Boost with 1.5x, 2x or 3x\n- Timer boosts are no longer used up and show your real count\n- Free streak freeze auto-refill\n- Optional developer menu\n- Option to block analytics and crash reports, on by default\n- Fixed the shop showing free trial and upgrade offers\n- XP Boost no longer counts down in the shop\n- Fixed bottom tabs and menus getting stuck when switching courses\n- Video Call and Roleplay now only appear in language courses\n- Subscription details now look like a regular yearly plan\n- Fixed other users showing a Max badge\n- New startup badge with an expandable card",
+            "markdown": "- Rewritten for Duolingo 7.149.2\n- Added Duolingo++ settings at the top of Settings\n- Always-on XP Boost with 1.5x, 2x or 3x\n- Timer boosts are no longer used up\n- Free streak freeze auto-refill\n- Optional developer menu\n- Blocks analytics and crash reports",
             "useSpacing": true
         },
         {
