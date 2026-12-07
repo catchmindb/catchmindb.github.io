@@ -215,108 +215,108 @@ Name: CamScanner++
 Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 888
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.2_iphoneos-arm.deb
-Size: 248778
-MD5sum: 06b777ede55de2a08446281e5c6589c6
-SHA1: 301acaea99885d54ae17f2acca41d25a053042da
-SHA256: ff5fd3205ab923207afc5cc653bd6884bd1021f8d72fc06246ce12b8505ed2ab
+Filename: debs/com.catchmind.duolingo++.chess_1.2.3_iphoneos-arm.deb
+Size: 266514
+MD5sum: a52aec87d5da0fb66af9ddc24892660f
+SHA1: e53cc848843cab7edabf8bec17dabf21332b3db3
+SHA256: 2bdadf50b037eaf56217c2160a82b32c32b9b33da3caf3f27335ad34a6efb52a
 Section: Tweaks
-Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Description: Stockfish coach for Duolingo Chess
 Author: catchmind
 Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
 Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 888
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.2_iphoneos-arm64.deb
-Size: 248926
-MD5sum: 71cdf3622cff26932ba70effb63b5293
-SHA1: 1c37d8fa40ec5db02b5959836423358ce27a5a0d
-SHA256: a935dabdc651b8638ef460e67a29328f5971b492b7098585f2fca970f31e431e
+Filename: debs/com.catchmind.duolingo++.chess_1.2.3_iphoneos-arm64.deb
+Size: 266400
+MD5sum: 9183ce98515a2724a643d8f0bc569e38
+SHA1: 6b84e62d0ac66b6024a072c3b1d6d8a01d3faecd
+SHA256: 7dbf7b738d7fb9f5a159ba4838c0b3d5f4fa794f7cd540d3707b348fbbea054e
 Section: Tweaks
-Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Description: Stockfish coach for Duolingo Chess
 Author: catchmind
 Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
 Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 832
+Installed-Size: 888
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.2_iphoneos-arm64e.deb
-Size: 249034
-MD5sum: f45b7a1d404b7020919e57c30eeb7dad
-SHA1: 431eb6e915ed10a2f6bad87ef9e6fcabf87a6fd4
-SHA256: 5ef9d07a47f0a84b9b1ebc5a7c7170bf35718d3704eb3f72c8b1814b88a571b5
+Filename: debs/com.catchmind.duolingo++.chess_1.2.3_iphoneos-arm64e.deb
+Size: 266154
+MD5sum: c6979ab314730baf6b99a16c82d56050
+SHA1: 3a5e10a4614e91a98f641c72557e5087ce098cfd
+SHA256: 3e9b82444bc10441c9bf049f0653c0bc66241e0d1fddf2411dab598c8c50cd2a
 Section: Tweaks
-Description: Chess helper for Duolingo: blunder guard, move feedback and engine view (Stockfish).
+Description: Stockfish coach for Duolingo Chess
 Author: catchmind
 Icon: https://catchmindb.github.io/assets/icons/duolingo-chess.png
 Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 568
+Installed-Size: 700
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.2_iphoneos-arm.deb
-Size: 120248
-MD5sum: a85042f6017e486b260c7249ac52eeef
-SHA1: a2cb7edaab59fd2c42fabe5afac15c3ad10601a1
-SHA256: 4b68ac3b299bd5957572723a39442828f0b7116770823192ac0808acb97dcf48
+Filename: debs/com.catchmind.duolingo++_1.2.3_iphoneos-arm.deb
+Size: 152848
+MD5sum: cb0f562b89f1d91ef8e251442b37204d
+SHA1: 49e99597cf30964c2030debbca61a689cdc74f24
+SHA256: c4f9cdc11ba54fbaae3d47d3ac764b15f0a49f7f37079d79572356058d0956a4
 Section: Tweaks
-Description: Unlocks Duolingo Max and adds extra features.
+Description: Duolingo Max and extras
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 568
+Installed-Size: 700
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.2_iphoneos-arm64.deb
-Size: 120486
-MD5sum: bba7fa33fa2663fc57fad42863ad767d
-SHA1: 40a161795662a993740e420d45582bbcf84e575e
-SHA256: 794ddc7fa69a4110845feaf10923e929c27f751e70f39d1f82d0f1403ba4c015
+Filename: debs/com.catchmind.duolingo++_1.2.3_iphoneos-arm64.deb
+Size: 152070
+MD5sum: a30efef595d55181df272ec40f9f2f36
+SHA1: a092ef5911c6ac121649d6adb54bb28d16d69851
+SHA256: fad9ca1cb079992f7cb98be279802284d271137464360de5fa5715c7a6526c5f
 Section: Tweaks
-Description: Unlocks Duolingo Max and adds extra features.
+Description: Duolingo Max and extras
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 568
+Installed-Size: 700
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.2_iphoneos-arm64e.deb
-Size: 120082
-MD5sum: 0b245d2f8becc1a18c5dbf1a3b4de035
-SHA1: aaa3b618fb74692c240e759a42bb853837e2130f
-SHA256: 0e1a5645c83a7e4fa69a235c981b06eb4ae6874565277ffe3c3647b90f608c1f
+Filename: debs/com.catchmind.duolingo++_1.2.3_iphoneos-arm64e.deb
+Size: 152522
+MD5sum: 42ff934cfea06269373bf4e91a99f8d9
+SHA1: c7103f727cb2d22560e8e1cc0d3bede77894ae11
+SHA256: 4a18b490a9c1547b1ba1aba65b1a933dbf9230e806a23853e2e7cd33b4a68b55
 Section: Tweaks
-Description: Unlocks Duolingo Max and adds extra features.
+Description: Duolingo Max and extras
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/82/32/b98232f9-cd2c-3402-f29b-e97a9e6cfb95/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
 Name: Duolingo++
