@@ -61,7 +61,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Premium works again on BeautyPlus 7.51.0\n- Shows as subscribed in the app\n- No BeautyPlus logo on AI Filter results\n- Saved photos no longer include the AI-generated mark\n- Blocks usage analytics and performance reports\n- Skips the forced consent screen on first launch",
+            "markdown": "- Premium works again on BeautyPlus 7.51.0\n- No BeautyPlus logo on AI Filter results\n- Saved photos no longer include the AI-generated mark\n- Blocks usage analytics and performance reports\n- Skips the forced consent screen on first launch",
             "useSpacing": true
         },
         {
