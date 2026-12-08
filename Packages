@@ -755,56 +755,56 @@ Name: PicsArt++
 Sileodepiction: https://catchmindb.github.io/depictions/PicsArt++.json
 
 Package: com.catchmind.revenuecat++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.revenuecat++_1.2.2_iphoneos-arm.deb
-Size: 59692
-MD5sum: 7e95a8852f3ba648334332e22710751e
-SHA1: 01cc04715127af5b6b62fc937d97de326af0a87e
-SHA256: 9b012f27e8a0a8d396c69ba996ec3ea80c7afabeb2ef2d7a7894a703c5eeb9e1
+Filename: debs/com.catchmind.revenuecat++_1.2.3_iphoneos-arm.deb
+Size: 60280
+MD5sum: b2366cef4463a14f78b9c8e6b2fa7570
+SHA1: 980da07b9a5e485601883f95091367ec3565fc10
+SHA256: 8b239e0531c4aa0b938a8bcb076278780296aab1e90e4b3c37d5de4c0fd710ac
 Section: Utilities
-Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
+Description: Premium in apps built on RevenueCat
 Author: catchmind
-Icon: https://i.postimg.cc/Vkd61xPC/4BB7A3C7-8DC7-4EAD-8FD8-D4D0F6A02220.jpg
+Icon: https://catchmindb.github.io/assets/icons/revenuecat.png
 Name: RevenueCat++
 Sileodepiction: https://catchmindb.github.io/depictions/RevenueCat++.json
 
 Package: com.catchmind.revenuecat++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.revenuecat++_1.2.2_iphoneos-arm64.deb
-Size: 59768
-MD5sum: 0d3b29120e0915427d3bd33ae61d6660
-SHA1: f97aa796337aa949ce9c88a1834c7baca9c9a20d
-SHA256: 3a1075fcb0a034502a773a2854dadb78a93f2135dcb0c745de1ecebd689fea43
+Filename: debs/com.catchmind.revenuecat++_1.2.3_iphoneos-arm64.deb
+Size: 60464
+MD5sum: 9d8e3ca638b54b2f0ebe624e4d4302cd
+SHA1: a46786b91b84f1df148abdc41b5ded1afbf23c57
+SHA256: d715a82aaae88514510e5e2d9e4ff81167efebc600c483ce0b3ae24e03debacc
 Section: Utilities
-Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
+Description: Premium in apps built on RevenueCat
 Author: catchmind
-Icon: https://i.postimg.cc/Vkd61xPC/4BB7A3C7-8DC7-4EAD-8FD8-D4D0F6A02220.jpg
+Icon: https://catchmindb.github.io/assets/icons/revenuecat.png
 Name: RevenueCat++
 Sileodepiction: https://catchmindb.github.io/depictions/RevenueCat++.json
 
 Package: com.catchmind.revenuecat++
-Version: 1.2.2
+Version: 1.2.3
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
 Installed-Size: 356
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.revenuecat++_1.2.2_iphoneos-arm64e.deb
-Size: 59730
-MD5sum: f2b70ce4a6efe6334fb65530b47d9989
-SHA1: 8542fd93e7a3d8eef9f45666cb1a3d82cf1e9a06
-SHA256: fa5bfe51fa39fd1281105ac44e22b29a6fb319ee2eab53bfa9891a19bf19bac3
+Filename: debs/com.catchmind.revenuecat++_1.2.3_iphoneos-arm64e.deb
+Size: 60310
+MD5sum: e268d614163a2b29b1fb94324691124c
+SHA1: 6e033cb1816816dcfe44b82b4f2348c87d4a8037
+SHA256: f3fc1bd74a1056ae032893e6eec4080b8e0445e08cb8ec7993d2d0b2d2c94f57
 Section: Utilities
-Description: Patches RevenueCat API responses to unlock premium subscriptions. Works automatically with any app using RevenueCat SDK.
+Description: Premium in apps built on RevenueCat
 Author: catchmind
-Icon: https://i.postimg.cc/Vkd61xPC/4BB7A3C7-8DC7-4EAD-8FD8-D4D0F6A02220.jpg
+Icon: https://catchmindb.github.io/assets/icons/revenuecat.png
 Name: RevenueCat++
 Sileodepiction: https://catchmindb.github.io/depictions/RevenueCat++.json
 
