@@ -215,16 +215,16 @@ Name: CamScanner++
 Sileodepiction: https://catchmindb.github.io/depictions/CamScanner++.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 888
+Installed-Size: 904
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.4_iphoneos-arm.deb
-Size: 266606
-MD5sum: 35f53fb8cffc871f83221894cf242a03
-SHA1: 3b78c02871a0f2e547e653a843392c786fb8aa9b
-SHA256: 27c398beddabfac3ba5ffa0e06241634e7956e0f220a89049376aaff40ef7297
+Filename: debs/com.catchmind.duolingo++.chess_1.2.5_iphoneos-arm.deb
+Size: 268340
+MD5sum: afdf08889d5b4cc44a255343ae475208
+SHA1: 1ef3952544343f95052d7d80454d4560ab9ee01c
+SHA256: e0bb1e502b635045d70b0fb162ee17977ca18520a734e3e7e5865acc3b7547b4
 Section: Tweaks
 Description: Stockfish coach for Duolingo Chess
 Author: catchmind
@@ -233,16 +233,16 @@ Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 888
+Installed-Size: 904
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.4_iphoneos-arm64.deb
-Size: 266532
-MD5sum: 051389cdb84ff576bfa6c2b630c895ba
-SHA1: 50d7298bb86c1fdd804ac24905a1448dbc3a8c4a
-SHA256: f7e12465be58b741fc3c584553cd278d7bec02d4a23b04915ac3cc404e748ea9
+Filename: debs/com.catchmind.duolingo++.chess_1.2.5_iphoneos-arm64.deb
+Size: 268260
+MD5sum: f6318b5e87648b3c61dc16bebd0a27f1
+SHA1: 246d19fa3a1a4f788bb1b6346883abeed5fb6529
+SHA256: 3c03349b7ba750576adbbdec8311461bb6e7cef653a0ed9b8ab672b92f29e3ca
 Section: Tweaks
 Description: Stockfish coach for Duolingo Chess
 Author: catchmind
@@ -251,16 +251,16 @@ Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++.chess
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 888
+Installed-Size: 904
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++.chess_1.2.4_iphoneos-arm64e.deb
-Size: 266448
-MD5sum: 778e6b6578dec0ed2c9711a4b3a0c76e
-SHA1: 703f1d814e03473c45a5d382551fff63e9cadb2c
-SHA256: b986199ff6d1dd48844ccca2e761ab9dd36835b35a2ff3cfccb4bc9e9275ec2f
+Filename: debs/com.catchmind.duolingo++.chess_1.2.5_iphoneos-arm64e.deb
+Size: 267994
+MD5sum: 5f17d208a5ead4914534277fa3cc579a
+SHA1: 24dcdb02cea45242a902541794a74fbae3aed80c
+SHA256: 7ef869aaeda7e9e7226c8a7e511dcfe48a7a3e76e34557cffb05f08e48dc7bec
 Section: Tweaks
 Description: Stockfish coach for Duolingo Chess
 Author: catchmind
@@ -269,16 +269,16 @@ Name: Duolingo++ Chess
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++Chess.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 704
+Installed-Size: 736
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.4_iphoneos-arm.deb
-Size: 151248
-MD5sum: 82ed6a1fb0f60eb9560015a36a54dd01
-SHA1: a01d39a60621c6507d9d422760be249c5c3f7309
-SHA256: 117b89bd1d037acedaaa5f2bb28bfceb5571a49f44ac23a3cbb60f8024922228
+Filename: debs/com.catchmind.duolingo++_1.2.5_iphoneos-arm.deb
+Size: 154658
+MD5sum: 727c50e3cfa3fbe617a2dfe8e14c8e5b
+SHA1: 5c4c522069f394f67941855cf9886c453d4e61b5
+SHA256: 06c6ef43aab003d8046fc961c86578dfea16f2fae3ccb8d8f5cf8a36c61b5174
 Section: Tweaks
 Description: Duolingo Max and extras
 Author: catchmind
@@ -287,16 +287,16 @@ Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 704
+Installed-Size: 736
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.4_iphoneos-arm64.deb
-Size: 152356
-MD5sum: dd54a06403e00ac4fd19a5945440231f
-SHA1: b05780792eee4020d4473873962ea2c2bae82234
-SHA256: 65b08fa091d7f3f9ef295098c7b642b4ffb3b867793efd16568ef81ddb576073
+Filename: debs/com.catchmind.duolingo++_1.2.5_iphoneos-arm64.deb
+Size: 153788
+MD5sum: fde206aba3d160e50c50b8471ffdfd5f
+SHA1: 374fe34765685f3e2df373545d18bb63ea5dc730
+SHA256: 666a2126482147b24866bff3c0591f0a189c68bb3153dd88a59a7f96c560f34f
 Section: Tweaks
 Description: Duolingo Max and extras
 Author: catchmind
@@ -305,16 +305,16 @@ Name: Duolingo++
 Sileodepiction: https://catchmindb.github.io/depictions/Duolingo++.json
 
 Package: com.catchmind.duolingo++
-Version: 1.2.4
+Version: 1.2.5
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 704
+Installed-Size: 736
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.duolingo++_1.2.4_iphoneos-arm64e.deb
-Size: 152012
-MD5sum: 9c8ff593d25e4e258d558f3e3850eb22
-SHA1: bc2c1742e2f11d0c4fc4105fbb67c2a0bdfebce2
-SHA256: a605253193f9eef459f5857be3fecd58f28ded2138ac5dd34d2b57d43a8bfc12
+Filename: debs/com.catchmind.duolingo++_1.2.5_iphoneos-arm64e.deb
+Size: 153904
+MD5sum: 45b84b3177c05970b63dd13f22fad93d
+SHA1: 3e45cad806451c3166ac0f4d07db1dfa5491b9a7
+SHA256: 148006d8086516b715c816068ae8b1961fb983277b173c8b9cf88ab8e14adc16
 Section: Tweaks
 Description: Duolingo Max and extras
 Author: catchmind
