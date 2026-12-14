@@ -18,7 +18,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Premium features in Planfit.",
+                    "markdown": "Unlocks the premium subscription features in **Planfit**.",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
