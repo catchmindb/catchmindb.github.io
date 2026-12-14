@@ -761,12 +761,12 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm.deb
-Size: 54522
-MD5sum: eae8eebf1293d366cbe8fdb179fbd9c8
-SHA1: 34f588f6f69158fc33939e51bc9f01a2db744ad2
-SHA256: 81d062efa6fa0e55ac0e0da87b12abce755b2ebb64c9326e9df349153d9bdb9f
-Section: Utilities
-Description: Premium for Planfit
+Size: 54476
+MD5sum: 208582fe4a6a3d471d479a11e92324ae
+SHA1: 9e5ab5eab5f03ee54b5e70931e031b54f9de8531
+SHA256: ac5cf96c377cb20a2265e5ce82ad31f44f81c8a4325ed1f90890b09d302f4885
+Section: Tweaks
+Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
 Name: Planfit++
@@ -779,12 +779,12 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64.deb
-Size: 54572
-MD5sum: d8f4eab3b237c0da85547985920694ea
-SHA1: 6a1ae2e6d3ead9c3e1e88b34f99e5ad353c6c57f
-SHA256: cd8f27b702b9b5f6903b9c085ec4f239f1c9d2ca62a2e8168f96e92a61f6c7ab
-Section: Utilities
-Description: Premium for Planfit
+Size: 54458
+MD5sum: 66dfa53b728c5d4747894df802abc5d8
+SHA1: 9b8b49187ea882f96373a9d5c92ca96e633cd6c6
+SHA256: 3a1f073e9c5437820275d05a60a2e76cde9801fb88b9a4805e2adee958954d52
+Section: Tweaks
+Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
 Name: Planfit++
@@ -797,12 +797,12 @@ Maintainer: catchmind
 Installed-Size: 320
 Depends: mobilesubstrate
 Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64e.deb
-Size: 54452
-MD5sum: a2c1738dd90fe5996d161c6cf16fc5c6
-SHA1: 77a28204426ee40c7a2272dbad95fcb7fd8efc69
-SHA256: 0f59afe86a2db1fc96c6713905638888a753ff434fdf04d7212de27d0458ef11
-Section: Utilities
-Description: Premium for Planfit
+Size: 54348
+MD5sum: adb47cb8dead1c9d34864eaabfe5eb44
+SHA1: 84557eaa0fd1ae0faa878d016e4a2d7779c2cb9c
+SHA256: 7e1f41bfb7b653d4cb08ca04b2ef3d8a4edf0fe7221f2c7a2da72ecc3d0ebb3c
+Section: Tweaks
+Description: Premium subscription
 Author: catchmind
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
 Name: Planfit++
