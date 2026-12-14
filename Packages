@@ -754,6 +754,60 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/98/c3/d298c3de-0f
 Name: PicsArt++
 Sileodepiction: https://catchmindb.github.io/depictions/PicsArt++.json
 
+Package: com.catchmind.planfit++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm.deb
+Size: 54522
+MD5sum: eae8eebf1293d366cbe8fdb179fbd9c8
+SHA1: 34f588f6f69158fc33939e51bc9f01a2db744ad2
+SHA256: 81d062efa6fa0e55ac0e0da87b12abce755b2ebb64c9326e9df349153d9bdb9f
+Section: Utilities
+Description: Premium for Planfit
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+Name: Planfit++
+Sileodepiction: https://catchmindb.github.io/depictions/Planfit++.json
+
+Package: com.catchmind.planfit++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64.deb
+Size: 54572
+MD5sum: d8f4eab3b237c0da85547985920694ea
+SHA1: 6a1ae2e6d3ead9c3e1e88b34f99e5ad353c6c57f
+SHA256: cd8f27b702b9b5f6903b9c085ec4f239f1c9d2ca62a2e8168f96e92a61f6c7ab
+Section: Utilities
+Description: Premium for Planfit
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+Name: Planfit++
+Sileodepiction: https://catchmindb.github.io/depictions/Planfit++.json
+
+Package: com.catchmind.planfit++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 320
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64e.deb
+Size: 54452
+MD5sum: a2c1738dd90fe5996d161c6cf16fc5c6
+SHA1: 77a28204426ee40c7a2272dbad95fcb7fd8efc69
+SHA256: 0f59afe86a2db1fc96c6713905638888a753ff434fdf04d7212de27d0458ef11
+Section: Utilities
+Description: Premium for Planfit
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/a0/4d/fca04d23-8b51-228e-7e9d-eb8faf167610/planfit_app_logo_2025_09-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+Name: Planfit++
+Sileodepiction: https://catchmindb.github.io/depictions/Planfit++.json
+
 Package: com.catchmind.revenuecat++
 Version: 1.2.3
 Architecture: iphoneos-arm
