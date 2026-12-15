@@ -32,7 +32,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Membership screen opens again, showing your plan and renewal date\n- Premium Plus activities in the Practice tab are now available",
+            "markdown": "- Membership screen opens again, showing your plan and renewal date\n- Premium Plus activities in the Practice tab are now available\n- RevenueCat++ now installs together with Speak++",
             "useSpacing": true
         },
         {

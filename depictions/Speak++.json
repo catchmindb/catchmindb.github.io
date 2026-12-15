@@ -1,8 +1,8 @@
 {
     "minVersion": "0.4",
     "class": "DepictionTabView",
-    "tagline": "Developer options",
-    "category": "Added features",
+    "tagline": "Premium Plus",
+    "category": "Premium unlocks",
     "tintColor": "#96918C",
     "headerImage": "",
     "tabs": [
@@ -18,7 +18,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "Enables Developer Options.\n\nFor premium, use RevenueCat++ instead of the premium switch in Debug settings.",
+                    "markdown": "Premium Plus in **Speak**: Practice tab activities, and your plan on the membership screen.\n\n**Also in Speak++**\n- **Developer Options**: the app's debug menu\n\nInstalls **RevenueCat++** with it for Learning and Free Talk.",
                     "useSpacing": true,
                     "tintColor": "#96918C"
                 },
@@ -38,7 +38,7 @@
                 {
                     "class": "DepictionTableTextView",
                     "title": "Compatibility",
-                    "text": "iOS 14.0 or later"
+                    "text": "iOS 16.0 or later"
                 },
                 {
                     "class": "DepictionMarkdownView",
@@ -93,7 +93,7 @@
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "- Membership screen opens again, showing your plan and renewal date\n- Premium Plus activities in the Practice tab are now available",
+                    "markdown": "- Membership screen opens again, showing your plan and renewal date\n- Premium Plus activities in the Practice tab are now available\n- RevenueCat++ now installs together with Speak++",
                     "useSpacing": true
                 },
                 {
