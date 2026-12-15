@@ -755,16 +755,16 @@ Name: PicsArt++
 Sileodepiction: https://catchmindb.github.io/depictions/PicsArt++.json
 
 Package: com.catchmind.planfit++
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 440
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm.deb
-Size: 54476
-MD5sum: 208582fe4a6a3d471d479a11e92324ae
-SHA1: 9e5ab5eab5f03ee54b5e70931e031b54f9de8531
-SHA256: ac5cf96c377cb20a2265e5ce82ad31f44f81c8a4325ed1f90890b09d302f4885
+Filename: debs/com.catchmind.planfit++_1.0.1_iphoneos-arm.deb
+Size: 88632
+MD5sum: 4ae54850bf712b0a20b23e22a17e2a1a
+SHA1: 7e687161369a95cf6e4284ae3621cf9653efe10f
+SHA256: f3163b990cccbc2ae54ecd7d4b8c57a820e320001179d2b66d5c4f83774e1cfd
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -773,16 +773,16 @@ Name: Planfit++
 Sileodepiction: https://catchmindb.github.io/depictions/Planfit++.json
 
 Package: com.catchmind.planfit++
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 440
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64.deb
-Size: 54458
-MD5sum: 66dfa53b728c5d4747894df802abc5d8
-SHA1: 9b8b49187ea882f96373a9d5c92ca96e633cd6c6
-SHA256: 3a1f073e9c5437820275d05a60a2e76cde9801fb88b9a4805e2adee958954d52
+Filename: debs/com.catchmind.planfit++_1.0.1_iphoneos-arm64.deb
+Size: 88724
+MD5sum: 8c0ce4f3cb30f6ce70cc9a153bc1f0d9
+SHA1: c49637ee93ad400ded8b0dcdaf0b4f911f8b51cf
+SHA256: 6139d9d72b2020238c8d341416bfbe085d5aa40a0c45347e1cae94d5950f1699
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
@@ -791,16 +791,16 @@ Name: Planfit++
 Sileodepiction: https://catchmindb.github.io/depictions/Planfit++.json
 
 Package: com.catchmind.planfit++
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 440
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.planfit++_1.0.0_iphoneos-arm64e.deb
-Size: 54348
-MD5sum: adb47cb8dead1c9d34864eaabfe5eb44
-SHA1: 84557eaa0fd1ae0faa878d016e4a2d7779c2cb9c
-SHA256: 7e1f41bfb7b653d4cb08ca04b2ef3d8a4edf0fe7221f2c7a2da72ecc3d0ebb3c
+Filename: debs/com.catchmind.planfit++_1.0.1_iphoneos-arm64e.deb
+Size: 88564
+MD5sum: 3b90d81874b886520eca1cdf9592d555
+SHA1: 9bf993587866c8f316dc7ad09d2dcc546f0e3d61
+SHA256: daa276d342a2ff9328f92e042e67724c809258b799424f5b816f6328e0f7e9b2
 Section: Tweaks
 Description: Premium subscription
 Author: catchmind
