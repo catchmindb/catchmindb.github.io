@@ -1025,18 +1025,18 @@ Name: SODA++
 Sileodepiction: https://catchmindb.github.io/depictions/SODA++.json
 
 Package: com.catchmind.speak++
-Version: 1.3.3
+Version: 1.3.4
 Architecture: iphoneos-arm
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 352
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.speak++_1.3.3_iphoneos-arm.deb
-Size: 52880
-MD5sum: bfbedee5509f616026454d0318366b97
-SHA1: d05064c4d9ad21bf8cad12041f686ca9b6f2d2be
-SHA256: d8ca8021974fb82980b8482b9190188f33e4dbe3c30cba80fdc60242c2a248d0
+Filename: debs/com.catchmind.speak++_1.3.4_iphoneos-arm.deb
+Size: 58172
+MD5sum: df4f9093761d6667c9f7fe0b7e5c610b
+SHA1: 3e0c7dfe2ec2a45737d3519e816037ceb7986b08
+SHA256: d8d10059e542d0fb514e25856af98b3c96aa9732b6d40910bdc6a92253be0f35
 Section: Tweaks
-Description: Enables Developer Options.
+Description: Developer Options
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
  Use RevenueCat++ for premium features.
 Author: catchmind
@@ -1045,18 +1045,18 @@ Name: Speak++
 Sileodepiction: https://catchmindb.github.io/depictions/Speak++.json
 
 Package: com.catchmind.speak++
-Version: 1.3.3
+Version: 1.3.4
 Architecture: iphoneos-arm64
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 352
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.speak++_1.3.3_iphoneos-arm64.deb
-Size: 53116
-MD5sum: 445bb5873c3c702b44dbafdafa1ef365
-SHA1: 8d5a1901e788d824332f9cc378b6990f27027d48
-SHA256: 5932c9adb4c989049e550617d7b2c2b6b7e428a1e2012b2a777a650d8090cc9f
+Filename: debs/com.catchmind.speak++_1.3.4_iphoneos-arm64.deb
+Size: 58666
+MD5sum: ab4c396d4e6860043ba37f84e1e1ae74
+SHA1: c6f80f237b31b1515cb2a3fc976622cbb5e3d466
+SHA256: 97e0632fb64415daf34da33277d0d38b652152e1e8f92723d76159bbf02612fa
 Section: Tweaks
-Description: Enables Developer Options.
+Description: Developer Options
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
  Use RevenueCat++ for premium features.
 Author: catchmind
@@ -1065,18 +1065,18 @@ Name: Speak++
 Sileodepiction: https://catchmindb.github.io/depictions/Speak++.json
 
 Package: com.catchmind.speak++
-Version: 1.3.3
+Version: 1.3.4
 Architecture: iphoneos-arm64e
 Maintainer: catchmind
-Installed-Size: 320
+Installed-Size: 352
 Depends: mobilesubstrate
-Filename: debs/com.catchmind.speak++_1.3.3_iphoneos-arm64e.deb
-Size: 53190
-MD5sum: b3e1eff2cc7bc23690570abb3cdafb67
-SHA1: 28aaf211fb9cd15d8f26f905480a62eba30905da
-SHA256: 9dd73c69285cc6a1fa48661fa430460ea205fd25d77480ffeb4afb9a2476ccae
+Filename: debs/com.catchmind.speak++_1.3.4_iphoneos-arm64e.deb
+Size: 58368
+MD5sum: 81decd9a59abc30f62d77bd68ac5b443
+SHA1: 2ccfc51ed8bdd2f06b1a992894b4dc6052084819
+SHA256: d6b3dbb93cdaccbcc0a389df13724246fbc04d724865ac6c9e632319342d2f0f
 Section: Tweaks
-Description: Enables Developer Options.
+Description: Developer Options
  ⚠️ Don’t activate premium in Debug settings — it will mess up the app.
  Use RevenueCat++ for premium features.
 Author: catchmind
