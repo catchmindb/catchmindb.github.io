@@ -1,7 +1,7 @@
 {
     "minVersion": "0.4",
     "class": "DepictionStackView",
-    "tintColor": "#4B9CD3",
+    "tintColor": "#96918C",
     "title": "SkyBlueVPN++",
     "views": [
         {
@@ -17,7 +17,7 @@
                     "class": "DepictionLabelView",
                     "text": "1.0.0",
                     "alignment": 0,
-                    "textColor": "#4B9CD3",
+                    "textColor": "#96918C",
                     "fontWeight": "semibold",
                     "useBottomMargin": false
                 },
@@ -32,7 +32,7 @@
         },
         {
             "class": "DepictionMarkdownView",
-            "markdown": "- Initial release: premium unlocked, no subscription screen at launch\n- Removed ads, review prompts, and usage tracking",
+            "markdown": "- Initial release",
             "useSpacing": true
         }
     ]
