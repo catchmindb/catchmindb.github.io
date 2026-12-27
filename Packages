@@ -916,6 +916,60 @@ Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/4d/40/9c4d40ef-c8
 Name: ShipInfo++
 Sileodepiction: https://catchmindb.github.io/depictions/ShipInfo++.json
 
+Package: com.catchmind.skybluevpn++
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: catchmind
+Installed-Size: 508
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.skybluevpn++_1.0.0_iphoneos-arm.deb
+Size: 107178
+MD5sum: ef14613523f15d06416f73cf1a217a07
+SHA1: 30d2e40eb46a685b47b2535b28d1927ddddb8fb8
+SHA256: b0b234364ba4a039b256417d06e2f23d439ac63f2fa66de99e4600bd37d2a4fe
+Section: Tweaks
+Description: No subscription screen at launch, no ads, review prompts or usage tracking
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/6a/b1/b36ab1a6-91c8-f316-a175-d3e1c951dd92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: SkyBlueVPN++
+Sileodepiction: https://catchmindb.github.io/depictions/SkyBlueVPN++.json
+
+Package: com.catchmind.skybluevpn++
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: catchmind
+Installed-Size: 508
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.skybluevpn++_1.0.0_iphoneos-arm64.deb
+Size: 107602
+MD5sum: 9a8566ba6ae9eecfed12a2f6bd0e30a2
+SHA1: 83eaa3de9d4163c9de5f13814a12316e3ee55013
+SHA256: 08a42648fdb4860a554260fb33fdb48b4d3335f6eded0d51d0b7cb1391d560dc
+Section: Tweaks
+Description: No subscription screen at launch, no ads, review prompts or usage tracking
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/6a/b1/b36ab1a6-91c8-f316-a175-d3e1c951dd92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: SkyBlueVPN++
+Sileodepiction: https://catchmindb.github.io/depictions/SkyBlueVPN++.json
+
+Package: com.catchmind.skybluevpn++
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: catchmind
+Installed-Size: 508
+Depends: mobilesubstrate
+Filename: debs/com.catchmind.skybluevpn++_1.0.0_iphoneos-arm64e.deb
+Size: 107534
+MD5sum: 63e3a6425ad014765ba0aa4d40855aef
+SHA1: 4ec8da720e08f18b506d173c60dffaf83304005b
+SHA256: 4a616561ba4d0811bce42aaa1d83f7e44238b621130506b0ad0c8bca949984ee
+Section: Tweaks
+Description: No subscription screen at launch, no ads, review prompts or usage tracking
+Author: catchmind
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/6a/b1/b36ab1a6-91c8-f316-a175-d3e1c951dd92/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+Name: SkyBlueVPN++
+Sileodepiction: https://catchmindb.github.io/depictions/SkyBlueVPN++.json
+
 Package: com.catchmind.snow++
 Version: 1.2.2
 Architecture: iphoneos-arm

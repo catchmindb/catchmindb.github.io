@@ -1,0 +1,39 @@
+{
+    "minVersion": "0.4",
+    "class": "DepictionStackView",
+    "tintColor": "#4B9CD3",
+    "title": "SkyBlueVPN++",
+    "views": [
+        {
+            "class": "DepictionHeaderView",
+            "title": "All Versions",
+            "useBottomMargin": true
+        },
+        {
+            "class": "DepictionStackView",
+            "orientation": "landscape",
+            "views": [
+                {
+                    "class": "DepictionLabelView",
+                    "text": "1.0.0",
+                    "alignment": 0,
+                    "textColor": "#4B9CD3",
+                    "fontWeight": "semibold",
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionLabelView",
+                    "text": "Dec 28, 2026",
+                    "alignment": 2,
+                    "textColor": "#8E8E93",
+                    "useBottomMargin": false
+                }
+            ]
+        },
+        {
+            "class": "DepictionMarkdownView",
+            "markdown": "- Initial release: premium unlocked, no subscription screen at launch\n- Removed ads, review prompts, and usage tracking",
+            "useSpacing": true
+        }
+    ]
+}
